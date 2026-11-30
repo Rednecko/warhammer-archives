@@ -107,7 +107,7 @@ The **Sons of Sigismund** are a homebrew **Black Templars crusading household** 
 
 Before the deep history, see **[Identity & Field Guide](identity/)** for an introduction to **who these Black Templars are, what they look like, why their veterans may wear yellow, how they fight, how to play them using official rules, and how to paint the models**.
 
-[0.1 Ethos and symbols →](identity/ethos-and-symbols.md) · [0.2 Heraldry and armor →](identity/heraldry-and-ranks.md) · [0.3 Fighting style →](identity/fighting-style.md) · [0.4 Playing them →](identity/tabletop.md) · [0.5 Painting →](identity/paint-and-build.md) · [0.6 Reusable template →](identity/field-guide-template.md)
+[0.1 Ethos and symbols →](identity/ethos-and-symbols.md) · [0.2 Heraldry and armor →](identity/heraldry-and-ranks.md) · [0.3 Fighting style →](identity/fighting-style.md) · [0.4 Playing them →](identity/tabletop.md) · [0.5 Painting →](identity/paint-and-build.md)
 
 ## 1. Chapter Origins {#chapter-origins}
 
