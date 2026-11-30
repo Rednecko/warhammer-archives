@@ -101,13 +101,11 @@ Three small landing/servicing positions are proposed at Brotherhood elevation **
 
 **Connections:** Allied wing ↔ local aircraft positions; allied wing ↔ independent ramps/lifts descending to the lower hangar/cargo level and **Mortal Medicae**, **not** through the Astartes residential spaces. Physical aircraft clearances and servicing arrangements remain open.
 
-### Outboard flight-support crew quarters and technical access
+### Flight-maintenance access from the hangar support precinct
 
-**Separate from the allied troop barracks and separate from the Astartes central precinct**, the outer working corridors alongside the upper flight facilities can contain **small secure living and duty areas for the flight-service complement**. These are the mortals who must regularly be near Thunderhawks, Drop Pods, hangar machinery, flight operations and upper launch staging: aircrew support, maintainers, servitors, artificers and assigned **Tech-priests/Mechanicus specialists**.
+The **smaller flight-support crew residential complex is based on the Hangar and Logistics Deck**, carved out of its broad outer/rear service and storage precinct. The upper flight gallery at Brotherhood elevation contains **working stations and controlled access**, not a second large, independent flight-crew dormitory. Tech-priests, aircraft maintenance staff, servitor operators, military police and other authorized mortals reach this elevation **from their hangar-side quarters** as needed without passing through Space Marine barracks.
 
-Their route is a **protected side/service corridor** leading directly to assigned aircraft bays and working stations, with controlled lifts to the lower hangar and Techmarine's forge when needed. They **do not use Crusading Squad sleeping quarters as public hallways**. They are also **not members of the bridge command watch or VIP guard contingent**; those personnel have their own command-side accommodations higher up.
-
-**Connections:** Outer Brotherhood/flight-service corridor ↔ technician duty rooms and berths ↔ controlled upper launch and hangar service positions ↔ lower industrial servicing routes. Final room count, port/starboard allocation and formal technical chain of command remain unassigned.
+**Connections:** Hangar-level crew accommodations and small mess ↔ secure side stairs/lifts ↔ Brotherhood-elevation Thunderhawk and Drop Pod working galleries. The Astartes and allied residential wings keep their separate security gates. Command bridge/VIP personnel and the deep engineering staff live in their own other zones.
 
 ## 7.4.7 Training access and normal daily movement
 
