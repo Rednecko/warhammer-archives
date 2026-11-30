@@ -21,7 +21,7 @@ The wiki is a living narrative. Status labels prevent old drafts, proposed figur
 - The duel enabled, rather than magically completed, a significant **Imperial regional victory**.
 - The order's flagship is the strike cruiser ***The Righteous Crusader***, functioning as mobile fortress-monastery and reliquary.
 - **Ship classification remains Adeptus Astartes strike cruiser (cruiser class)**: the hull was assigned and refitted, not built new; exterior shape, exact variant, dimensions, engines and weaponry remain open.
-- **The permanent human crew's main housing and communal facilities are concentrated on one principal Mortal Crew Deck** beneath the hangar; smaller service routes, local duty facilities and engineering compartments are placed where required throughout the vessel. This supersedes the original Word draft's generic multideck habitation proposal.
+- **The bulk of the hull-maintenance and engine-room mortal crew** live on one principal Mortal Crew Deck beneath the hangar; **specialized command/VIP staff, flight/Thunderhawk/Tech-priest support, and a rear-hangar PDF-style security contingent have separate smaller quarters near their workplaces**. Utility corridors and engineering compartments remain distributed. This refines—not eliminates—the original central crew deck idea.
 - **Ten** founding Sword Brethren: six honor guards, two Crusader Squad veterans, one household duelist and one held in reserve for a later squad.
 - Original founding command includes a **Marshal, Emperor's Champion and Chaplain**; two attached Crusader Squads are **not yet permanently sworn**.
 - Permanent membership comes from an **Oath of Allegiance**, distinguished from the **Trial of Swords** and relic-specific custodianship vows.
@@ -33,6 +33,10 @@ The wiki is a living narrative. Status labels prevent old drafts, proposed figur
 - The **long-term target is four Crusading Squads of 20 Space Marines each**, with **one Household Sword Brother and 19 Initiates/Neophytes per squad** (exact mix open). This is a future 80-Marine field target, **not the founding muster**.
 - Only **two Crusader Squads** are recorded in the original founding force; formations III and IV are reserved for future growth.
 - **Zero post-founding tabletop battles have been recorded.**
+
+- **Hangar/PDF security concept:** dedicated rear accommodation and guard-control rooms on the broad Hangar/Logistics Deck for access control, VIP escorts and allied/Guardsman oversight; final choice between a formal PDF detachment, ship's armsmen/Chapter serfs, or mixed organization remains open; do **not** call them established Adeptus Arbites.
+- **Upper flight-support complement:** outboard, separately gated mortal accommodation/duty rooms for aircraft support, Thunderhawk/Drop Pod maintenance, Tech-priests, artificers and servitor servicing; independent of Astartes beds and bridge staffing.
+- **Command-side support complement:** protected side-wing rooms for bridge administrative officers, VIP attendants and their security near the upper VIP routes, separate from lower hangar security and engine crew.
 
 ## Working / proposed material
 
