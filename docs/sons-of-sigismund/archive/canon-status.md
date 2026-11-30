@@ -39,6 +39,8 @@ The wiki is a living narrative. Status labels prevent old drafts, proposed figur
 - **Hangar support complement:** a **small self-contained residential, mess and duty precinct carved out of the broad hangar-level outer/rear storage-service zone**, containing aircraft-support mechanics, Tech-priests working with the Techmarine, servitor/flight workers, military police and arrivals guards. Secure side stairs/lifts reach upper launch galleries, but **the primary accommodation is at the hangar level**, not an additional large flight crew residential deck. Higher appearance/presentation standards are a working concept.
 - **Command-side support complement:** protected side-wing rooms for bridge administrative officers, VIP attendants and their security near the upper VIP routes, separate from lower hangar security and engine crew.
 
+- The wiki's **Identity & Field Guide** is the reader-facing entry point for ethos, markings, fighting style, official-rule tabletop interpretation and painting. It is a **reusable editorial structure** for other armies, not a new Chapter or custom rules set. Existing detailed doctrine, heraldry and paint registers remain sources for their topics.
+
 ## Working / proposed material
 
 - High Chaplain in Terminator armor, closely involved in frontline sermons and reliquary rites;
