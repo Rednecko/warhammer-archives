@@ -8,6 +8,8 @@ The Sons of Sigismund were not created through a numbered Founding of Space Mari
 
 **This article ends before the order's first post-founding deployment.** The Marshal's earlier battles belong to his personal history; the Sons of Sigismund have not yet fought a recorded battle under their new name.
 
+**Flagship reference:** [***The Righteous Crusader*** — Adeptus Astartes strike cruiser, exterior concept, ship overview and deck-by-deck walkthroughs →](../fleet/righteous-crusader.md). The vessel was assigned and refitted as the household's mobile fortress-monastery after the commission described below.
+
 | Origins reference | Established answer or open question |
 |---|---|
 | **Reason for founding** | Continue the Eternal Crusade while recovering and preserving Imperial relics and using the memory of sacrifice to sustain the faithful |
