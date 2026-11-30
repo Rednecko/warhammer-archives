@@ -43,7 +43,7 @@ The ship is **far larger than the Sons of Sigismund themselves**. A compact Asta
 | Feature | Architectural concept | Reality/status |
 |---|---|---|
 | Grand Reclusiam | ~160 armored warriors gathered | Capacity goal; not current troop strength |
-| Brotherhood complexes | **Four** residential suites, historically drawn with **20 Neophyte + 10 Initiate** berths each | Spare/future accommodation; current long-term military goal is **4 Crusading Squads × 20 Marines**, which is **different** |
+| Brotherhood complexes | **Four** residential suites, historically drawn with **20 Neophyte + 10 Initiate** berths each | **Retain all 30 berths per suite for recruitment, recovery and temporary Astartes guests**; current long-term military goal is **4 Crusading Squads × 20 Marines** |
 | General veteran wings | **Two × 15** private rooms | Excludes the **six** Marshal's personal guards quartered in Inner Sanctum |
 | Great Brotherhood Hall | ~160 seated | Single unbroken communal room; architecture goal |
 | Thunderhawk positions | **Four planned**: 2 lower, 1 upper port, 1 upper starboard | Pad plan, not proof of four assigned aircraft |
@@ -55,6 +55,12 @@ The ship is **far larger than the Sons of Sigismund themselves**. A compact Asta
 | Supply endurance | About 1–2 years of routine stores in favorable conditions | **Unverified design aspiration**, not a guaranteed operating capability |
 
 The design must leave room for a larger future order **without stating that the present household is already that size**. At founding only **two attached Crusader Squads** and the approved permanent cadre are documented; the present organizational intention is **four eventual Crusading Squads of twenty**.
+
+## The stepped Grand Hangar — viewing and embarkation
+
+The order's hangar is an **open, vertical deployment volume** with a planned **three-tier line of sight**, not just a flat flight deck. From a **high, protected side overlook near the Brotherhood's aft embarkation corridors**, the Chaplain or Reclusiarch can preach over brothers moving around the **upper Thunderhawk and Drop Pod staging galleries** and across the wider **main deployment floor below**. Staggered platform edges let him see the formation areas at an angle, though not directly below his railing.
+
+The **formal ornate Sanctum-facing overlook**, the **Brotherhood-level launch galleries**, and the **lower Hangar and Logistics Deck** were already part of the source. Their new stepped visual relationship is a **working design enhancement**: three viewing/staging tiers do **not** imply a third complete new deck, extra Thunderhawks or more launch-ready pods. The exact height and connection of the speaking platform to the Sanctum observation landing remain for future schematics.
 
 ## Major pathways and access
 
