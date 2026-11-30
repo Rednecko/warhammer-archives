@@ -44,7 +44,15 @@ The **Grand Strategium is not the bridge**. The Strategium is where Astartes com
 
 The watch receives reports and maintains immediate control of the ship. The Marshal, already working in the **Grand Strategium**, reviews the hololithic picture and may descend toward the Reclusiam to address the brotherhood, pass through the guarded arch into the Inner Sanctum, or take the **dedicated lift upward** into the bridge command complex. Meanwhile the Shipmaster's ordinary crew continues to enter by their own approaches; the cruiser never depends on the assembled Space Marines to perform basic navigation.
 
-## 7.2.6 Names, guard posts and future artwork
+## 7.2.6 Command-side mortal support and guard accommodation
+
+Besides the main bridge stations, the controlled **port and starboard command/VIP approach corridors** support **small duty rooms or secured living quarters** for officers, command administrators, guests' attendants, assigned bridge security and VIP protection staff. These are the people who must work near the **Shipmaster's bridge or diplomatic guest wings**, not the hangar maintenance complement and not the deep engineering ratings.
+
+**Security personnel are a working category, not an automatically established Adeptus Arbites force.** The final title, formal authority, unit count and relationship to the larger hangar-deck PDF-style security contingent remain to be decided.
+
+**Connections:** Command-side duty accommodation ↔ secured VIP-wing circulation and normal bridge approaches. The separate Astartes command lift from the Grand Strategium is **not** their unrestricted route, and these rooms **do not** open into the Inner Sanctum.
+
+## 7.2.7 Names, guard posts and future artwork
 
 **Personnel still to name:** the Shipmaster, the Navigator, the senior mortal bridge officers and any permanent command guard assignments. No character name has been filled in just to occupy a post.
 
