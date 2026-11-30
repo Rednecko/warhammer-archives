@@ -12,24 +12,44 @@
 
 <div class="archive-page-label">Encyclopedia record · Founding and organization</div>
 
+<aside class="codex-infobox" aria-label="Sons of Sigismund quick facts">
+  <div class="codex-infobox__heading">Sons of Sigismund</div>
+  <div class="codex-infobox__subheading">Black Templars crusading household</div>
+  <div class="codex-infobox__emblem">
+    <img src="../assets/images/templar-sigil.svg" alt="Stylized Templar cross, used as a temporary editorial sigil">
+    <span>Editorial sigil · final household badge not approved</span>
+  </div>
+  <dl class="codex-infobox__facts">
+    <div><dt>Allegiance</dt><dd>Imperium of Man · <a href="https://wh40k.lexicanum.com/wiki/Black_Templars">Black Templars</a></dd></div>
+    <div><dt>Lineage</dt><dd><a href="https://wh40k.lexicanum.com/wiki/Imperial_Fists">Imperial Fists</a> · Rogal Dorn</dd></div>
+    <div><dt>Classification</dt><dd>Crusading household, not a separate Chapter</dd></div>
+    <div><dt>Commission</dt><dd><a href="history/founding/">Helbrecht's commission following Armageddon</a></dd></div>
+    <div><dt>Marshal</dt><dd><a href="characters/founding-marshal/">Name pending</a></dd></div>
+    <div><dt>Castellan</dt><dd><a href="organization/chain-of-command/">Position established; bearer pending</a></dd></div>
+    <div><dt>Homeworld</dt><dd>None · fleet-based</dd></div>
+    <div><dt>Flagship</dt><dd><a href="fleet/righteous-crusader/"><em>The Righteous Crusader</em> · strike cruiser</a></dd></div>
+    <div><dt>Colors</dt><dd><a href="organization/armor-schemes/">Black plate · white pauldrons</a></dd></div>
+    <div><dt>Emblem</dt><dd><a href="organization/heraldry/">Black Templars cross · personal honors under review</a></dd></div>
+    <div><dt>Specialty</dt><dd><a href="doctrine/">Relic recovery, sacred custody and crusading warfare</a></dd></div>
+    <div><dt>Motto</dt><dd>Not formally established</dd></div>
+    <div><dt>Fighting strength</dt><dd><a href="organization/">Four 20-Marine squads planned; founding roster smaller</a></dd></div>
+    <div><dt>Campaign</dt><dd><a href="campaigns/armageddon/">Armageddon · 0 post-founding scored games</a></dd></div>
+  </dl>
+  <div class="codex-infobox__links">
+    <strong>Related dossiers</strong>
+    <a href="history/founding/">Origins</a>
+    <a href="organization/">Organization</a>
+    <a href="campaigns/">Battles</a>
+    <a href="archive/infobox-template/">Copy template</a>
+  </div>
+  <div class="codex-infobox__foot">Fan-created household; unnamed individuals and unapproved details remain open. This is not a separate successor Chapter.</div>
+</aside>
+
+
+
 The **Sons of Sigismund** are a homebrew **Black Templars crusading household** of the Imperium of Man. Their existence is a recent appointment *within* the Black Templars, **not the creation of a separate successor Chapter**. They serve the Eternal Crusade while recovering, preserving and defending Imperial relics, sacred records and sites of remembrance. Their flagship, ***The Righteous Crusader***, is both an operational strike cruiser and a travelling fortress-monastery.
 
-| Record | Detail |
-|---|---|
-| **Name** | Sons of Sigismund |
-| **Affiliation** | Imperium of Man · Black Templars |
-| **Primarch lineage** | Rogal Dorn, through the Black Templars |
-| **Founding classification** | New crusading household; no numbered Chapter Founding |
-| **Commissioned by** | High Marshal Helbrecht |
-| **Founding Marshal** | Veteran Sword Brother; name undecided |
-| **Homeworld** | None; fleet-based |
-| **Fortress-monastery** | *The Righteous Crusader* (strike cruiser) |
-| **Founding theater** | Armageddon |
-| **Specialization** | Relic recovery, custody, historical memory and morale; prosecution of the Eternal Crusade |
-| **Initial permanent cadre** | Marshal, original Chaplain, Emperor's Champion and ten Sword Brethren |
-| **Initially attached forces** | Two Crusader Squads; squad sizes and personnel not finalized |
-| **Chapter emblem and dress** | Black Templars cross; weathered black armor, white pauldrons, earned optional yellow for Sword Brethren |
-| **Motto / battle cry** | Not yet formally established |
+
 
 <div class="archive-metrics">
   <div class="archive-metric"><strong>10</strong><span>Founding Sword Brethren</span></div>
