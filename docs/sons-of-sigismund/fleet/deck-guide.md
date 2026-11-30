@@ -38,7 +38,7 @@ High and forward lie the ship's human-operated **bridge**, Shipmaster's normal b
 
 ## V. Principal Mortal Crew Deck and distributed services
 
-The permanent mortal crew's **main residential, mess, shrine and ordinary service facilities sit on one large dedicated Crew Deck below the cargo deck**. Smaller watch posts, utility passages, stairs, workshops and service lifts extend wherever required throughout the cruiser. The original draft's multi-deck residential concept is superseded by this later floor-plan choice.
+The principal **engineering and ship-maintenance crew** live on one large Crew Deck below cargo, while specialist **bridge/VIP, flight-support and hangar-security** workers can reside in controlled accommodations near their stations. Smaller watch posts, utility passages, stairs, workshops and service lifts extend wherever required throughout the cruiser. The original draft's multi-deck residential concept is superseded by this later floor-plan choice.
 
 [Full Mortal Crew and Services walkthrough →](mortal-crew.md)
 
@@ -64,6 +64,14 @@ Deep/sternward engineering houses ship propulsion, major power, life support and
 | Apothecarion | 30–40 wounded Astartes surge planning | Not simultaneous surgical stations |
 | Ship's bridge | ~25–40 mortal/servitor watch figure | Informal working estimate, not approved complement |
 | Supplies and endurance | ~1–2 years of routine stores under favorable, non-intensive conditions | Working aspiration; no detailed consumption or capacity verification |
+
+## Duty-separated mortal housing and hangar security
+
+The later clarified crew layout has **one principal residential and service deck for engine-room technicians, servitor-maintenance workers, deep machinery personnel and hull upkeep below the hangar**. It is **not the only place mortals may sleep**. Smaller **bridge/VIP guard and support rooms** sit near upper command access; **upper flight-support staff and Tech-priests** use separately gated outer corridors near the Brotherhood's aircraft facilities; a **PDF-style shipboard security force** has its own planned **rear hangar-level barracks and duty stations**.
+
+This rear hangar security block is distinct from the **allied Astra Militarum quarters at Brotherhood elevation**. Security personnel interact with authorized VIPs, patrol the busy cargo and hangar approaches, and support good order among visiting Guardsmen without automatically acquiring access to Astartes quarters or inheriting command of allied units. Whether they count as actual **Planetary Defence Force (PDF)** personnel, ship's armsmen, or Chapter serf guardians is **open**. **Arbites** is not a confirmed formal posting.
+
+[Shipwide overview and the classifications →](righteous-crusader.md) · [Upper bridge guard areas →](upper-command.md) · [Upper flight crew →](brotherhood.md) · [Rear hangar security →](hangar-logistics.md) · [Engine crew →](mortal-crew.md)
 
 ## Latest approved floor-plan notes
 
