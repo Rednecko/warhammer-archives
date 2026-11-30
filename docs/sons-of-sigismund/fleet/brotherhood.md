@@ -57,7 +57,7 @@ These galleries **look down into the two enormous combat arenas on the lower Han
 
 ## 7.4.3 Port and starboard veteran wings
 
-Farther along the main residential corridor are **two matching veteran wings**. Each is a narrow but usable corridor with **fifteen individual private chambers**, positioned on both sides of its passage, for **thirty rooms in all**. These may eventually accommodate Sword Brethren, other veterans and an Ancient or banner bearer; many may stay empty.
+Farther along the main residential corridor are **two matching veteran wings**. Each is a narrow but usable corridor with **fifteen individual private chambers**, positioned on both sides of its passage, for **thirty rooms in all**. These may eventually accommodate Sword Brethren, other veterans, an Ancient or banner bearer, and authorized visiting/attached Astartes. **Keep all thirty rooms as surge and guest capacity**, even if many remain vacant. A veteran's present assignment does not generate an additional person or require every room to be occupied.
 
 A typical veteran cell contains one sleeping berth, personal shrine, storage for armor and arms, campaign honors and texts. Each wing has **one quieter contemplation room** for a few veterans to meet or study in private.
 
@@ -80,6 +80,14 @@ Immediately beside the upper Thunderhawk berths are the **port and starboard Dro
 The planned Drop Pod provision is **twelve pods in total**, **six launch-ready** (three per side) plus **six in reserve or preparation** (three per side). This does not imply twelve simultaneous launch tubes. A standard troop pod is nominally for ten power-armored Astartes; **six ready pods could carry up to sixty** if filled to nominal capacity, but this is a design calculation, not a recorded deployment.
 
 **Connections:** Astartes living corridor ↔ upper launch gallery ↔ the local Thunderhawk berth and adjacent Drop Pod embarkation positions; reserve-pod maintenance and loading routes ↔ lower logistics. The exact tubes, reload rails and launch orientation are **not yet mapped**.
+
+### Three-tier sightline into the Grand Hangar
+
+At the aft end of the Astartes living and embarkation area, the **Chaplain or Reclusiarch can step onto a protected side-railed speaking overlook**, raised above the busy upper launch and staging galleries. The hangar is conceived as a **stepped open volume**: first the elevated speaking position, then the intermediate **Thunderhawk and Drop Pod embarkation/staging zones** reached from the Brotherhood residences, and beyond/below those the broad **main hangar deployment floor**. From the railing, the Chaplain can look **outward and down across the flight platforms and pod queues**, and further down to the principal assembly and vehicle-loading ground. He cannot see vertically through the platform immediately under his feet, so the sightlines must be designed with staggered edges and safe railings.
+
+This expands the source's existing grand observation gallery and upper/ lower hangar relationship; **it does not yet establish an additional literal full deck**, or relocate the previously planned four Thunderhawk positions. The most elaborate Sanctum-facing observation landing may be integrated into or connected to this speaking gallery when mapped. **Two upper Thunderhawk positions** and the upper Drop Pod embarkation remain at Brotherhood elevation, while the **two lower Thunderhawk positions and broad deployment ground** remain on the Hangar and Logistics Deck. Final guardrails, dimensions, relative offsets and whether separate raised platforms constitute an intervening mezzanine remain **working design details**.
+
+**Connections:** Brotherhood residential corridor and grand lift observation approaches ↔ raised side speaking/overlook area ↔ upper embarkation staging ↔ lower hangar by the **existing controlled personnel and freight routes**; no open civilian shortcut is implied.
 
 ## 7.4.6 Port and starboard allied wings
 
