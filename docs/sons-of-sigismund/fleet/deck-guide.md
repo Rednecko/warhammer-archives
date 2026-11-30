@@ -36,9 +36,9 @@ High and forward lie the ship's human-operated **bridge**, Shipmaster's normal b
 
 [Full Upper Command and Bridge walkthrough →](upper-command.md)
 
-## V. Mortal crew and services
+## V. Principal Mortal Crew Deck and distributed services
 
-The permanent mortal personnel live and work across **several** decks with their own quarters, messes, shrines, maintenance passages and service lifts; they are not confined to the allied barracks and do not share the Marshal's chambers.
+The permanent mortal crew's **main residential, mess, shrine and ordinary service facilities sit on one large dedicated Crew Deck below the cargo deck**. Smaller watch posts, utility passages, stairs, workshops and service lifts extend wherever required throughout the cruiser. The original draft's multi-deck residential concept is superseded by this later floor-plan choice.
 
 [Full Mortal Crew and Services walkthrough →](mortal-crew.md)
 
@@ -79,6 +79,6 @@ The underlying **Word draft remains an archival reference**. These wiki details 
 
 The **Grand Reclusiam** is a worship hall. The **Grand Strategium** is the operational war room **behind its paired doors**. The **bridge** is ship command. The **Marshal's Council Chamber** is private. The **Hall of Blades** is a ceremonial dueling hall, and the **two large arenas** and everyday **Brotherhood sparring rooms** are different facilities. The **training C&C rooms** command exercises only. **Relics are processed below** before entering the upper sanctum. **Crew, allied visitors and Marines have deliberately separate access routes**.
 
-The ship's literal deck count, hull geometry, launch tube orientation, hangar clearances, exact inventory, accommodations in use and personnel roster all remain **open**. The source record should be read as a **working architectural continuity archive**, not a finalized engineering specification.
+The main mortal living facilities are concentrated on **one large Crew Deck**, not distributed as several named habitation decks. Smaller service spaces and engineering access remain shipwide. The ship's literal deck count, hull geometry, launch tube orientation, hangar clearances, exact inventory, accommodations in use and personnel roster all remain **open**. The source record should be read as a **working architectural continuity archive**, not a finalized engineering specification.
 
 [Start at the uppermost bridge →](upper-command.md) · [Return to flagship overview →](righteous-crusader.md) · [Operational routes →](operational-routes.md)
