@@ -45,7 +45,7 @@ A **compact private chamber** adjoins the armory and sparring spaces for the vet
 **Connection:** Immediate training/armory zone ↔ supervising Sword Brother's chamber; a controlled route to the **shared training Command and Control gallery** described below. Whether the same veteran also has a general veteran room remains **open**; we must not count him twice in the active roster.
 
 !!! info "Residential capacity versus the actual organization"
-    The **original architectural layout** gives each suite **20 Neophyte + 10 Initiate berths** (nominal room capacity: **30**); across four suites, **80 Neophyte + 40 Initiate berths**. Our *later approved military plan* is **four Crusading Squads of 20 total** (one Sword Brother + 19 Initiates/Neophytes per squad). The ship may retain spare capacity, or we may revise the bed counts later. **The 30-berth draft is not a current squad roster.**
+    The **original architectural layout** gives each suite **20 Neophyte + 10 Initiate berths** (nominal room capacity: **30**); across four suites, **80 Neophyte + 40 Initiate berths**. **Retain all thirty sleeping berths in every suite by design.** They are extra room for recruitment and training surges, temporary reassignment, visiting or allied Astartes from other Chapters, suitable post-treatment recovery and in-processing/out-processing. Many beds may be unoccupied most of the time. The long-term **military strength remains four Crusading Squads of 20 total** (one Sword Brother plus 19 Initiates/Neophytes per squad), and the actual ratios among those 19 remain open. **Architectural spare capacity is not active troop strength.**
 
 ## 7.4.2 Shared training control galleries
 
