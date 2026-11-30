@@ -84,21 +84,27 @@ The ship carries a **separate medical complex for human patients**, supporting t
 
 **Connections:** Valkyrie-capable upper allied positions ↔ independent casualty lifts/ramps ↔ lower Mortal Medicae Wing; hangar's controlled casualty-reception route ↔ human treatment. This path does **not** traverse the Astartes barracks, Grand Reclusiam or Inner Sanctum.
 
-## 7.5.11 Rear security barracks, PDF-style detachment and hangar oversight
+## 7.5.11 Hangar support precinct — quarters, mess and security
 
-The **Hangar and Logistics Deck is a broad central working floor**, large enough to host more than the central flight platforms, arenas, motor pool and specialist wings. The updated design reserves a **separate secured residential and operational block toward the rear of this level** for an attached **PDF-style / shipboard defense and security contingent**. These are human guards and security staff who police the hangar, control authorized access and help supervise the treatment and movement of visiting or embarked Guardsmen. They can assist with **VIP escort and protection**, without gaining general access to the private Astartes residential precinct.
+At the **rear/outboard portion of the broad Hangar and Logistics Deck**, reserve part of the ample storage/service footprint for a **small, self-contained human support precinct**. It is a much smaller district than the principal Mortal Crew Deck below, intended for people whose ordinary duty requires them to be **on the flight deck or among incoming personnel every day**. They should not have to descend to the enginarium residential level just to sleep, eat, wash or change shift.
 
-Their rooms should be practical rather than monumental: **barracks, duty/check-in room, security briefing and dispatch office, equipment lockers, secure arms storage, rest and hygiene facilities, and appropriate guard posts**. These are **working room categories** for later mapping, not an approved troop count, named force or established Imperial Arbites precinct. The security contingent is **not interchangeable with the ship's main enginarium crew**, the ordinary bridge watch or the Astartes Household.
+Working rooms include **modest sleeping quarters, a small mess hall, washrooms, changing rooms, duty and briefing spaces, secured equipment lockers, appropriate arms storage, guard check-in and dispatch, and limited technical/servitor service rooms**. These are practical crew facilities, not new grand halls or a duplicate full residential floor. Their proximity to visitors and the prominent military landing areas implies **tidy, better-presented accommodations and duty uniforms/standards** than purely industrial engine-room workspaces, without a fixed formal dress code.
 
-**Connections:** Rear hangar security block ↔ protected hangar peripheral corridors ↔ flight-deck checkpoints, cargo and allied-transport access ↔ escorted VIP or allied liaison routes by controlled lifts. Separately gated adjoining **Astra Militarum staging/visitor spaces** may accommodate temporary activity on this wide central level; the existing allied residence wings above remain intact. **There is no routine public passage from the hangar security block to the Inner Sanctum.**
+### Flight technical teams
 
-The name **PDF** is provisionally descriptive. Whether this is a formal Planetary Defence Force attachment, a ship's armsmen/Chapter serf security detail, or a blended organization—and exactly who may detain, discipline or command visiting Guardsmen—will be settled with the personnel roster. It does **not** imply that arbitrary attached Guard regiments have been subsumed into the Sons of Sigismund.
+Hangar-duty engineers, aircraft mechanics, servitor attendants, artificers and designated **Tech-priests** work with **Thunderhawks, Drop Pods, hangar machinery and the Techmarine's forge**. Their small accommodations and mess are in this precinct; they use controlled side/service stairs and lifts to the **upper Brotherhood-elevation launch and servicing platforms** when required. They are **not** the deep engine maintenance crew, and these routes do **not** traverse Crusading Squad living rooms.
 
-## 7.5.12 Flight-bay engineering and servicing personnel
+**Connections:** Precinct quarters/mess ↔ maintenance office and work areas ↔ lower hangar aircraft servicing ↔ side lifts/stairs to upper launch galleries ↔ authorized forge/Techmarine interface. Final exact room positions remain open.
 
-Mortals who **work with Thunderhawks, Drop Pods, hangar logistics and aircraft maintenance** have access to the **separate outer flight-service corridor and small crew-quarters complex beside the Brotherhood upper flight level**. They can reach the lower main hangar by dedicated side passages and industrial lifts rather than crossing Astartes sleeping rooms. Specialized **Tech-priests, artificers and servitor maintenance stations** can operate at the hangar and forge interfaces, while engine-room mechanics primarily live and serve below on the main Mortal Crew Deck.
+### Military police, guards and arriving personnel
 
-**Connections:** Upper flight-support berths ↔ upper aircraft bays ↔ secure lower hangar workspaces ↔ forge/machinery support when permitted. Flight servicing and the ship's **deep propulsion-engineering department** remain different functions.
+A small **shipboard defense / PDF-style security or military-police complement** operates checkpoints on the **main hangar, cargo and allied arrivals**, escorts authorized VIPs, receives or supervises newly arrived Guard and support personnel, and maintains good order within the ship's visiting military areas. They have **their own barracks, guardroom, briefing and arms facilities** in this same precinct, distinct from the aircraft workers' duty spaces. Arrival, inspection, staging, and transit for incoming Guardsmen may connect to the broad hangar without making the precinct a permanent Allied Regiment barracks.
+
+**Connections:** Rear hangar security rooms ↔ guarded hangar peripheral corridors ↔ arrival checkpoints / visiting Guardsmen staging ↔ authorized VIP and allied lifts. No unrestricted route to the Marshal's Inner Sanctum or Space Marine barracks.
+
+The name **“PDF” remains descriptive** until we decide whether this is an actual Planetary Defence Force detachment, Chapter serf armsmen, ship's security, or a mixed organization. Likewise **“military police” describes their job**, not a claim of a specific Imperial Arbites posting or authority to command outside Guard formations. Exact personnel numbers, jurisdiction and dress protocols remain open.
+
+**Scale:** This is a **small minority** of mortal personnel. The bulk of engineering, life support, engine-room, core servitor maintenance and lower-deck security still belong on the **Mortal Crew Deck beneath the hangar**. The upper command/VIP guard and Shipmaster's staff quarter separately near the bridge.
 
 ## 7.5.13 A deployment and relic-recovery walkthrough
 
