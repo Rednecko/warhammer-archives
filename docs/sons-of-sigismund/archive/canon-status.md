@@ -20,6 +20,8 @@ The wiki is a living narrative. Status labels prevent old drafts, proposed figur
 - The recovered **relic sword** and **battle standard** were pivotal in his sustained morale campaign and public duel against an **original regional Ork Warboss**.
 - The duel enabled, rather than magically completed, a significant **Imperial regional victory**.
 - The order's flagship is the strike cruiser ***The Righteous Crusader***, functioning as mobile fortress-monastery and reliquary.
+- **Ship classification remains Adeptus Astartes strike cruiser (cruiser class)**: the hull was assigned and refitted, not built new; exterior shape, exact variant, dimensions, engines and weaponry remain open.
+- **The permanent human crew's main housing and communal facilities are concentrated on one principal Mortal Crew Deck** beneath the hangar; smaller service routes, local duty facilities and engineering compartments are placed where required throughout the vessel. This supersedes the original Word draft's generic multideck habitation proposal.
 - **Ten** founding Sword Brethren: six honor guards, two Crusader Squad veterans, one household duelist and one held in reserve for a later squad.
 - Original founding command includes a **Marshal, Emperor's Champion and Chaplain**; two attached Crusader Squads are **not yet permanently sworn**.
 - Permanent membership comes from an **Oath of Allegiance**, distinguished from the **Trial of Swords** and relic-specific custodianship vows.
@@ -36,7 +38,8 @@ The wiki is a living narrative. Status labels prevent old drafts, proposed figur
 
 - High Chaplain in Terminator armor, closely involved in frontline sermons and reliquary rites;
 - The Castellan's name, individual biography and exact historical appointment;
-- Extensive three-zone ship plan, including four future Brotherhood complexes, two combat arenas, planned hangar complements and allied accommodation;
+- Extensive three-zone Astartes core and a **single principal mortal crew deck**, plus distributed service and deep/aft engineering spaces; four future Brotherhood complexes, two combat arenas, planned hangar complements and allied accommodation;
+- **Provisional ship exterior direction**: imposing armored Space Marine cruiser silhouette, Gothic detailing, heavy prow and sternward drives, elevated bridge, hangar apertures, Black Templars heraldry and restrained Sigismund honors. These are art guidelines only, not a finalized hull pattern or dimensions;
 - Bridge visual direction: elevated Marshal's throne-like command dais with guards, large live tactical holodisplay, banks of human workstations and an armored panoramic orbital viewport (inspired by *Space Marine 2* and animated Warhammer scenes; final art/layout open);
 - Upper command circulation: **two flanking corridors down to the port/starboard Sanctum VIP wings** and a **separate guarded Astartes lift directly between the bridge and the Sanctum's Grand Strategium**;
 
