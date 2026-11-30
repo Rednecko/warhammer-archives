@@ -34,8 +34,9 @@ The wiki is a living narrative. Status labels prevent old drafts, proposed figur
 - Only **two Crusader Squads** are recorded in the original founding force; formations III and IV are reserved for future growth.
 - **Zero post-founding tabletop battles have been recorded.**
 
-- **Hangar/PDF security concept:** dedicated rear accommodation and guard-control rooms on the broad Hangar/Logistics Deck for access control, VIP escorts and allied/Guardsman oversight; final choice between a formal PDF detachment, ship's armsmen/Chapter serfs, or mixed organization remains open; do **not** call them established Adeptus Arbites.
-- **Upper flight-support complement:** outboard, separately gated mortal accommodation/duty rooms for aircraft support, Thunderhawk/Drop Pod maintenance, Tech-priests, artificers and servitor servicing; independent of Astartes beds and bridge staffing.
+- **Hangar/PDF security concept:** small guard barracks, check-in, arms storage and briefing offices **within the hangar support precinct** for access control, VIP escorts and Guardsman arrivals; formal PDF, ship's armsmen or mixed status unconfirmed; do **not** call them established Arbites.
+- **Lower-deck security:** main engineering/servitor-maintenance/hull crew deck has its **own dedicated guards and security base**, separate from hangar military police. **Most mortal crew live below the hangar**; approximately **78%** was offered as an illustrative figure, **not a ratified staffing fraction**.
+- **Hangar support complement:** a **small self-contained residential, mess and duty precinct carved out of the broad hangar-level outer/rear storage-service zone**, containing aircraft-support mechanics, Tech-priests working with the Techmarine, servitor/flight workers, military police and arrivals guards. Secure side stairs/lifts reach upper launch galleries, but **the primary accommodation is at the hangar level**, not an additional large flight crew residential deck. Higher appearance/presentation standards are a working concept.
 - **Command-side support complement:** protected side-wing rooms for bridge administrative officers, VIP attendants and their security near the upper VIP routes, separate from lower hangar security and engine crew.
 
 ## Working / proposed material
