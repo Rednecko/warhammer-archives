@@ -101,6 +101,14 @@ Three small landing/servicing positions are proposed at Brotherhood elevation **
 
 **Connections:** Allied wing ↔ local aircraft positions; allied wing ↔ independent ramps/lifts descending to the lower hangar/cargo level and **Mortal Medicae**, **not** through the Astartes residential spaces. Physical aircraft clearances and servicing arrangements remain open.
 
+### Outboard flight-support crew quarters and technical access
+
+**Separate from the allied troop barracks and separate from the Astartes central precinct**, the outer working corridors alongside the upper flight facilities can contain **small secure living and duty areas for the flight-service complement**. These are the mortals who must regularly be near Thunderhawks, Drop Pods, hangar machinery, flight operations and upper launch staging: aircrew support, maintainers, servitors, artificers and assigned **Tech-priests/Mechanicus specialists**.
+
+Their route is a **protected side/service corridor** leading directly to assigned aircraft bays and working stations, with controlled lifts to the lower hangar and Techmarine's forge when needed. They **do not use Crusading Squad sleeping quarters as public hallways**. They are also **not members of the bridge command watch or VIP guard contingent**; those personnel have their own command-side accommodations higher up.
+
+**Connections:** Outer Brotherhood/flight-service corridor ↔ technician duty rooms and berths ↔ controlled upper launch and hangar service positions ↔ lower industrial servicing routes. Final room count, port/starboard allocation and formal technical chain of command remain unassigned.
+
 ## 7.4.7 Training access and normal daily movement
 
 A brother wakes in his alcove, uses the equipment passage, draws wargear from the small armory, and practices in the sparring hall. For a larger exercise he takes the **dedicated squad training route** into the lower arena, observed by the training C&C gallery. For a sudden deployment he leaves by the main Astartes passage for a **Thunderhawk or Drop Pod** at Brotherhood elevation. For ordinary communal gathering he continues down the long residential spine to the **Great Brotherhood Hall**.
