@@ -39,6 +39,11 @@ The wiki is a living narrative. Status labels prevent old drafts, proposed figur
 - Extensive three-zone ship plan, including four future Brotherhood complexes, two combat arenas, planned hangar complements and allied accommodation;
 - Bridge visual direction: elevated Marshal's throne-like command dais with guards, large live tactical holodisplay, banks of human workstations and an armored panoramic orbital viewport (inspired by *Space Marine 2* and animated Warhammer scenes; final art/layout open);
 - Upper command circulation: **two flanking corridors down to the port/starboard Sanctum VIP wings** and a **separate guarded Astartes lift directly between the bridge and the Sanctum's Grand Strategium**;
+
+- Sanctum security: **the Grand Strategium is the normal required guarded passage before the Inner Sanctum** (paired Reclusiam doors → Strategium → one guarded rear arch); a restricted records lift may provide a protected service exception; segregated port/starboard VIP/bridge corridors have **no direct entry to Astartes private quarters**;
+- **Grand / High Archives** on the Inner Sanctum port wing mean restricted **sensitive data and records**, **not the separate High Relic Vault for physical artifacts**; exact archive name, suite boundaries and clearance list open;
+- **Retain all 30 berths in each of four Brotherhood bays** (20 Neophyte + 10 Initiate sleeping positions in the original layout) as deliberate surge, guest, transfer, recruitment and recovery capacity; retain **two 15-room veteran wings** for additional temporary and visiting Astartes, whether or not occupied; **military target remains four 20-Marine squads**;
+- The hangar's **working three-tier stepped sightline** allows the Chaplain/Reclusiarch to speak from an upper side-railed overlook across the intermediate upper launch galleries to the broad lower deployment floor; **no additional literal deck or unapproved landing craft is established**; exact relation of the Sanctum observation gallery and aft Brotherhood overlook needs mapping;
 - Timing, recruitment and personal roster necessary to reach the approved four-by-twenty target;
 - Guiding phrase **“Beacon of Faith and Wrath”** as possible formal motto;
 - Oath of Custodianship wording and commemorative prayers.
