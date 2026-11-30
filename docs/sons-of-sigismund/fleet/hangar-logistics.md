@@ -16,6 +16,14 @@ The **upper two Thunderhawk positions**—one port and one starboard—look into
 
 **Connections:** Lower deployment floor ↔ protected embarkation/marshaling approaches; broad **reinforced vehicle roadway** ↔ motor pool and cargo holds. Personnel use **port and starboard routes** and twin grand lift banks. Freight and aircraft servicing do not rely on those main passenger lifts.
 
+### Vertical deployment chamber — three stepped viewing and staging tiers
+
+From the lower hangar, a visitor can look **up** through the cavernous open deployment volume. The **broad main hangar deck** forms the lowest visible assembly/loading space; above it, an **intermediate stepped run of embarkation galleries** gives Space Marines access to the Thunderhawk and Drop Pod preparation areas from the Brotherhood Deck; **highest in the visible sequence**, a protected **side-railed Chaplain's speaking overlook** projects from the upper Astartes arrival/observation area toward the aft end of the living and embarkation precinct. This creates three **visual and operational tiers**, not necessarily three complete structural decks.
+
+A Chaplain or Reclusiarch can address brothers **across the intermediate launch and staging platforms** and the warriors on the **lower main deployment floor**. Stepped platforms make those angled sightlines possible even though he cannot see the patch of floor immediately below the railing. The observer's position should visually command the Thunderhawk loading areas and nearby Drop Pod embarkation lanes, rather than face an opaque wall of galleries.
+
+**Design preservation:** The original Word draft has **two upper Thunderhawk positions at Brotherhood elevation** and **two lower positions on this floor**, with **Drop Pods at the upper level**. The uppermost formal observation point is described as **Sanctum-facing**. The newer stepped speaking gallery is a **working sightline/landing refinement** of that same vertical hangar system; its exact physical relationship to the Sanctum landing and Brotherhood aft corridor remains to be mapped. Do **not** add an unapproved fifth Thunderhawk berth, new deck, or another set of Drop Pods.
+
 ## 7.5.2 Twin grand lifts and observation landings
 
 Two main personnel elevator banks flank the hangar—**port and starboard**—rather than dropping down the middle of the flight area. They connect important levels to observation positions overlooking the active floor. The most ornate observation position is Sanctum-facing, with armored glazing and room for a Chaplain to address deploying troops; the lower landing functions are deliberately more practical.
