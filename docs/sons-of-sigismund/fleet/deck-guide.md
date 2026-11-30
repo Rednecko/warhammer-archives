@@ -54,8 +54,8 @@ Deep/sternward engineering houses ship propulsion, major power, life support and
 |---|---|---|
 | Grand Reclusiam | ~160 standing Astartes | Not founding troop strength |
 | Great Brotherhood Hall | ~160 seated | One room with open arches, not several smaller halls |
-| Four Brotherhood suites | 20 Neophyte berths + 10 Initiate alcoves **each** | Original **30-berth suite design**; *later* military goal is 20 Marines **per** Crusading Squad |
-| Veteran wings | 15 rooms on each side, **30 total** | Marshal's six personal bodyguards sleep elsewhere |
+| Four Brotherhood suites | 20 Neophyte berths + 10 Initiate alcoves **each** | **30 berths deliberately retained** for recruitment surges, recovery, temporary attachments and guests; military goal is 20 Marines **per** squad |
+| Veteran wings | 15 rooms on each side, **30 total** | The Marshal's six guards live separately; all 30 rooms retained for reserve and visiting veterans |
 | Main arena pair | 2 independent, double-height halls | Lower fighting floors / upper training C&C |
 | Thunderhawk positions | 4: two lower, one upper port, one upper starboard | Position plan, not confirmed aircraft complement |
 | Drop Pods | 12: 3 ready + 3 reserve **per side** | **Six launch-ready**, not twelve in firing tubes |
@@ -64,6 +64,16 @@ Deep/sternward engineering houses ship propulsion, major power, life support and
 | Apothecarion | 30–40 wounded Astartes surge planning | Not simultaneous surgical stations |
 | Ship's bridge | ~25–40 mortal/servitor watch figure | Informal working estimate, not approved complement |
 | Supplies and endurance | ~1–2 years of routine stores under favorable, non-intensive conditions | Working aspiration; no detailed consumption or capacity verification |
+
+## Latest approved floor-plan notes
+
+The **upper command/bridge region** and **Sanctum** retain two segregated VIP-side routes (one port, one starboard) and the independent guarded Astartes command lift. The **Grand Strategium is the mandatory normal passage** between the Reclusiam and the Inner Sanctum; only a restricted records lift may provide controlled service access. The **Grand / High Archives in the Inner Sanctum port wing** are for privileged **data and records**, distinct from the **physical High Relic Vault**. VIP corridors are not backdoors into Astartes quarters.
+
+The **Brotherhood barracks remain thirty berths per suite**, and both general veteran wings retain **fifteen private rooms** each. This is deliberate **surge, rotation and authorized visitor capacity**, not evidence of larger active fighting squads.
+
+The **Grand Hangar** is visually **stepped into three viewing/staging tiers**: a protected **Chaplain's side-railed speaking position** high near the Brotherhood aft embarkation area; **intermediate Thunderhawk/Drop Pod preparation galleries**; and the **lower main deployment ground**. The preexisting **ornate Sanctum-facing observation position** remains part of this vertical sightline problem. Exact mezzanine/landing geometry remains **open**; the design still has only **four planned Thunderhawk positions split upper/lower**, and no additional permanent hangar deck is implied.
+
+The underlying **Word draft remains an archival reference**. These wiki details are now the **active working design**, with approved revisions superseding a conflicting early draft only where explicitly indicated.
 
 ## Mandatory continuity distinctions
 
