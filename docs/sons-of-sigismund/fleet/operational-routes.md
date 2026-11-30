@@ -22,7 +22,7 @@ For deployment, the same Initiate arms himself, joins the main Astartes corridor
 
 **Route:** Brotherhood quarters → armory → main Astartes corridor → upper hangar/Drop Pod embarkation → aircraft or ready pod.
 
-## 7.8.2a A Chaplain addresses a deployment across the hangar
+### Deployment address from the stepped overlook
 
 A Chaplain or Reclusiarch leaves the secured Astartes circulation at the aft end of the Brotherhood embarkation region and reaches a **raised, side-railed overlook**. He addresses Marines assembling around the **upper Thunderhawk and Drop Pod staging platforms**, with a longer, angled view down to those gathering on the **main hangar deployment floor**. The volume reads as **three stepped sightline tiers**: the upper preaching position, the launch/staging galleries, and the lower deployment ground. It is **not a new permanent intermediate deck** or a separate cathedral.
 
