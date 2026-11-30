@@ -1,35 +1,68 @@
-# Armageddon: two distinct histories
+# 9.1 Armageddon Campaign
 
-<div class="archive-page-label">Theater dossier · Continuity boundary</div>
+<div class="archive-page-label">Sons of Sigismund · Only initial campaign dossier</div>
 
-<span class="archive-status">Pre-founding history established</span> <span class="archive-status open">Post-founding campaign unplayed</span>
+<span class="archive-status">Historical founding context established</span> <span class="archive-status open">New household's tabletop campaign and results unplayed</span>
 
-Two very different phases of the order's story take place in the Armageddon theater. Keeping them separate is essential to the battle chronicle.
+**Campaign status:** Placeholder ready to receive real tabletop battle reports. **Campaign ID:** `SS-C001` (wiki filing convention; no battle result implied).
 
-## Before the founding: the Sword Brother's campaign
+Armageddon is the first theater associated with the Sons of Sigismund. Its importance begins **before** the household's commission and continues into the order's intended service in the war. The campaign archive deliberately separates those phases.
 
-The future Marshal, still a veteran Sword Brother, rallied failing defenders with a recovered standard, the relic sword and sustained battlefield leadership. His Initiates, Neophytes and Imperial comrades helped carry those efforts across the front.
+## Campaign at a glance
 
-After weeks of preparation, he forced an original regional Ork Warboss into a public duel and killed him. The resulting disorder gave Imperial defenders the opportunity to reclaim a **significant local sector** through prolonged counterattacks. **This did not conclude the planetary war.**
+| Field | Current entry |
+|---|---|
+| **Campaign title** | Armageddon |
+| **Campaign record ID** | SS-C001 |
+| **War zone** | Armageddon theater; precise region open |
+| **Players / armies** | Not recorded for post-founding games |
+| **Rules edition / mission pack** | To be filled from actual games |
+| **Start and end dates** | Not established |
+| **Game format** | Not established |
+| **Post-founding games** | **0** |
+| **W–L–D** | **0–0–0** |
+| **Scored victory points** | **None recorded** |
+| **Crusade progression / campaign standings** | None recorded |
+| **Narrative continuity** | See founding history below; no post-founding battle outcomes |
 
-These are *established backstory events*, occurring **before** the Sons of Sigismund existed as a commissioned household.
+## I. Historical prologue — before the founding
 
-## After the founding: the order's first crusade
+The future Marshal was a **Black Templars Sword Brother**, not yet the leader of the Sons of Sigismund. During fighting in the Armageddon theater he recovered an ancient sword and standard, inspired Imperial defenders, publicly defeated an original regional Ork Warboss, and helped enable a sustained **regional Imperial victory**.
 
-High Marshal Helbrecht's new household prepares its initial deployment from *The Righteous Crusader* in the continuing Armageddon war. The first assignment is to fight the Emperor's enemies while protecting and recovering threatened Imperial heritage.
+That is established **founding backstory**, not a match in this campaign's scored ledger. Its exact place, dates and individual engagements remain to be developed, and no tabletop points, player opponents or win records may be inferred from the narrative.
 
-**No post-founding battle has yet been played or recorded.** The first tabletop engagement will establish the first proper Sons of Sigismund entry in the campaign chronicle.
+[Read the full founding history →](../history/founding.md)
 
-| Record | Pre-commission campaign | Sons of Sigismund's first crusade |
-|---|---|---|
-| Leader | Veteran Sword Brother | Newly appointed Marshal |
-| Known enemy | Original, unnamed regional Ork Warboss | Not yet established |
-| Relic history | Recovery of sword and standard | No further recoveries recorded |
-| Outcome | Meaningful Imperial regional victory | **Not yet played** |
-| Battle honors | Belong to founder's prior service | **None recorded yet** |
+## II. After the commission — Sons of Sigismund campaign
 
-## Deliberately unresolved
+Following Helbrecht's commission, the new household has been entrusted with ***The Righteous Crusader*** and is intended to continue the Imperial war effort, including the safeguarding of relics and testimony.
 
-The exact Armageddon sector, campaign dating, Warboss's name, individual unit names and interactions with named official Armageddon campaigns require further decisions. They should be aligned with current published material before being presented as precise dates or crossovers.
+**No tabletop games have yet been entered under the Sons of Sigismund name.** Enemy factions, scenarios, successes, losses and any campaign rewards will be established by future games, not forecast as narrative facts.
 
-[Read the full founding account →](../history/founding.md) · [Open the campaign log →](index.md)
+### Battle log — scored games
+
+| Battle ID | Date | Opponent | Points | Mission | Our score | Their score | Outcome | Record |
+|---|---|---|---|---|---|---|---|---|
+| — | — | — | — | — | — | — | **Awaiting first game** | — |
+
+When an Armageddon game is played, create an individual battle page with the [battle report template](battle-log-template.md), put the exact results here, and then copy its row to the [master battle ledger](index.md).
+
+### Campaign progression
+
+| Unit or character | Starting state | Recorded game change | Current state | Source battle |
+|---|---|---|---|---|
+| — | Not entered | None | No campaign progress recorded | — |
+
+Use this only if the **actual campaign rules** being played have relevant honors, requisitions, experience, wounds, resources or other progression. Never assume a specific edition's mechanics.
+
+### Narrative chronicle
+
+*Reserved for approved, in-universe accounts inspired by documented games.*
+
+The field remains open until the first scored battle. The next scene does not need to be a victory; real defeats, narrow margins and extraordinary moments can all create useful history.
+
+### Unresolved campaign decisions
+
+The precise war zone, calendar dates, first opponent, army sizes, participating characters and campaign scoring format are all **open**. We should also determine whether we are narrating specific historical Armageddon events or an original local front, without forcing a crossover.
+
+[Campaign archive →](index.md) · [Battle record template →](battle-log-template.md) · [Reusable campaign template →](campaign-template.md)
