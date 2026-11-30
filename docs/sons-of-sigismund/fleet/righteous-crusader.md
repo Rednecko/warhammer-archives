@@ -8,7 +8,7 @@
 
 Her commanders value the ability to **deploy quickly, retrieve people and relics, and withdraw safely with irreplaceable cargo**. Although formidable in battle, she is not invulnerable; her mission does not require seeking unnecessary prolonged void engagements. Within the armored hull, the atmosphere is a deliberate collision of Imperial Gothic sanctity and working machinery: black-and-white crosses, devotional parchment, iron ribs, bulkheads, bronze, crimson, candlelit stone-like interiors and **yellow standards honoring Sigismund's Imperial Fists heritage**. The order's most treasured artifacts can be seen as part of its purpose, but are not casually exposed to visitors or carried through open cargo spaces.
 
-The ship is **far larger than the Sons of Sigismund themselves**. A compact Astartes fortress-monastery sits within the operations of a huge mortal crew and their service network. The **three principal Space Marine levels** are the **Sanctum of Sigismund**, the **Brotherhood Deck** and the **Grand Hangar and Logistics Deck**. A high-forward **bridge/command complex** lies above or ahead of them; the **principal Mortal Crew Deck** lies below the hangar, with small local duty spaces and service passages elsewhere; **engineering and drives** occupy deeper and sternward regions. Thus the six entries below are **a top-to-bottom walkthrough of principal regions, not a claim that the entire strike cruiser has exactly six literal floors**. The crew's **main residential deck is one large level**; technical passages, stairs and smaller service galleries occur wherever needed.
+The ship is **far larger than the Sons of Sigismund themselves**. A compact Astartes fortress-monastery sits within the operations of a huge mortal crew and their service network. The **three principal Space Marine levels** are the **Sanctum of Sigismund**, the **Brotherhood Deck** and the **Grand Hangar and Logistics Deck**. A high-forward **bridge/command complex** lies above or ahead of them; the **principal engineering/ship-maintenance crew deck** lies below the hangar, with **additional specialized mortal accommodation at the command/VIP, flight-deck and hangar security levels**; **engineering and drives** occupy deeper and sternward regions. Thus the six entries below are **a top-to-bottom walkthrough of principal regions, not a claim that the entire strike cruiser has exactly six literal floors**. Most heavy ship-maintenance crew housing is concentrated on one main level; specialized detachments live near their actual stations. Technical passages, stairs and smaller service galleries occur wherever needed.
 
 <div class="archive-quote">A fortress built to travel. A monastery built to fight.</div>
 
@@ -34,6 +34,22 @@ The **proposed visual heraldry** follows its owners: dark armor-toned hull surfa
 
 The underlying lore draft specifies **strike-cruiser identity and its purposes**, but explicitly leaves the **detailed external silhouette and class dimensions open**. The descriptive exterior above is therefore **working concept prose** to help future illustration, not a claim that we already selected the ship's final appearance.
 
+## Mortal personnel and security — where each group belongs
+
+The ship's **mortal population is organized by duty and access**, not simply packed into one lower accommodation district. This is the working plan for how the cruiser supports its Astartes, guests, aircraft and heavy machinery. Exact designations, rosters and staffing numbers remain **open**.
+
+| Working group | Primary duty and location | Access boundary |
+|---|---|---|
+| **Bridge and command personnel** | Shipmaster's officers, command watch, VIP reception support, designated bridge/VIP security and associated technical specialists; small controlled accommodation or duty rooms near the **upper command and VIP flanking corridors** | They may reach the bridge and designated guest-wing areas, **not** the Inner Sanctum or Astartes living quarters |
+| **Flight-deck and upper-hangar technical personnel** | Thunderhawk/Drop Pod aircraft maintenance, hangar flight crews, artificers, Tech-priest/Mechanicus support, servitors and necessary support workers; **separate outboard residential/work corridors alongside the Brotherhood and flight-bay levels** | They reach assigned flight decks and hangar support areas through secured side/service routes, **not** the private Crusading Squad barracks |
+| **Hangar-level security and visiting allied troops** | A **separate PDF-style / shipboard defense-security contingent** with controlled quarters toward the **rear of the broad Hangar and Logistics Deck**; checks cargo and flight-deck access, guards appropriate circulation, provides VIP escort/security and helps keep attached Guardsmen and visitors in order | Security posts along the hangar and allied/VIP routes; they do **not** receive automatic access to the Marshal's private Household |
+| **Core ship-maintenance and engine crew** | Main body of ratings, enginarium mechanics, life-support operators, servitor servicing, deep machinery technicians and other personnel who keep the hull functioning; **principal Mortal Crew Deck below the hangar** | Independent maintenance stairs, service corridors and engineering passages, no need for ordinary access through Astartes or flight areas |
+| **Temporary Astra Militarum / other visitors** | Allied troops in **existing secured outer Brotherhood-elevation wings**, with additional hangar-level staging and visiting/defense allocation to be mapped | Distinct from the permanent ship crew and any dedicated shipboard security detachment |
+
+The use of **“PDF” is a working organizational label** for the proposed defense and policing contingent: it does **not yet decide** whether they are formally Planetary Defence Force transfers, Chapter serf armsmen, or a mixed ship's security organization. Their precise jurisdiction, chain of command and relationship to invited Astra Militarum commanders will be written later. **Adepta Sororitas, Arbites, or named Mechanicus personnel are not automatically attached** merely because the layout needs guards or technical specialists.
+
+The **Hangar and Logistics Deck is intended to be a particularly broad, high-traffic central level**, making room for the distinct rear security barracks and access posts without turning the major flight/deployment floor into a continuous civilian dormitory. The Astartes precinct, VIP wing, military allied wing and working crew districts remain **separately gated**.
+
 ## Walk the cruiser from top to bottom
 
 <div class="archive-grid two">
@@ -53,7 +69,7 @@ The underlying lore draft specifies **strike-cruiser identity and its purposes**
 | **Sanctum** | Worship, leadership planning, records, relic security | The Hall of Blades is **not** everyday sparring |
 | **Brotherhood Deck** | Living, training, common hall and upper embarkation | Planned berths ≠ serving or sworn force strength |
 | **Hangar / Logistics** | Landing, cargo, two mass-combat arenas, medical, forge, relic intake | Four planned Thunderhawk positions across **two elevations** |
-| **Mortal Crew Deck** | One principal residential and civic level for permanent crew | Allied surge personnel ≠ full vessel crew; minor service corridors are distributed |
+| **Mortal Crew Deck** | Main residential level for engineering and ship-maintenance personnel | Specialized bridge, flight and security teams quarter near their working areas; allied contingents are separate |
 | **Engineering** | Actual cruiser machinery and technical departments | The Astartes Techmarine forge ≠ engine rooms |
 
 ## Established and working planning figures
@@ -94,7 +110,7 @@ A brother can walk from barracks to a squad armory, sparring room, large trainin
 
 ## Lower service and engineering arrangement
 
-The **principal Mortal Crew Deck** concentrates the permanent human crew's main barracks, messes, ordinary shrines, sanitation and shared amenities **on one substantial level beneath the cargo deck**. Smaller guard posts, utility closets, machinery access corridors, lifts, stairs, ladders and work areas may branch through other portions of the vessel as necessary. These passages are **not additional fully developed residential floors**. The main machinery, reactors and drives occupy **protected deeper or sternward engineering regions** rather than one decorative hall. [Crew deck →](mortal-crew.md) · [Engineering and drives →](engineering.md)
+The **principal Mortal Crew Deck** concentrates the engineering, engine-servicing and general ship-maintenance workforce, their barracks, messes, shrines and amenities **on one substantial level beneath the cargo deck**. Separate smaller living and working quarters support **upper bridge/VIP security and officers, flight-bay specialists and hangar-deck security** close to their duty areas. Smaller guard posts, utility closets, machinery access corridors, lifts, stairs, ladders and work areas may branch through other portions of the vessel as necessary. These passages are **not additional fully developed residential floors**. The main machinery, reactors and drives occupy **protected deeper or sternward engineering regions** rather than one decorative hall. [Crew deck →](mortal-crew.md) · [Engineering and drives →](engineering.md)
 
 ## Refitting and the outstanding blueprints
 
