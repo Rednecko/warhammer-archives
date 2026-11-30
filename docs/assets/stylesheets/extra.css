@@ -237,3 +237,53 @@ body { background:
 .org-four-squads .org-node { min-width:0; }
 @media (max-width:960px) { .org-four-squads { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media (max-width:620px) { .org-four-squads { grid-template-columns:1fr; } }
+
+/* Encyclopedia factbox: reusable right-side Codex Infobox, responsive on phones. */
+.md-typeset .codex-infobox {
+  float: right;
+  box-sizing: border-box;
+  width: min(19.3rem, 42%);
+  margin: .25rem 0 1.35rem 1.45rem;
+  border: 1px solid #735b3e;
+  border-top: 3px solid #bd915c;
+  background: linear-gradient(155deg,#232321,#131718 70%);
+  color: #e1d9cb;
+  box-shadow: 0 12px 35px rgba(0,0,0,.24);
+  overflow: hidden;
+  font-size: .68rem;
+  line-height: 1.45;
+}
+.md-typeset .codex-infobox__heading {
+  text-align:center; font-family:'Cinzel',Georgia,serif; font-size:1.05rem;
+  font-weight:700; color:#f3e0bc; padding:.9rem .6rem .15rem; letter-spacing:.035em;
+}
+.md-typeset .codex-infobox__subheading {
+  text-align:center; text-transform:uppercase; letter-spacing:.12em;
+  color:#a8a097; font-size:.53rem; padding:0 .5rem .65rem;
+}
+.md-typeset .codex-infobox__emblem {
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  background:radial-gradient(circle at 50% 45%,rgba(152,104,54,.24),transparent 65%),#171a1b;
+  padding: .75rem; border-top:1px solid #473d32; border-bottom:1px solid #51402b;
+}
+.md-typeset .codex-infobox__emblem img {
+  width: min(10rem,72%); max-height:10rem; object-fit:contain;
+  margin:0; filter:drop-shadow(0 4px 12px rgba(0,0,0,.4));
+}
+.md-typeset .codex-infobox__emblem span {color:#ada497;font-size:.55rem;line-height:1.45;text-align:center;margin-top:.55rem;}
+.md-typeset .codex-infobox__facts { margin:0; padding: .25rem .65rem .45rem; }
+.md-typeset .codex-infobox__facts>div { display:grid; grid-template-columns: 38% minmax(0,1fr); gap:.4rem;
+  border-bottom:1px solid rgba(180,145,101,.17); padding:.44rem .15rem; align-items:start; }
+.md-typeset .codex-infobox__facts>div:last-child {border-bottom:0;}
+.md-typeset .codex-infobox__facts dt { color:#c1a47c;font-weight:700; }
+.md-typeset .codex-infobox__facts dd { margin:0; overflow-wrap:anywhere; color:#e2ddd3; }
+.md-typeset .codex-infobox a { color:#efc48b; text-decoration:none; }
+.md-typeset .codex-infobox a:hover { text-decoration:underline; color:#ffe0ad; }
+.md-typeset .codex-infobox__links { padding:.75rem .8rem; border-top:1px solid #51402e; background:#1d1d1b; display:flex; flex-wrap:wrap; gap:.4rem .7rem; }
+.md-typeset .codex-infobox__links strong { display:block; flex-basis:100%; color:#c7aa80; font-size:.56rem; text-transform:uppercase; letter-spacing:.09em; }
+.md-typeset .codex-infobox__foot { padding:.7rem .85rem; color:#b1a79a; font-size:.55rem; line-height:1.55; border-top:1px solid rgba(180,145,101,.2); }
+@media (max-width: 760px) {
+  .md-typeset .codex-infobox { float:none; width:100%; margin:1rem 0 1.25rem; }
+  .md-typeset .codex-infobox__facts>div { grid-template-columns:35% minmax(0,1fr); }
+  .md-typeset .codex-infobox__emblem img { width:min(8rem,52%); }
+}
