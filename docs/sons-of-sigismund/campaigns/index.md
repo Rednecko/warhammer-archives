@@ -1,4 +1,4 @@
-# Campaigns and Battles — Tabletop Chronicle
+# 9.1 Campaigns and Battles — Tabletop Chronicle
 
 <div class="archive-page-label">Sons of Sigismund · Game results, campaign history and narrative after-action reports</div>
 
@@ -31,9 +31,9 @@ The archive supports competitive games, casual matches, Crusade campaign games a
 ## How the records fit together
 
 <div class="archive-grid two">
-  <a class="archive-card" href="armageddon/"><span class="card-index">9.1 · Campaign dossier</span><span class="card-title">Armageddon</span><span class="card-copy">Only current campaign; pre-founding historical narrative kept separate from any future scored games.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="battle-log-template/"><span class="card-index">9.2 · Tabletop tool</span><span class="card-title">Copy a battle record</span><span class="card-copy">Scorecard, battle-round breakdown, opponent and mission details, photos, factual recap and optional lore.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="campaign-template/"><span class="card-index">9.3 · Reusable structure</span><span class="card-title">Copy a campaign dossier</span><span class="card-copy">Campaign overview, linked battle index, standings, progress tracking and narrative continuity.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="armageddon/"><span class="card-index">9.2 · Campaign dossier</span><span class="card-title">Armageddon</span><span class="card-copy">Only current campaign; pre-founding historical narrative kept separate from any future scored games.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="battle-log-template/"><span class="card-index">9.3 · Tabletop tool</span><span class="card-title">Copy a battle record</span><span class="card-copy">Scorecard, battle-round breakdown, opponent and mission details, photos, factual recap and optional lore.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="campaign-template/"><span class="card-index">9.4 · Reusable structure</span><span class="card-title">Copy a campaign dossier</span><span class="card-copy">Campaign overview, linked battle index, standings, progress tracking and narrative continuity.</span><span class="card-arrow">↗</span></a>
   <a class="archive-card" href="../archive/canon-status/"><span class="card-index">Continuity</span><span class="card-title">Established versus proposed</span><span class="card-copy">Keep real played results apart from the founding Marshal's earlier fictional history.</span><span class="card-arrow">↗</span></a>
 </div>
 
