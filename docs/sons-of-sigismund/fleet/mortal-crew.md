@@ -1,54 +1,60 @@
-# 7.6 Mortal Crew and Service Decks
+# 7.6 Mortal Crew Residential and Service Deck
 
-<div class="archive-page-label">The Righteous Crusader · Human habitation and shipwide services</div>
+<div class="archive-page-label">The Righteous Crusader · One principal mortal habitation deck; services continue throughout the vessel</div>
 
-<span class="archive-status">Multideck functional region established</span> <span class="archive-status open">Crew complements, deck counts and watch schedules open</span>
+<span class="archive-status">Primary crew living deck agreed</span> <span class="archive-status open">Exact population and room measurements open</span>
 
-The cruiser is the home not only of a small Black Templars household but of an **immense supporting mortal population**. Below and around the three principal Astartes levels stretch the workaday regions of bridge officers, ratings, Chapter serfs, watchmen, technical specialists, Mechanicus personnel and servitors. Their labor keeps the cruiser alive in transit and in battle. This crew does **not** live inside the Sword Brethren's rooms, and their everyday routes do not cross the brotherhood's sacred chambers.
+Below the main Hangar and Logistics Deck lies **one principal Mortal Crew Deck**: the central residential and everyday service level for the human population permanently assigned to *The Righteous Crusader*. It is a vast, functional district aboard the cruiser rather than a Space Marine sanctuary. Ship's officers, ratings, Chapter serfs, guards, logisticians, technical hands, Mechanicus-associated specialists and servitors sustain the vessel. They have places to sleep, eat, wash, pray, receive treatment and pass their limited leisure time **on this primary crew level**.
 
-In the ship design, the principal mortal accommodation and service region lies **below the main cargo and hangar level**, with smaller quarters near critical stations distributed throughout the hull. This is explicitly **a multideck region**, not a single magically spacious floor. The exact number of people and literal deck assignments remain unconfirmed.
+The source Word draft originally envisioned a more diffuse **multideck habitation region**; the **later approved layout concentrates the main permanent crew residential and civic facilities on this single substantial deck**. That does **not** mean every machine attendant must return here between watches, or that the ship's total working footprint fits on one ordinary-sized floor. Local guard stations, duty alcoves, service workshops and occasional watch bunks may be placed wherever needed. **Service corridors, maintenance shafts, ramps, cable passages, ladders, stairs and smaller lifts can run through the entire cruiser**, but these are routes and technical spaces, not automatically extra separately named crew housing decks.
 
-## 7.6.1 Permanent crew quarters
+## 7.6.1 Principal habitation blocks
 
-Long residential corridors and subdivided watch accommodation provide sleeping, sanitation, storage and ordinary privacy suited to ship officers and ratings. Chapter serfs and security attendants may have separate accommodations or working stations depending on duty. They do not automatically share the living suites of Astartes.
+Long crew corridors lead into residential blocks containing individual or shared sleeping areas suited to each role, duty and status. Officer accommodation, ordinary ratings' berths, serf quarters and security accommodation may have different access rules. The exact balance between shared bunks and private cabins, the population and the numbered floor plan are **not yet finalized**.
 
-**Connections:** Independent **crew corridor and lift network** ↔ habitation ↔ shipboard workstations, bridge approaches, servicing and engineering regions. Exact local blocks and access-control layouts remain open.
+**Connections:** Main crew circulation corridors ↔ habitation passages ↔ nearby hygiene and communal services; controlled personnel lifts and stairs reach watch stations on other levels. The private Astartes residential complex above remains separately secured.
 
-## 7.6.2 Crew messes, recreation and ordinary life
+## 7.6.2 Mess halls, recreation and everyday gathering
 
-The permanent human population requires its own **mess halls, drinking water, sanitary systems, social and recreation spaces**, distinct from the Great Brotherhood Hall. These functions are part of the approved shipwide services concept, but the draft does **not** specify named halls, precise timetables or particular recreational rituals.
+The crew needs its own mess facilities, food and water distribution, sanitation, places for approved recreation and ordinary conversation, and sufficient storage for daily belongings. These functions occupy the crew's principal residential deck, **not** the Great Brotherhood Hall intended for the Space Marines.
 
-**Connections:** Crew habitation and local duty corridors ↔ mess and service nodes; secure service lifts convey supplies without intruding through the Sanctum or Brotherhood barracks.
+**Connections:** Main crew passages ↔ messes, service pantries, washrooms and common spaces; replenishment arrives by crew-controlled supply passages from the main logistics stores above. Individual room numbers and mess-hall names are still open.
 
-## 7.6.3 Shipboard shrines and spiritual service
+## 7.6.3 Shrines and spiritual care
 
-Human crew require places for devotion as well as places to work. The source establishes **crew shrines and ordinary religious services** in their own quarters, separate from the **Grand Reclusiam** used for major Astartes ceremonies. The identity and number of mortal chaplains or priests, if any, are open.
+Small shipboard shrines and areas for the human population's devotions sit among the residential and service spaces. Their ordinary use is separate from the **Grand Reclusiam** and the Marshal's guarded Sanctum. The identity and staffing of any dedicated mortal clergy remain to be written.
 
-**Connections:** Crew residential routes ↔ local shrines; any authorized visit to major upper sacred rooms is by controlled route, not open access.
+**Connections:** The crew corridors ↔ local shrines, with controlled access to other shipboard religious sites only where expressly authorized.
 
-## 7.6.4 Human medical care
+## 7.6.4 Crew first aid and the main Mortal Medicae
 
-Mortal medical services include local support throughout the crew zone, with the principal **Mortal Medicae Wing** situated closer to the **hangar and allied casualty routes** on the logistics level. This provides a practical place for evacuations without routing sick and injured humans into the Astartes Apothecarion.
+Everyday medical and first-aid rooms can serve the mortal crew here. Major surgery, mass-casualty intake and the primary **Mortal Medicae Wing** remain associated with the **Hangar and Logistics Deck**, close to allied embarkation and casualty routes. This is **not** the Astartes Apothecarion.
 
-**Connections:** Local crew facilities ↔ normal medical/service network ↔ principal Mortal Medicae via protected lifts and corridors. The exact individual transfer stations remain unmapped.
+**Connections:** Crew deck medical posts ↔ protected medical lifts and corridors ↔ principal Mortal Medicae above. Allied casualties arriving by aircraft can reach that wing directly from controlled hangar access without crossing the residential crew district.
 
-## 7.6.5 Stores, workshops and security
+## 7.6.5 Local supplies, security and workshops
 
-Long deployments depend on routine industrial maintenance and stores, local guard posts, small repair facilities, ration distribution and proper handling of consumables. The **main cargo and motor pool above** handle large loads, while crew areas maintain local supply and maintenance routes.
+The deck includes ordinary stores, watch posts, limited repair shops and service workrooms needed for a functioning crew population. Heavy vehicles, large cargo loading and the Techmarine's forge remain on the **Logistics Deck**, while the true ship machinery and drives are in the **engineering regions**, principally deeper and aft.
 
-**Connections:** Crew service passages ↔ cargo/freight lifts ↔ shipwide workshops and equipment locations. Access gates separate crew movement from Astartes living quarters, high-security archives and relic chambers.
+**Connections:** Crew shops and storerooms ↔ controlled service spines, supply lifts and freight delivery points. This network avoids the Marshal's Inner Sanctum, restricted High Archives, High Relic Vault and Astartes barracks.
 
-## 7.6.6 Allied troops are not the permanent crew
+## 7.6.6 The shipwide service passage network
 
-The outer allied wings on the **Brotherhood Deck** can accommodate visiting Astra Militarum formations, with a **working 200-person-per-wing capacity** and proposed **500-person surge** elsewhere. A possible deployment model of **300 Guardsmen and 200 supporting personnel** is **not** a standing garrison and **not** the thousands of crew and servitors that might be required for a large Imperial cruiser.
+The cruiser contains many **ordinary utility corridors, narrow maintenance passages, stair towers, ladders, shafts, minor freight lifts, void-access tubes and machinery galleries**. They pass between and around major functional levels wherever ship operation calls for them. We are **not** drawing each one as a separate full deck or creating an elaborate ceremonial description for it.
 
-The **173rd Armored Rangers** are a proposed allied formation for potential future shared lore, not proof that they have already embarked or fought alongside the Sons.
+**Connections:** Principal Crew Deck ↔ crew-only stairs and service lifts ↔ bridge approach and supporting command stations, hangar and stores, weapons/magazine support, life-support plant and deeper engineering. Sensitive areas retain appropriate locked boundaries and designated routes.
 
-## 7.6.7 A mortal watchman's route
+## 7.6.7 Guests, allies and permanent crew are different populations
 
-An off-duty rating leaves the work station by the ordinary crew passage, passes controlled service security, visits his assigned mess or habitation and returns to a scheduled watch through the crew lift system. The bridge officers have their own command approach above; maintenance teams can reach working machinery and industrial cargo from their service network. The ship is designed to be sustained **without the permanent crew parading through sacred Astartes living quarters**.
+Authorized Astra Militarum and other temporary Imperial forces have their **own guarded allied accommodation wings** at Brotherhood elevation, outside the Astartes precinct. The source's ~200 berths per allied wing and ~500-person surge concept are **not** the population of the permanent ship's crew. The proposed 173rd Armored Rangers contingent likewise remains an **allied possibility**, not an already embarked garrison.
 
-!!! warning "Open personnel record"
-    The permanent crew population is **not fixed**. The architectural volume suggests that an Imperial strike cruiser may have many thousands of human crew and servitors, but we have approved **no numerical complement**, officer roster, duty schedule or exact internal civic structure.
+The cruiser needs a substantial mortal workforce, but the **actual complement is undecided**. We will not infer a number from a generic Imperial warship example or count the allied support package as the ship's own operators.
 
-[Up: Hangar and Logistics ↑](hangar-logistics.md) · [Further aft/deeper: Engineering and Drives →](engineering.md) · [Flagship overview](righteous-crusader.md)
+## 7.6.8 A crew member's normal route
+
+A rating finishes a watch in one of the hull's working compartments, descends through a restricted service stair or lift to the **principal crew level**, goes to mess or local first aid, attends to personal needs in the habitation block and returns to duty. For routine work, this route requires **no entry into the Reclusiam, Grand Strategium, Brotherhood barracks or Inner Sanctum**.
+
+!!! note "Finalized layout principle versus open map"
+    **Established for the working wiki:** one main mortal crew habitation and civic deck; many simpler shipwide service passages and local duty facilities. **Still open:** exact size, total crew count, corridor drawings, guard stations, compartments, shifts, room names and any justified remote watch-bunk locations. This supersedes the original draft's implication of several complete dedicated mortal habitation decks.
+
+[Up: Hangar and Logistics ↑](hangar-logistics.md) · [Deeper/aft: Engineering and Drives →](engineering.md) · [Flagship overview](righteous-crusader.md)
