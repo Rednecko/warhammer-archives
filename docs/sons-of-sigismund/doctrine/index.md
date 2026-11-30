@@ -2,6 +2,8 @@
 
 <div class="archive-page-label">Order identity · Founding commission</div>
 
+**New reader:** [Fighting style — narrative and tabletop expression →](../identity/fighting-style.md) · [How to play with official Black Templars rules →](../identity/tabletop.md). This remains the deeper record of the household's mandate.
+
 <div class="archive-quote">Memory is not a treasure to be hidden from war. It is a duty carried into war.</div>
 
 The Sons of Sigismund are first and always **Black Templars**. Their specialization does not exempt them from the Eternal Crusade. High Marshal Helbrecht grants the founding Marshal a particular charge: seek endangered fragments of Imperial memory, preserve what can be saved, and make those relics a living source of resolve for the faithful.
