@@ -234,9 +234,9 @@ The ship is planned to accommodate allied Astra Militarum contingents. A narrati
 
 The Marshal's victory over the regional Ork Warboss is **pre-commission history** and is documented in [Chapter Origins](history/founding.md). It is not a victory attributed to the household after its creation.
 
-**Recorded post-founding tabletop battles: 0.** New campaign entries will document played engagements, their participants and consequences rather than assume results.
+**Recorded post-founding tabletop battles: 0.** The [Campaigns and Battles archive](campaigns/index.md) now contains an edition-neutral **scored tabletop battle ledger**, a separate space for **optional narrative battle reports**, and a **campaign subsection** for each theater. Armageddon is the only initial campaign and remains unplayed as the new household.
 
-[Campaign chronicle →](campaigns/index.md) · [Battle-report template →](campaigns/battle-log-template.md)
+[Scored battle archive →](campaigns/index.md) · [Armageddon campaign →](campaigns/armageddon.md) · [Reusable battle scoring and lore template →](campaigns/battle-log-template.md) · [Reusable campaign template →](campaigns/campaign-template.md)
 
 ## 10. Gallery and miniatures {#gallery-and-miniatures}
 
