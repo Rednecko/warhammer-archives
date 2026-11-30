@@ -40,4 +40,4 @@ A warrior's armor can eventually display his **oaths, campaign participation and
 | Weapon casing colors | **Open** |
 | Formal motto and battle cry | **Open**; “Beacon of Faith and Wrath” is a working guiding identity, not an adopted motto |
 
-[Armor and painting methods →](armor-schemes.md) · [Ranks and offices →](chain-of-command.md) · [Trial of Swords →](../traditions/index.md)
+[Quick visual and rank guide →](../identity/heraldry-and-ranks.md) · [Armor and painting methods →](armor-schemes.md) · [Ranks and offices →](chain-of-command.md) · [Trial of Swords →](../traditions/index.md)
