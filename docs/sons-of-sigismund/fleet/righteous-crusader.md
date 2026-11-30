@@ -4,13 +4,35 @@
 
 <span class="archive-status">Vessel and role established</span> <span class="archive-status open">Deck geometry and vessel inventory are working plans</span>
 
-***The Righteous Crusader*** is an **existing Black Templars strike cruiser** entrusted to the Sons of Sigismund by authority of High Marshal Helbrecht in connection with their founding around the Armageddon theater. It was **assigned and refitted**, not built from scratch by the small new household. For the Sons, the vessel is **warship, monastery, living quarters, headquarters, training ground, archive, reliquary and the means of taking their crusade from one threatened world to the next**. It is not simply the box that carries their miniatures into battle: its architecture is intended to express everything their Marshal believes about faith, memory, duty and brotherhood.
+***The Righteous Crusader*** is an **existing Black Templars strike cruiser** entrusted to the Sons of Sigismund by authority of High Marshal Helbrecht after the future Marshal's pre-commission Armageddon campaign. **[Read the founding of the Sons of Sigismund and the commission of their flagship →](../history/founding.md)** It was **assigned and refitted**, not built from scratch by the small new household. For the Sons, the vessel is **warship, monastery, living quarters, headquarters, training ground, archive, reliquary and the means of taking their crusade from one threatened world to the next**. It is not simply the box that carries their miniatures into battle: its architecture is intended to express everything their Marshal believes about faith, memory, duty and brotherhood.
 
 Her commanders value the ability to **deploy quickly, retrieve people and relics, and withdraw safely with irreplaceable cargo**. Although formidable in battle, she is not invulnerable; her mission does not require seeking unnecessary prolonged void engagements. Within the armored hull, the atmosphere is a deliberate collision of Imperial Gothic sanctity and working machinery: black-and-white crosses, devotional parchment, iron ribs, bulkheads, bronze, crimson, candlelit stone-like interiors and **yellow standards honoring Sigismund's Imperial Fists heritage**. The order's most treasured artifacts can be seen as part of its purpose, but are not casually exposed to visitors or carried through open cargo spaces.
 
-The ship is **far larger than the Sons of Sigismund themselves**. A compact Astartes fortress-monastery sits within the operations of a huge mortal crew and their service network. The **three principal Space Marine levels** are the **Sanctum of Sigismund**, the **Brotherhood Deck** and the **Grand Hangar and Logistics Deck**. A high-forward **bridge/command complex** lies above or ahead of them; permanent **mortal habitation** extends below and throughout the hull; **engineering and drives** occupy deeper and sternward regions. Thus the six entries below are **a top-to-bottom walkthrough of functional deck regions, not a claim that the entire strike cruiser has exactly six literal floors**.
+The ship is **far larger than the Sons of Sigismund themselves**. A compact Astartes fortress-monastery sits within the operations of a huge mortal crew and their service network. The **three principal Space Marine levels** are the **Sanctum of Sigismund**, the **Brotherhood Deck** and the **Grand Hangar and Logistics Deck**. A high-forward **bridge/command complex** lies above or ahead of them; the **principal Mortal Crew Deck** lies below the hangar, with small local duty spaces and service passages elsewhere; **engineering and drives** occupy deeper and sternward regions. Thus the six entries below are **a top-to-bottom walkthrough of principal regions, not a claim that the entire strike cruiser has exactly six literal floors**. The crew's **main residential deck is one large level**; technical passages, stairs and smaller service galleries occur wherever needed.
 
 <div class="archive-quote">A fortress built to travel. A monastery built to fight.</div>
+
+## Vessel identification and exterior
+
+| Record | Classification and status |
+|---|---|
+| **Vessel name** | *The Righteous Crusader* |
+| **Type** | **Adeptus Astartes strike cruiser**, a Space Marine cruiser-class warship |
+| **Affiliation** | Black Templars; serving the Sons of Sigismund crusading household |
+| **Acquisition** | Pre-existing hull **assigned and refitted**, not newly constructed |
+| **Commissioning context** | High Marshal Helbrecht's authorization following the Marshal's Armageddon actions |
+| **Operational role** | Rapid Space Marine deployment, relic recovery, secure transportation, mobile fortress-monastery and defensible warship |
+| **Exact hull pattern or subclass** | **Not chosen**; do not call it a battle barge or invent a named variant |
+| **Length, displacement, armament and drive specifications** | **Unspecified**; do not infer them from another named ship |
+| **Exterior silhouette, prow and livery** | **Working visual design below**, not a finalized reference drawing |
+
+### Seen from outside
+
+From a distance, *The Righteous Crusader* should read unmistakably as a **Space Marine strike cruiser**, not as an Imperial Guard transport or an immense battle barge. Its exterior direction is that of a long, imposing armored Gothic warship, with a **heavy warlike prow, layered hull plating, defensive structures, an elevated command superstructure, and sternward propulsion machinery**. The armored upper bridge described inside the ship should have a convincing place in that silhouette. The vessel's immense vertical launch spaces and shipboard hangars must likewise make sense when an eventual exterior drawing shows where aircraft leave the hull.
+
+The **proposed visual heraldry** follows its owners: dark armor-toned hull surfaces, bold **Black Templars crosses**, occasional white marking, and restrained yellow standards or Sigismund-related honors. Gothic arches, shrine-like architectural details and illuminated armored windows can give the warship its fortress-monastery character. These are **suggested art directions**, not yet a formally approved exterior color plate. A future exterior diagram should identify the **prow, bridge, aft drives, broad hangar launch zones, and any chosen weapons batteries** without presuming a particular cannon count, ventral launch arrangement or exact hull class variation.
+
+The underlying lore draft specifies **strike-cruiser identity and its purposes**, but explicitly leaves the **detailed external silhouette and class dimensions open**. The descriptive exterior above is therefore **working concept prose** to help future illustration, not a claim that we already selected the ship's final appearance.
 
 ## Walk the cruiser from top to bottom
 
@@ -19,7 +41,7 @@ The ship is **far larger than the Sons of Sigismund themselves**. A compact Asta
   <a class="archive-card" href="../sanctum/"><span class="card-index">7.3 · Principal sacred level</span><span class="card-title">Sanctum of Sigismund</span><span class="card-copy">Reclusiam, Hall of Blades, Hall of Vigil, Grand Strategium, Inner Sanctum, High Relic Vault, VIP wings.</span><span class="card-arrow">↗</span></a>
   <a class="archive-card" href="../brotherhood/"><span class="card-index">7.4 · Residential and upper flight level</span><span class="card-title">Brotherhood Deck</span><span class="card-copy">Four future barracks complexes, training spaces, veteran wings, Great Brotherhood Hall, upper Thunderhawks, Drop Pods and allied quarters.</span><span class="card-arrow">↗</span></a>
   <a class="archive-card" href="../hangar-logistics/"><span class="card-index">7.5 · Main industrial level</span><span class="card-title">Grand Hangar and Logistics</span><span class="card-copy">Lower Thunderhawks, twin lifts, two arena floors, vehicle and stores complex, Apothecarion, forge, relic examination and mortal medicae.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="../mortal-crew/"><span class="card-index">7.6 · Multideck crew services</span><span class="card-title">Mortal Crew and Services</span><span class="card-copy">Ratings, serfs, habitation, food, shrines, medical provision and independent support routes.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="../mortal-crew/"><span class="card-index">7.6 · Main crew residential deck</span><span class="card-title">Mortal Crew and Services</span><span class="card-copy">One large living deck for ratings, serfs, messes, shrines, first aid and daily services, plus smaller shipwide maintenance routes.</span><span class="card-arrow">↗</span></a>
   <a class="archive-card" href="../engineering/"><span class="card-index">7.7 · Deep and sternward regions</span><span class="card-title">Engineering and Drives</span><span class="card-copy">Main propulsion, power, environment, major machinery, technical maintenance and protected ship weapon support.</span><span class="card-arrow">↗</span></a>
 </div>
 
@@ -31,7 +53,7 @@ The ship is **far larger than the Sons of Sigismund themselves**. A compact Asta
 | **Sanctum** | Worship, leadership planning, records, relic security | The Hall of Blades is **not** everyday sparring |
 | **Brotherhood Deck** | Living, training, common hall and upper embarkation | Planned berths ≠ serving or sworn force strength |
 | **Hangar / Logistics** | Landing, cargo, two mass-combat arenas, medical, forge, relic intake | Four planned Thunderhawk positions across **two elevations** |
-| **Mortal Service Decks** | Permanent crew habitation, worship, messes and support | Allied surge personnel ≠ full vessel's human crew |
+| **Mortal Crew Deck** | One principal residential and civic level for permanent crew | Allied surge personnel ≠ full vessel crew; minor service corridors are distributed |
 | **Engineering** | Actual cruiser machinery and technical departments | The Astartes Techmarine forge ≠ engine rooms |
 
 ## Established and working planning figures
@@ -69,6 +91,10 @@ The normal journey from the sacred levels descends through guarded **port/starbo
 A brother can walk from barracks to a squad armory, sparring room, large training arena or upper flight gallery without crossing the cargo yard. A relic enters by a **secure reception and quarantine route** beside the Techmarine forge and proceeds to archives or the High Relic Vault only after authorization. The mortal crew and allied forces have distinct pathways.
 
 [Cross-deck routes and daily operations →](operational-routes.md) · [Compact architectural register and provisional diagram →](deck-guide.md)
+
+## Lower service and engineering arrangement
+
+The **principal Mortal Crew Deck** concentrates the permanent human crew's main barracks, messes, ordinary shrines, sanitation and shared amenities **on one substantial level beneath the cargo deck**. Smaller guard posts, utility closets, machinery access corridors, lifts, stairs, ladders and work areas may branch through other portions of the vessel as necessary. These passages are **not additional fully developed residential floors**. The main machinery, reactors and drives occupy **protected deeper or sternward engineering regions** rather than one decorative hall. [Crew deck →](mortal-crew.md) · [Engineering and drives →](engineering.md)
 
 ## Refitting and the outstanding blueprints
 
