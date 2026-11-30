@@ -96,6 +96,7 @@ The **Sons of Sigismund** are a homebrew **Black Templars crusading household** 
     <li><a href="#notable-individuals">Notable individuals</a></li>
     <li><a href="#relics-and-reliquary">Relics and reliquary</a></li>
     <li><a href="#fleet-and-fortress-monastery">Fleet and fortress-monastery</a></li>
+    <li><a href="#daily-life-aboard-the-righteous-crusader">Daily Life Aboard the Righteous Crusader</a></li>
     <li><a href="#allies-and-imperial-relations">Allies and Imperial relations</a></li>
     <li><a href="#campaigns-and-battles">Campaigns and battles</a></li>
     <li><a href="#gallery-and-miniatures">Gallery and miniatures</a></li>
@@ -254,7 +255,20 @@ The design features **three principal Astartes levels**, plus a high-forward bri
 
 [**Open the full flagship dossier →**](fleet/righteous-crusader.md) · [Movement and daily operations →](fleet/operational-routes.md) · [Existing concept diagram and register →](fleet/deck-guide.md)
 
-## 8. Allies and Imperial relations {#allies-and-imperial-relations}
+## 8. Daily Life Aboard *The Righteous Crusader* {#daily-life-aboard-the-righteous-crusader}
+
+The [**Daily Life book**](daily-life/index.md) is an extended, **twelve-chapter fictional and cultural walkthrough** of the Household and the mortal population aboard the ship. It explores daily watches, the Great Brotherhood Hall, Neophyte mentorship, the Hall of Blades and **Trial of Swords**, prayers and the Hall of Vigil, relic reception and archival responsibilities, armor maintenance, training, the multi-tier hangar, engineering crew, security, shipboard command, medical recovery and the rare moments when warriors can be quietly themselves.
+
+Much of the long-form prose is **original working fiction**, explicitly distinguished from already approved lore and real tabletop outcomes. The final chapter contains **connected scenes and a review ledger**, ready for detailed critique.
+
+<div class="archive-grid two">
+  <a class="archive-card" href="daily-life/"><span class="card-index">Start of Volume</span><span class="card-title">Daily Life — Read the Book</span><span class="card-copy">A chapter-by-chapter guide to the life of the Sons and the people who keep their cruiser alive.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="daily-life/vignettes-and-review-ledger/"><span class="card-index">Editorial pass</span><span class="card-title">Scenes & Review Ledger</span><span class="card-copy">New rituals, character moments, lived-in shipboard details and an organized list of proposals to accept or change.</span><span class="card-arrow">↗</span></a>
+</div>
+
+[How the warriors train →](daily-life/training-and-readiness.md) · [The Trial of Swords →](daily-life/blades-and-trials.md) · [Life of a relic →](daily-life/relics-and-archives.md) · [Mortals and security →](daily-life/mortal-crew-and-security.md)
+
+## Allied and Imperial Relations {#allies-and-imperial-relations}
 
 The household remains answerable within the Black Templars and may serve alongside other crusades. The founding Marshal's cooperation with Imperial Guard officers on Armageddon informs the order's respect for faithful mortal defenders.
 
