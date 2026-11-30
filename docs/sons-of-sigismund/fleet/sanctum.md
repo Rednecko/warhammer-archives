@@ -48,11 +48,13 @@ Authorized allied commanders can attend specific briefings without gaining unres
 
 A central Gothic arch beyond the Strategium's hololith marks a second, stricter boundary. Permission to attend a briefing in the Strategium **does not** authorize entry. Past this gate lies the compact personal heart of the order.
 
+**The Grand Strategium is the mandatory controlled approach to the Inner Sanctum.** The normal route is **Grand Reclusiam → two guarded rear doors → Grand Strategium → one guarded rear arched gateway → Inner Sanctum**. There is **no alternative ordinary hallway or VIP wing entrance** to the private residential and archival precinct. The restricted archive lift serving protected records elsewhere is a **secured service exception**, not a public back entrance.
+
 ### Port residential and archive passage
 
 The **Marshal's chambers and study**, his **household guard station**, the **Castellan's proposed quarters**, and the **Grand Archives/Data Repository** occupy this side. The **six personal Sword Brethren bodyguards**, conceptualized as Bladeguard veterans in the ship design, are quartered **here with the Marshal's Household**. They are **not** counted among the thirty general veteran chambers on the Brotherhood Deck.
 
-The **Grand Archives** hold records and reference material requiring restricted access; they are different from the publicly browsable books and data-slates of the Great Brotherhood Hall. A **private archive lift** connects to supporting record storage elsewhere on the ship, although its lower landing is not final.
+The port-wing **Grand Archives / High Archives** are a real, **restricted data and records facility**: irreplaceable Imperial testimony, sensitive campaign intelligence, high-value data repositories and other documentation intended for **authorized senior Astartes and leadership eyes only**. This is **not** a physical relic store, and is distinct from the **High Relic Vault** at the rear of the Inner Sanctum and the publicly accessible reference material in the Great Brotherhood Hall. The final preferred title, security partitions and precise qualifications for archival access remain open. A **private, secured archive lift** connects to supporting records elsewhere on the ship, although its lower landing is not final.
 
 **Connections:** Inner Sanctum central passage ↔ Marshal's suite/study, guard station, Castellan quarters and Grand Archives; Grand Archives ↔ dedicated restricted records lift.
 
@@ -73,6 +75,8 @@ At the far, most tightly controlled end of the Inner Sanctum stands the **High R
 ## 7.3.8 VIP and command-liaison wings
 
 **Port and starboard flanking guest wings** belong on this broad Sanctum level, **outside** the Inner Sanctum. A handful of austere private suites, small meeting rooms and reception spaces accommodate allied commanders, visiting Astartes officers and Imperial dignitaries. Their normal routes rise toward the upper bridge complex via **controlled command passages** and give invited guests a supervised approach to the Strategium.
+
+**Physical segregation:** At either **port or starboard grand personnel lift landing**, an authorized visitor turns into that **same-side flank corridor**, follows it along the outer Sanctum into its own VIP/liaison wing, and can continue upward to the bridge command region. The two flanking corridors **do not connect directly to Space Marine quarters, the inner Brotherhood residential routes, or the Marshal's Inner Sanctum**. Any invited access to the Strategium requires an explicitly controlled crossing; it never opens a passage to the private rear arch.
 
 **Connections:** Both **port and starboard** guest/liaison corridors ↔ ordinary rising bridge-command approaches, and ↔ authorized Strategium access for a specifically invited council attendee. The dedicated **Astartes command lift** is instead reached from the **Grand Strategium itself**. Neither the guest corridors nor their bridge access lead freely into the Marshal's private quarters, High Relic Vault, Chaplaincy or archives.
 
