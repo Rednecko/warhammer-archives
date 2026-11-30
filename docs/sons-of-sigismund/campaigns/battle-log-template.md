@@ -1,4 +1,4 @@
-# 9.2 Battle Report Template — Game Score + Lore
+# 9.3 Battle Report Template — Game Score + Lore
 
 <div class="archive-page-label">Reusable template · Accurate match record first, optional fiction second</div>
 
