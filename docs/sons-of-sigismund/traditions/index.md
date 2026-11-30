@@ -50,3 +50,6 @@ The Hall of Vigil is the ship's working memorial and mourning space. A fallen br
   <a class="archive-card" href="../organization/heraldry/"><span class="card-index">Battle dress</span><span class="card-title">Heraldry & yellow honors</span><span class="card-copy">The right to yellow belongs to Sword Brethren, but it is never compulsory.</span><span class="card-arrow">↗</span></a>
   <a class="archive-card" href="../relics/custodianship/"><span class="card-index">Sacred heritage</span><span class="card-title">Oaths of custodianship</span><span class="card-copy">How the order remembers, studies and protects entrusted artifacts.</span><span class="card-arrow">↗</span></a>
 </div>
+
+
+For a **long-form original narrative treatment** of the formal Hall of Blades, mentorship, Chaplaincy and remembrance, see [Daily Life: the Trial of Swords](../daily-life/blades-and-trials.md) and [Reclusiam and Hall of Vigil](../daily-life/prayer-and-remembrance.md). These are creative working expansions; this page remains the **source of established rites**.
