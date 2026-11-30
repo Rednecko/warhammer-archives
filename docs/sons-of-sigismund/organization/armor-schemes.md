@@ -51,4 +51,4 @@ When actual miniature photos are ready, this page can gain **front/back visual r
 
 <div class="archive-strip"><strong>Do not confuse heraldry with paint technique.</strong> Heraldry determines *who may wear what and why*. The paint recipe determines *how to reproduce the chosen look on a miniature*.</div>
 
-[Heraldry and honors →](heraldry.md) · [Chapter Organization overview →](index.md)
+[Start-here painting guide →](../identity/paint-and-build.md) · [Heraldry and honors →](heraldry.md) · [Chapter Organization overview →](index.md)
