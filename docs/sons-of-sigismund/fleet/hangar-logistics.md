@@ -84,7 +84,23 @@ The ship carries a **separate medical complex for human patients**, supporting t
 
 **Connections:** Valkyrie-capable upper allied positions ↔ independent casualty lifts/ramps ↔ lower Mortal Medicae Wing; hangar's controlled casualty-reception route ↔ human treatment. This path does **not** traverse the Astartes barracks, Grand Reclusiam or Inner Sanctum.
 
-## 7.5.11 A deployment and relic-recovery walkthrough
+## 7.5.11 Rear security barracks, PDF-style detachment and hangar oversight
+
+The **Hangar and Logistics Deck is a broad central working floor**, large enough to host more than the central flight platforms, arenas, motor pool and specialist wings. The updated design reserves a **separate secured residential and operational block toward the rear of this level** for an attached **PDF-style / shipboard defense and security contingent**. These are human guards and security staff who police the hangar, control authorized access and help supervise the treatment and movement of visiting or embarked Guardsmen. They can assist with **VIP escort and protection**, without gaining general access to the private Astartes residential precinct.
+
+Their rooms should be practical rather than monumental: **barracks, duty/check-in room, security briefing and dispatch office, equipment lockers, secure arms storage, rest and hygiene facilities, and appropriate guard posts**. These are **working room categories** for later mapping, not an approved troop count, named force or established Imperial Arbites precinct. The security contingent is **not interchangeable with the ship's main enginarium crew**, the ordinary bridge watch or the Astartes Household.
+
+**Connections:** Rear hangar security block ↔ protected hangar peripheral corridors ↔ flight-deck checkpoints, cargo and allied-transport access ↔ escorted VIP or allied liaison routes by controlled lifts. Separately gated adjoining **Astra Militarum staging/visitor spaces** may accommodate temporary activity on this wide central level; the existing allied residence wings above remain intact. **There is no routine public passage from the hangar security block to the Inner Sanctum.**
+
+The name **PDF** is provisionally descriptive. Whether this is a formal Planetary Defence Force attachment, a ship's armsmen/Chapter serf security detail, or a blended organization—and exactly who may detain, discipline or command visiting Guardsmen—will be settled with the personnel roster. It does **not** imply that arbitrary attached Guard regiments have been subsumed into the Sons of Sigismund.
+
+## 7.5.12 Flight-bay engineering and servicing personnel
+
+Mortals who **work with Thunderhawks, Drop Pods, hangar logistics and aircraft maintenance** have access to the **separate outer flight-service corridor and small crew-quarters complex beside the Brotherhood upper flight level**. They can reach the lower main hangar by dedicated side passages and industrial lifts rather than crossing Astartes sleeping rooms. Specialized **Tech-priests, artificers and servitor maintenance stations** can operate at the hangar and forge interfaces, while engine-room mechanics primarily live and serve below on the main Mortal Crew Deck.
+
+**Connections:** Upper flight-support berths ↔ upper aircraft bays ↔ secure lower hangar workspaces ↔ forge/machinery support when permitted. Flight servicing and the ship's **deep propulsion-engineering department** remain different functions.
+
+## 7.5.13 A deployment and relic-recovery walkthrough
 
 Before deployment, the marines assemble in their quarters above, draw wargear and move through the **Brotherhood launch galleries** toward Drop Pods or Thunderhawks. At the lower level, heavy equipment teams load vehicles, ammunition and cargo along the reinforced roadway. After a raid, casualties are diverted immediately to the proper Astartes or mortal medical route; cargo and artifacts proceed to the protected reception chain. Relics are not pronounced sacred by simply arriving aboard—the receiving and examination process comes first.
 
