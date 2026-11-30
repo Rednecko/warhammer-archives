@@ -53,6 +53,14 @@ nav:
   - The Archive: index.md
   - Sons of Sigismund:
       - Overview: sons-of-sigismund/index.md
+      - "0. Identity & Field Guide":
+          - "Start Here — Household Identity": sons-of-sigismund/identity/index.md
+          - "0.1 Ethos, Motto & Symbols": sons-of-sigismund/identity/ethos-and-symbols.md
+          - "0.2 Heraldry, Armor & Rank": sons-of-sigismund/identity/heraldry-and-ranks.md
+          - "0.3 Fighting Style": sons-of-sigismund/identity/fighting-style.md
+          - "0.4 Tabletop Field Guide": sons-of-sigismund/identity/tabletop.md
+          - "0.5 Build & Paint": sons-of-sigismund/identity/paint-and-build.md
+          - "0.6 Reusable Army Guide Template": sons-of-sigismund/identity/field-guide-template.md
       - "1. Chapter Origins": sons-of-sigismund/history/founding.md
       - "2. Chapter Organization":
           - "Organization Overview": sons-of-sigismund/organization/index.md
