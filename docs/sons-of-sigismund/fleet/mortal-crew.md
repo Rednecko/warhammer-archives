@@ -32,6 +32,12 @@ Everyday medical and first-aid rooms can serve the mortal crew here. Major surge
 
 **Connections:** Crew deck medical posts ↔ protected medical lifts and corridors ↔ principal Mortal Medicae above. Allied casualties arriving by aircraft can reach that wing directly from controlled hangar access without crossing the residential crew district.
 
+### Lower-deck security and maintenance guards
+
+The **main engineering and hull-maintenance crew district** also has **its own security complement**, with practical guard posts, duty accommodation and arms/equipment rooms based here. Its purpose is protecting the lower crew habitation, machinery approaches and shipboard support systems—not policing the public-facing hangar arrivals or VIP reception areas.
+
+**Connections:** Lower security station ↔ crew habitation checkpoints ↔ restricted engine-room/service access and major machinery routes. Exact guard strength and reporting relationship with the hangar military police remain open.
+
 ## 7.6.5 Local supplies, security and workshops
 
 The deck includes ordinary stores, watch posts, limited repair shops and service workrooms needed for a functioning crew population. Heavy vehicles, large cargo loading and the Techmarine's forge remain on the **Logistics Deck**, while the true ship machinery and drives are in the **engineering regions**, principally deeper and aft.
@@ -46,7 +52,7 @@ The cruiser contains many **ordinary utility corridors, narrow maintenance passa
 
 ## 7.6.7 Separate living zones for command, flight and security
 
-The ship also contains **smaller, purpose-specific mortal quarters** outside the principal deep-crew residential district. Bridge and VIP security/administrative workers use controlled upper command-side rooms; aircraft mechanics, hangar Tech-priests, servitor technicians and flight operations support use secured outboard corridors beside the upper flight deck; and a **PDF-style security detachment** uses a separate barracks and duty section **toward the rear of the Hangar and Logistics Deck**. This is intentional **functional separation**, not a return to several enormous general-purpose crew housing decks.
+The ship also contains **smaller, purpose-specific mortal quarters** outside the principal deep-crew residential district. Bridge and VIP security/administrative workers use controlled upper command-side rooms; the **small hangar-level precinct** houses aircraft mechanics, Tech-priests working with the Techmarine, servitor and flight-service attendants, military police and arriving-personnel guards, with its own small mess and hygiene facilities. Those workers reach the upper launch bays through side service passages; they do not need an additional full residential deck. This is intentional **functional separation**, not a return to several enormous general-purpose crew housing decks.
 
 These personnel can be rotated or attached; no individual names, unit count, formal PDF provenance or command roster are established. The flight technicians do not become the bridge crew by living nearer the Space Marines; the hangar guards do not receive Inner Sanctum access by providing security escorts.
 
@@ -54,7 +60,7 @@ These personnel can be rotated or attached; no individual names, unit count, for
 
 Authorized Astra Militarum and other temporary Imperial forces have their **own guarded allied accommodation wings** at Brotherhood elevation, outside the Astartes precinct. The source's ~200 berths per allied wing and ~500-person surge concept are **not** the population of the permanent ship's crew. The proposed 173rd Armored Rangers contingent likewise remains an **allied possibility**, not an already embarked garrison.
 
-The cruiser needs a substantial mortal workforce, but the **actual complement is undecided**. We will not infer a number from a generic Imperial warship example or count the allied support package as the ship's own operators.
+The cruiser needs a substantial mortal workforce; the **main lower deck houses the overwhelming majority**, with **roughly 78%** usable as an *illustrative scale* rather than a final approved proportion. The **actual complement is undecided**. We will not infer a number from a generic Imperial warship example or count the allied support package as the ship's own operators.
 
 ## 7.6.9 A crew member's normal route
 
