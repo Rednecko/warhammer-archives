@@ -1,4 +1,4 @@
-# 9.3 Reusable Campaign Dossier Template
+# 9.4 Reusable Campaign Dossier Template
 
 <div class="archive-page-label">For other Chapters, armies and narrative leagues · Copy-and-fill</div>
 
