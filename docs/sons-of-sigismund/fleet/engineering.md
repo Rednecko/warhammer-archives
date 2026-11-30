@@ -1,43 +1,52 @@
-# 7.7 Engineering, Drives and Shipwide Machinery
+# 7.7 Engineering, Drives and Shipwide Systems
 
-<div class="archive-page-label">The Righteous Crusader · Deep and aft operational regions</div>
+<div class="archive-page-label">The Righteous Crusader · Machinery principally aft and deep; service spaces distributed throughout the hull</div>
 
-<span class="archive-status">General functional region recorded</span> <span class="archive-status open">Precise equipment, deck plan and ship specification open</span>
+<span class="archive-status">Functions and separation confirmed</span> <span class="archive-status open">Engine class, room geometry and exact deck numbers open</span>
 
-Deeper in the cruiser and toward its **stern** lie the engineering spaces that make *The Righteous Crusader* an Imperial warship rather than a collection of halls. Plasma propulsion, major power systems, environmental machinery, shipwide maintenance and reactor control are the responsibility of the **ship's permanent technical population**, not a handful of Astartes. The exact physical arrangement, drive specification, armament, machinery dimensions and deck numbering have never been fixed.
+Below and aft of the inhabited districts lie the **major engineering and drive compartments** that power *The Righteous Crusader*. The ship's great machinery is not expected to fit into one tidy room directly below the Chapel, nor does it need a ceremonial floor-by-floor treatment. **The engines, principal reactor and associated major plant occupy the deeper, sternward hull**, and minor engineering workspaces, cable galleries, access stairs and service corridors are **distributed through the ship wherever necessary**.
 
-This article describes the **deep engineering region** as a group of decks and protected compartments rather than inventing a single neat floor. It is connected to the mortal service network and industrial cargo routes above, but not placed under the Marshal's chapel as if all machinery were one room.
+The daily working population ordinarily returns to the **one principal Mortal Crew Deck**, although local watch stations, emergency duty posts and small technical areas remain near the machinery they serve. This arrangement supersedes an earlier, looser description of multiple distinct mortal crew living decks. It does **not** remove the physical depth of the engine and systems compartments.
 
-## 7.7.1 Plasma drives and propulsion spaces
+## 7.7.1 Main plasma drives and sternward machinery
 
-The sternward machinery compartments support the vessel's primary propulsion and related power distribution. These are enormous technical systems with required watchkeeping, maintenance, safety and access controls. The original design specifies the **function and deeper/aft location**, but **does not specify engine count, reactor pattern, drive thrust or exact room geometry**.
+Heavy propulsion equipment and servicing facilities occupy reinforced sternward volumes. The original source supports the **location and function**, not engine count, specific drive pattern, output or exact geometry. Authorized technical personnel and servitors work in these spaces behind controlled safety boundaries.
 
-**Connection:** Stern engineering work corridors ↔ crew/watch stations ↔ protected shipwide service and maintenance network. Their vertical position relative to the named Astartes levels is broad rather than literally charted.
+**Connections:** Deep/aft engine access ↔ protected technical corridors ↔ shipwide machinery and crew service lifts or stair runs. Specific placements and maintenance clearances are left to eventual mapping.
 
-## 7.7.2 Reactor and power control
+## 7.7.2 Reactors and electrical distribution
 
-Major power and reactor operations support ship systems and ordinary military operations. The working archive treats these as shipwide **engineering departments**; it provides no reactor-room map, named Chief Enginseer, power rating or precisely located safety systems.
+Major power machinery, reactor operations and the systems that distribute power to the vessel's weapons, flight facilities, life support and command decks occupy appropriate protected spaces. The *exact* reactor architecture, rating and station names are unapproved.
 
-**Connection:** Protected technical crew corridors ↔ reactor and power supervision ↔ power distribution and command communications. Crew access to this region does not require entry into Brotherhood barracks.
+**Connections:** Protected engine and reactor watch areas ↔ distributed power conduits, control positions and service routes ↔ bridge status reporting. There is no requirement to walk through the Marshal's private rooms.
 
-## 7.7.3 Life support and environmental machinery
+## 7.7.3 Life support, water and environmental systems
 
-The entire ship depends on environmental systems maintaining air, water, sanitation and habitability for the Astartes, embarked allied personnel and permanent mortal crew. These functions exist throughout the hull, with deeper major machinery zones, but the source gives **no signed-off equipment counts or deck-by-deck diagrams**.
+Atmosphere, water, sanitation, temperature control and related infrastructure are **shipwide systems**. Their larger plant can be assigned among deeper engineering compartments; localized service closets, access hatches and utility runs will also exist near the decks they support.
 
-**Connection:** Shipwide service galleries ↔ environmental systems ↔ distributed life-support stations near populated decks. The exact plant routing remains an engineering draft issue.
+**Connections:** Engineering maintenance network ↔ technical shafts and service corridors ↔ principal crew habitation, Brotherhood quarters, Sanctum, hangar and other vital spaces, respecting security boundaries. Individual technical compartments are **not** fixed until maps are drafted.
 
-## 7.7.4 Workshops, munitions and protected magazines
+## 7.7.4 Weapons support, magazines and workshops
 
-Shipboard technical workshops, weapons-support compartments and magazines are distributed according to armament and safety requirements. Dangerous warheads and ammunition are kept **segregated**, not in casual proximity to barracks or devotional areas.
+Weapons compartments, protected magazines and shipboard workshops belong near the systems they supply, connected by appropriate controlled freight and service routes. Dangerous ammunition remains segregated from sleeping areas, sacred collections and ordinary passenger routes. This does not imply a second full motor-pool deck or one huge weapons room.
 
-**Connection:** Protected ammunition handling routes and freight systems ↔ shipboard weapons, magazines and relevant servicing areas. This network is distinct from the ordinary pedestrian corridors and from the **Techmarine's forge** on the Hangar and Logistics Deck.
+**Connections:** Protected magazines and stores ↔ freight handling and weapon support machinery; local workshops ↔ service shafts and secure technical passageways.
 
-## 7.7.5 Techmarine forge versus ship engineering
+## 7.7.5 Ship's engineering versus the Techmarine forge
 
-The Sons' **Techmarine's forge** maintains Astartes equipment, vehicles and delicate recovered technical relics up on the **Logistics Deck**. The mortal and Mechanicus-operated **main engineering complex** operates the cruiser itself. These two operations work together when necessary, but they are **not the same department, room or location**.
+The **Techmarine's forge** on the [Hangar and Logistics Deck](hangar-logistics.md) is dedicated to Astartes armor, weapons, ground vehicles and technical relic inspection. **Main ship engineering** keeps the cruiser functioning: propulsion, reactors, power and environment. They can work together, but the forge is **not** the main drive room or the entire ship's engine department.
 
-## 7.7.6 Boundaries and future ship schematics
+## 7.7.6 Simple working layout to preserve
 
-The final floor maps will need to establish engine access, maintenance transit, freight routing, personnel and watch locations, and the relationship between engineering and ship weapons. For now, the source supports **function, general location, controlled access and separation from the Astartes sanctuary**; it does not support an exact sequence of numbered machinery decks.
+| Area | Placement and function | Detailed drawing |
+|---|---|---|
+| Major engines and propulsion | Deep and sternward machinery spaces | Open |
+| Main power/reactor plant | Appropriately protected engineering compartments | Open |
+| Life-support and water equipment | Main plant plus smaller distributed service rooms | Open |
+| Weapons support and magazines | Protected positions throughout relevant parts of hull | Open |
+| Utility ladders, stairs, service passages and minor lifts | Everywhere needed for crew maintenance and operations | Open, need not become separate named floors |
+| Crew accommodation | **One main Mortal Crew Deck**, with any local duty posts as needed | Broad location agreed; exact room plan open |
 
-[Up: Mortal Crew and Service Decks ↑](mortal-crew.md) · [Return to flagship overview](righteous-crusader.md) · [Operational routes](operational-routes.md)
+This is sufficient for the **working wiki** until the exterior hull and actual engineering schematic are designed. No exact hull pattern, number of engines, crew complement, ship speed, weapon battery layout or claimed engineering performance has been approved.
+
+[Up: Mortal Crew Deck ↑](mortal-crew.md) · [Flagship overview →](righteous-crusader.md) · [Movement and access →](operational-routes.md)
