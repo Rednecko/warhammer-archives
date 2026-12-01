@@ -1,4 +1,4 @@
-# 7.6 Mortal Crew Residential and Service Deck
+# 3.1.5 Mortal Crew Deck
 
 <div class="archive-page-label">The Righteous Crusader · Main ship-maintenance and engineering crew deck; specialized crews quarter nearer their stations</div>
 
