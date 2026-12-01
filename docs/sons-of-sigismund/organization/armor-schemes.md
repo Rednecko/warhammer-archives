@@ -1,4 +1,4 @@
-# 2.6 Armor and Paint Schemes
+# 1.6.2 Detailed Armor & Painting Methods
 
 <div class="archive-page-label">Chapter Organization · Visual scheme and painting reference</div>
 
