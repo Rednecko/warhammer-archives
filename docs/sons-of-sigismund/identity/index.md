@@ -119,6 +119,6 @@ In a battle, they should feel like warriors **led in person**: Sword Brethren me
 
 ## What belongs elsewhere
 
-This guide explains **the household's identity and appearance**. Its [founding history](../history/founding.md) records *how it began*; [organization](../organization/index.md) records *who reports to whom*; the [ship dossier](../fleet/righteous-crusader.md) describes *where it lives*; the [**Daily Life book**](../daily-life/index.md) describes *the ship and its people between battles*; and the [campaign archive](../campaigns/index.md) records *what actually occurred on the tabletop*. This prevents one “About” page from becoming six different books.
+This guide explains **the household's identity and appearance**. Its [founding history](../history/founding.md) records *how it began*; [organization](../organization/index.md) records *who reports to whom*; the [ship dossier](../fleet/righteous-crusader.md) describes *where it lives*; the [**Shipboard Life book**](../daily-life/index.md) describes *the ship and its people between battles*; and the [campaign archive](../campaigns/index.md) records *what actually occurred on the tabletop*. This prevents one “About” page from becoming six different books.
 
 [Allies & Imperial Relations →](imperial-relations.md) · [Main Sons of Sigismund dossier →](../index.md)
