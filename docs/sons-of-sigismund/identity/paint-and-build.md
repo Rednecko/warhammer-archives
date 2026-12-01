@@ -1,4 +1,4 @@
-# 0.5 Build & Paint the Sons of Sigismund
+# 1.6.1 Build & Paint — Quick Guide
 
 <div class="archive-page-label">Identity & Field Guide · A practical first-pass hobby reference</div>
 
