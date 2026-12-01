@@ -1,4 +1,4 @@
-# 2.2 The Marshal's Household
+# 2.1 The Marshal's Household
 
 <div class="archive-page-label">Sons of Sigismund · Central command and household register</div>
 
