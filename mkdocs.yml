@@ -60,6 +60,7 @@ nav:
           - "0.3 Fighting Style": sons-of-sigismund/identity/fighting-style.md
           - "0.4 Tabletop Field Guide": sons-of-sigismund/identity/tabletop.md
           - "0.5 Build & Paint": sons-of-sigismund/identity/paint-and-build.md
+          - "0.6 Allies & Imperial Relations": sons-of-sigismund/identity/imperial-relations.md
       - "1. Chapter Origins": sons-of-sigismund/history/founding.md
       - "2. Chapter Organization":
           - "Organization Overview": sons-of-sigismund/organization/index.md
@@ -75,13 +76,13 @@ nav:
           - "2.5 Heraldry and Honors": sons-of-sigismund/organization/heraldry.md
           - "2.6 Armor and Paint Schemes": sons-of-sigismund/organization/armor-schemes.md
           - "2.7 Shared Support and Specialists": sons-of-sigismund/organization/shared-support.md
+          - "Personnel Dossiers":
+              - "Founding Marshal": sons-of-sigismund/characters/founding-marshal.md
+              - "Household Characters": sons-of-sigismund/characters/command-household.md
+              - "Sword Brethren Personalities": sons-of-sigismund/characters/sword-brethren.md
       - "3. Combat Doctrine": sons-of-sigismund/doctrine/index.md
       - "4. Beliefs and Traditions":
           - "4.1 Rites and Litany": sons-of-sigismund/traditions/index.md
-      - "5. Notable Individuals":
-          - "5.1 Founding Marshal": sons-of-sigismund/characters/founding-marshal.md
-          - "5.2 Command personalities": sons-of-sigismund/characters/command-household.md
-          - "5.3 Sword Brethren dossiers": sons-of-sigismund/characters/sword-brethren.md
       - "6. Relics and Reliquary":
           - "6.1 Founding relics": sons-of-sigismund/relics/index.md
           - "6.2 Custodianship": sons-of-sigismund/relics/custodianship.md
