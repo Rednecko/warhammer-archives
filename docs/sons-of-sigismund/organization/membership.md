@@ -1,4 +1,4 @@
-# 2.4 Recruitment, Membership and Advancement
+# 2.4 Recruitment & Advancement
 
 <div class="archive-page-label">Chapter Organization · How warriors enter and advance</div>
 
