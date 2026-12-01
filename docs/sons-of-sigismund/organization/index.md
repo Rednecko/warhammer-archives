@@ -40,4 +40,19 @@ The **intended long-term establishment is four Crusading Squads of 20 Space Mari
   <a class="archive-card" href="shared-support/"><span class="card-index">2.7 · Shared services</span><span class="card-title">Support & Specialist Duties</span><span class="card-copy">How medical, forge, reliquary, voidship and temporary combat resources serve the whole household, without making four miniature company staffs.</span><span class="card-arrow">↗</span></a>
 </div>
 
-**Organizational roles and rosters go here.** The historical founding muster stays in [Chapter Origins](../history/founding.md); individual biographies go in the [character dossiers](../characters/command-household.md); ship interiors belong in the [Fleet](../fleet/righteous-crusader.md) section.
+## Personnel and biography directory
+
+This section is the **single place to look up the command chain and the people who occupy it**. The chart shows offices and formations; the **[Marshal's Household](marshals-household.md)** lists its members and guards; **[each Crusading Squad](crusading-squads/index.md)** holds its own roster of Sword Brother, Initiates and Neophytes; individual names link to character profiles when those profiles are established.
+
+| Where to look | Which information belongs there |
+|---|---|
+| [Command chart](chain-of-command.md) | Roles, authorities, reporting and hierarchy |
+| [Marshal's Household](marshals-household.md) | Marshal, Castellan position, Champion, Chaplain, the six honor guards and other actual Household veterans |
+| [First](crusading-squads/first.md), [Second](crusading-squads/second.md), [Third](crusading-squads/third.md), [Fourth](crusading-squads/fourth.md) squads | Squad-specific **Sword Brother, Initiates and Neophytes**, their assignments, wargear and approved deployments |
+| [Marshal biography](../characters/founding-marshal.md) | Personal history, appearance, disposition and deeds |
+| [Command personalities](../characters/command-household.md) | Chaplain, Emperor's Champion, Castellan and other significant figures |
+| [Sword Brethren character dossiers](../characters/sword-brethren.md) | Individual veterans' personalities, histories and relationships |
+
+**Roster placeholders stay placeholders.** We know the two original attached squads and the future goal of four 20-Marine formations; we are not fabricating twenty names to fill a table. Photos can sit beside each character or squad roster once the models and approved images are ready.
+
+The historical founding muster stays in [Chapter Origins](../history/founding.md), while the [Identity & Field Guide](../identity/index.md) covers shared appearance, symbolism, doctrine and Imperial relationships. The [Fleet](../fleet/righteous-crusader.md) describes their home.
