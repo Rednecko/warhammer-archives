@@ -1,4 +1,4 @@
-# 0.2 Heraldry, Armor & Rank Markings
+# 1.4.1 Heraldry, Armor & Rank Markings
 
 <div class="archive-page-label">Identity & Field Guide · What a new painter should recognize at a glance</div>
 
