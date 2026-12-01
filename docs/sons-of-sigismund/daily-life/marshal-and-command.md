@@ -1,4 +1,4 @@
-# 8.9 Marshal, Shipmaster, Council and the Weight of Command
+# 3.2.9 Marshal, Shipmaster & Council
 
 <div class="archive-page-label">Shipboard Life · Authority, private study, command watches and the rooms where decisions are made</div>
 
