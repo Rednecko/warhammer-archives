@@ -1,4 +1,4 @@
-# 8.7 Thunderhawks, Drop Pods and the Working Hangar
+# 3.2.7 Flight Deck & Deployment
 
 <div class="archive-page-label">Shipboard Life · Flight crews, the stepped galleries, logistics and the moment before launch</div>
 
