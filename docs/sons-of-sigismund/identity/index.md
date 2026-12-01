@@ -42,6 +42,28 @@ The household's identity also comes from **who it answers to and whom it fights 
 
 The [**Allies & Imperial Relations dossier**](imperial-relations.md) explains the parent Chapter, Imperial Guard/PDF forces, Mechanicus, Ecclesiarchy, Navy, Inquisition and other Astartes. It distinguishes established relationships from promising future storylines, and links back to ship access, character rosters and actual battle records.
 
+## Traditions & sacred practices — the Household at a glance
+
+**Tradition is one of the strongest ways to understand the Sons of Sigismund.** Their blades, oaths, relics and memory of ordinary Imperial defenders explain as much about them as their black armor. This is the **short introductory guide**: the [formal traditions register](../traditions/index.md) holds the established wording and status; [Shipboard Life](../daily-life/index.md) describes what these practices could look and feel like aboard the cruiser.
+
+| Practice | Why it matters | Follow the detail |
+|---|---|---|
+| **Crossing of blades — ordinary training** | Brothers test and teach one another through regular controlled sparring. These exchanges build judgment, humility, technique and trust; **they do not automatically confer rank** | [Training and readiness](../daily-life/training-and-readiness.md) · [Hall of Blades in ordinary life](../daily-life/blades-and-trials.md) |
+| **Trial of Swords — formal ascension** | An Initiate's long mentoring culminates in duels with his sponsoring Sword Brother and other veterans; successful induction grants **Sword Brother status** and the **optional lifelong right to yellow heraldry** | [Established rite and Litany](../traditions/index.md) · [Detailed ceremonial working draft](../daily-life/blades-and-trials.md) · [Hall of Blades](../fleet/sanctum.md) |
+| **Litany of the Blade** | The Household's **approved ceremonial text** expresses the severity and purpose of becoming a brother among veterans. **Its final line is only spoken at formal induction** | [Complete approved Litany](../traditions/index.md) · [Ceremonial context](../daily-life/blades-and-trials.md) |
+| **Oath of Allegiance** | Makes an already Black Templar warrior **permanently sworn to this household**; distinct from rank advancement and from being temporarily attached | [Established membership distinction](../organization/membership.md) · [Rites register](../traditions/index.md) |
+| **Relic hunting and recovery** | The Sons seek vulnerable relics, standards, testimony and historical records, not as trophies alone, but to preserve sacrifice and strengthen those still fighting | [Combat identity](fighting-style.md) · [Relic handling in Shipboard Life](../daily-life/relics-and-archives.md) · [Recovery areas](../fleet/hangar-logistics.md) |
+| **Custodianship of relics** | An entrusted Sword Brother studies, safeguards and accounts for a particular object. A formal relic-specific **Oath of Custodianship remains proposed**; its wording is not adopted | [Custodianship records](../relics/custodianship.md) · [Life of a relic](../daily-life/relics-and-archives.md) |
+| **Prayer, chapel and exhortation** | The Chaplaincy sustains faith and addresses the warriors, whether in the **Grand Reclusiam** or from the upper hangar's deployment overlook | [Faith and the Hall of Vigil](../daily-life/prayer-and-remembrance.md) · [Sacred level](../fleet/sanctum.md) · [Hangar life](../daily-life/hangar-and-deployment.md) |
+| **Remembrance of the fallen** | The **Hall of Vigil** and the records of the dead reflect the Household's commitment to accurate memory, including the sacrifice of mortal defenders | [Hall of Vigil and mourning](../daily-life/prayer-and-remembrance.md) · [Established traditions](../traditions/index.md) |
+| **Brotherhood and mentorship** | Neophytes learn from Initiates and Sword Brethren in shared quarters, instruction and fellowship; the household is a company of people, not just a painted force | [Brotherhood and apprentices](../daily-life/brothers-and-neophytes.md) · [Recruitment and advancement](../organization/membership.md) |
+
+### What is settled, and what still needs invention?
+
+The **Trial of Swords**, its mentorship requirement, induction-only final Litany line, and the distinction between **membership allegiance** and **relic custodianship** are already part of the established outline. **Detailed trial stages, an exact Oath of Allegiance, a custodianship-oath text, a formal greeting, funeral words, a daily prayer timetable and rules for honoring individual mortal relics** are **not finalized**. The long Shipboard Life book offers original examples for review, not compulsory new rites.
+
+**Place in the wiki:** this page gives the reader the recognizable traditions; the [Traditions register](../traditions/index.md) preserves official Household decisions; the [Shipboard Life book](../daily-life/index.md) brings the rites to life; the [Organization chart](../organization/index.md) records whom they affect; the [relic register](../relics/index.md) records actual artifacts. This avoids repeating an entire ceremony on every page.
+
 ## Small details that make the Household distinct
 
 The broad **identity** of the Sons is established, but a convincing army also has dozens of little distinctions: the way a warrior responds to an outsider, how a brother carries his honors, whether armor markings show duty or seniority, how the force presents itself among Imperial allies, and which customs are personal rather than compulsory. We are collecting those here **before** deciding which deserve full pages. This is a **working About / Identity register**, not a series of binding decrees.
