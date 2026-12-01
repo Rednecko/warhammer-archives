@@ -1,6 +1,6 @@
 # 8.5 The Life of a Relic: Reception, Records, Custody and Memory
 
-<div class="archive-page-label">Daily Life · The practical and spiritual work of preserving the past</div>
+<div class="archive-page-label">Shipboard Life · The practical and spiritual work of preserving the past</div>
 
 <span class="archive-status">Separate archives and vault, relic intake chain established</span> <span class="archive-status open">Working procedures, codenames, review boards and conservation habits are proposals</span>
 
@@ -88,4 +88,4 @@ Later the object will be examined in the lower chambers. It may be judged unimpo
 
 The founding sword and standard are established **by role**; their detailed identities remain open. The ship's exact relic security systems, archive staffing, classification authority, hazard standards, and oath wording remain unapproved. This chapter gives the **lived experience** of the workflow; the actual [relic register](../relics/index.md) and [custodianship page](../relics/custodianship.md) determine what objects are established.
 
-[Next: Training, Armor & the Drills →](training-and-readiness.md) · [Relic spaces and routes →](../fleet/hangar-logistics.md) · [Daily-life index →](index.md)
+[Next: Training, Armor & the Drills →](training-and-readiness.md) · [Relic spaces and routes →](../fleet/hangar-logistics.md) · [Shipboard Life index →](index.md)
