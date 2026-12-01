@@ -97,9 +97,7 @@ The **Sons of Sigismund** are a homebrew **Black Templars crusading household** 
     <li><a href="#relics-and-reliquary">Relics and reliquary</a></li>
     <li><a href="#fleet-and-fortress-monastery">Fleet and fortress-monastery</a></li>
     <li><a href="#daily-life-aboard-the-righteous-crusader">Daily Life Aboard the Righteous Crusader</a></li>
-    <li><a href="#allies-and-imperial-relations">Allies and Imperial relations</a></li>
     <li><a href="#campaigns-and-battles">Campaigns and battles</a></li>
-    <li><a href="#gallery-and-miniatures">Gallery and miniatures</a></li>
     <li><a href="#sources-and-editorial-status">Sources and editorial status</a></li>
   </ol>
 </nav>
@@ -108,7 +106,7 @@ The **Sons of Sigismund** are a homebrew **Black Templars crusading household** 
 
 Before the deep history, see **[Identity & Field Guide](identity/)** for an introduction to **who these Black Templars are, what they look like, why their veterans may wear yellow, how they fight, how to play them using official rules, and how to paint the models**.
 
-[0.1 Ethos and symbols →](identity/ethos-and-symbols.md) · [0.2 Heraldry and armor →](identity/heraldry-and-ranks.md) · [0.3 Fighting style →](identity/fighting-style.md) · [0.4 Playing them →](identity/tabletop.md) · [0.5 Painting →](identity/paint-and-build.md)
+[0.1 Ethos and symbols →](identity/ethos-and-symbols.md) · [0.2 Heraldry and armor →](identity/heraldry-and-ranks.md) · [0.3 Fighting style →](identity/fighting-style.md) · [0.4 Playing them →](identity/tabletop.md) · [0.5 Painting →](identity/paint-and-build.md) · [0.6 Allies & Imperial Relations →](identity/imperial-relations.md)
 
 ## 1. Chapter Origins {#chapter-origins}
 
@@ -222,7 +220,7 @@ The **Oath of Allegiance** makes a brother permanently sworn. A **separate, stil
 
 ## 5. Notable individuals {#notable-individuals}
 
-The household's biographical record remains deliberately modest until its original officers and brothers are named. This is where **personal stories and relationships** belong—not a second list of military posts.
+The household's biographical record remains deliberately modest until its original officers and brothers are named. **Personal stories, names and relationships are integrated into Organization & Personnel**: follow each squad or Household roster to its character profiles, instead of treating this as a separate main wiki category.
 
 **The Founding Marshal** is the central established character: a reserved, austere, highly capable swordsman who fights beside the same brothers and can deliver an extraordinary exhortation when a defense seems lost. His early life and response to failure remain open.
 
@@ -268,12 +266,6 @@ Much of the long-form prose is **original working fiction**, explicitly distingu
 
 [How the warriors train →](daily-life/training-and-readiness.md) · [The Trial of Swords →](daily-life/blades-and-trials.md) · [Life of a relic →](daily-life/relics-and-archives.md) · [Mortals and security →](daily-life/mortal-crew-and-security.md)
 
-## Allied and Imperial Relations {#allies-and-imperial-relations}
-
-The household remains answerable within the Black Templars and may serve alongside other crusades. The founding Marshal's cooperation with Imperial Guard officers on Armageddon informs the order's respect for faithful mortal defenders.
-
-The ship is planned to accommodate allied Astra Militarum contingents. A narrative tie to the **173rd Armored Rangers** is a **working possibility**, not a recorded joint battle. Specific ties to the Mechanicus, Ecclesiarchy, Inquisition, Deathwatch and other institutions are still to be developed; no member's Deathwatch service has been established.
-
 ## 9. Campaigns and battles {#campaigns-and-battles}
 
 The Marshal's victory over the regional Ork Warboss is **pre-commission history** and is documented in [Chapter Origins](history/founding.md). It is not a victory attributed to the household after its creation.
@@ -282,11 +274,7 @@ The Marshal's victory over the regional Ork Warboss is **pre-commission history*
 
 [Scored battle archive →](campaigns/index.md) · [Armageddon campaign →](campaigns/armageddon.md) · [Reusable battle scoring and lore template →](campaigns/battle-log-template.md) · [Reusable campaign template →](campaigns/campaign-template.md)
 
-## 10. Gallery and miniatures {#gallery-and-miniatures}
-
-The miniature collection is the **physical source for future images and character identities**. The planned progression includes the Marshal, Emperor's Champion, Crusader Squad veterans, honor guards, Redemptor Dreadnought, Impulsor and Techmarine. Their arrival on the tabletop will be recorded independently of their place in the *founding* roster.
-
-**Photo gallery not yet populated.** Only approved photographs and appropriately licensed or original illustrations will be published.
+**Images and hobby photos:** Rather than maintaining a detached gallery, we'll embed **miniature photographs with the relevant rosters**, **paint swatches with painting recipes**, **exterior renders and floor diagrams with the ship**, and **game photographs with battle reports**. These are future media slots, not claims that photos have already been published.
 
 ## 11. Sources and editorial status {#sources-and-editorial-status}
 
