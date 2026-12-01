@@ -6,7 +6,7 @@
 
 The **Marshal's Household** is the small command and personal retinue at the center of the Sons of Sigismund. The **Castellan serves directly under the Marshal as second-in-command** within the intended rank structure, although this office has no named bearer or established historical commission date. The **Sword Brethren remain Household veterans**, even when assigned to serve within individual Crusading Squads. It is **not a third Crusading Squad**, nor is every specialist aboard *The Righteous Crusader* counted as a personal guard. The Marshal leads and fights alongside his brothers rather than directing a remote network of formations.
 
-## 2.2.1 Household command register
+## 2.1.1 Household command register
 
 | Appointment | Established presence | Name / bearer | Notes |
 |---|---|---|---|
@@ -18,7 +18,7 @@ The **Marshal's Household** is the small command and personal retinue at the cen
 
 The honor guard forms **six of the original ten Sword Brethren**, not six additional warriors. Their personal stories belong in [Sword Brethren character dossiers](../characters/sword-brethren.md), while their **historical appointment** belongs in [Chapter Origins](../history/founding.md#the-cruiser-and-first-muster).
 
-## 2.2.2 Personal honor guard assignments
+## 2.1.2 Personal honor guard assignments
 
 | Household slot | Brother | Personal duties / equipment |
 |---|---|---|
@@ -31,7 +31,7 @@ The honor guard forms **six of the original ten Sword Brethren**, not six additi
 
 These are **roster placeholders, not ranks or official heraldic identifiers**. A Bladeguard-style depiction and their quarters in the ship's Inner Sanctum are **working model and layout concepts**, not newly approved facts about each individual's equipment.
 
-## 2.2.3 Household-aligned duties
+## 2.1.3 Household-aligned duties
 
 The household also benefits from the services of the **designated Sword Brother duelist**, who is one of the *remaining* original ten, **not a seventh honor guard and not a second Emperor's Champion**. His command reporting and daily assignment are still open.
 
@@ -39,7 +39,7 @@ The founding **battle standard** is intended for a **Crusader Ancient** in the m
 
 **Techmarines, Apothecaries, forge staff, relic archivists, shipmaster and serfs** support the order and its flagship, but none should be counted as an additional founding officer without a deliberate decision. The **Castellan** is the agreed second-in-command position in the household hierarchy, but his name, individual identity and historical appointment remain undecided. The **four eventual Crusading Squads** each have a target of one Household Sword Brother serving among a total of 20 Marines. This is an assignment of existing Household veterans, not independent membership in four separate veteran formations.
 
-## 2.2.4 Household fighting role
+## 2.1.4 Household fighting role
 
 The household is the Marshal's immediate command, guardian retinue and personal fighting nucleus. Its members may accompany either small Crusading Squad or form the center of a combined operation. That does **not** mean every brother or specialist reports through the Emperor's Champion, nor does it fix the future composition of every mission.
 
