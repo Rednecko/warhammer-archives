@@ -1,4 +1,4 @@
-# 2. Chapter Organization
+# 2. Organization & Personnel
 
 <div class="archive-page-label">Sons of Sigismund · A compact crusading household</div>
 
