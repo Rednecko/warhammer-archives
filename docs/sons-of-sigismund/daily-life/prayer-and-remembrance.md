@@ -1,4 +1,4 @@
-# 8.4 Reclusiam, Hall of Vigil and the Chaplaincy
+# 3.2.4 Worship & Remembrance
 
 <div class="archive-page-label">Shipboard Life · Worship, contemplation, names and the spoken memory of the faithful</div>
 
