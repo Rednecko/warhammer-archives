@@ -1,4 +1,4 @@
-# 2.3.3 Third Crusading Squad
+# 2.2.3 Third Crusading Squad
 
 <div class="archive-page-label">Sons of Sigismund · Future Crusading Squad formation</div>
 
