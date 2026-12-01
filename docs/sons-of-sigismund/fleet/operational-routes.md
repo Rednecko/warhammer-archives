@@ -1,4 +1,4 @@
-# 7.8 Life, Movement and Access Aboard the Cruiser
+# 3.1.7 Ship Movement, Access & Routes
 
 <div class="archive-page-label">The Righteous Crusader · Cross-deck walkthroughs</div>
 
