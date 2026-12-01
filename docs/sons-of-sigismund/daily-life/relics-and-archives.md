@@ -1,4 +1,4 @@
-# 8.5 The Life of a Relic: Reception, Records, Custody and Memory
+# 3.2.5 The Life of a Relic
 
 <div class="archive-page-label">Shipboard Life · The practical and spiritual work of preserving the past</div>
 
