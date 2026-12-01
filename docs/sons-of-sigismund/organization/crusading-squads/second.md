@@ -1,4 +1,4 @@
-# 2.3.2 Second Crusading Squad
+# 2.2.2 Second Crusading Squad
 
 <div class="archive-page-label">Sons of Sigismund · Crusading Squad roster II</div>
 
