@@ -1,4 +1,4 @@
-# 7.5 Grand Hangar and Logistics Deck
+# 3.1.4 Hangar & Logistics
 
 <div class="archive-page-label">The Righteous Crusader · Principal deployment, training and industrial level</div>
 
