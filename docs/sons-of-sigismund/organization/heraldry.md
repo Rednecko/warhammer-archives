@@ -1,4 +1,4 @@
-# 2.5 Heraldry and Honors
+# 1.4.2 Heraldry & Honors — Detailed Register
 
 <div class="archive-page-label">Chapter Organization · Symbols, battle honors and rank distinctions</div>
 
