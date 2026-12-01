@@ -1,4 +1,4 @@
-# 1.3 Combat Doctrine
+# 1.3.2 Detailed Combat Doctrine
 
 <div class="archive-page-label">Order identity · Founding commission</div>
 
