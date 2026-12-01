@@ -1,6 +1,6 @@
 # 8.6 Training, Armor and the Work of Readiness
 
-<div class="archive-page-label">Daily Life · The ordinary labor that makes an extraordinary warrior reliable</div>
+<div class="archive-page-label">Shipboard Life · The ordinary labor that makes an extraordinary warrior reliable</div>
 
 <span class="archive-status">Four squad rooms and two major arenas established</span> <span class="archive-status open">Training exercises, armor customs and detailed routines are proposals</span>
 
@@ -78,4 +78,4 @@ Then one of them shifts aside and makes room for him to lead.
 
 Should the arenas carry permanent names? How much do they simulate live environments? Do teams compete for informal honors? Who staffs the observation rooms? How do Neophytes learn under fire without being treated as expendable? Which armor-repair decisions belong to a Sword Brother and which to a Techmarine? None of these has to be fixed before we can describe life aboard.
 
-[Next: Hangar and Deployment →](hangar-and-deployment.md) · [Shipboard training routes →](../fleet/operational-routes.md) · [Fighting style →](../identity/fighting-style.md) · [Daily-life index →](index.md)
+[Next: Hangar and Deployment →](hangar-and-deployment.md) · [Shipboard training routes →](../fleet/operational-routes.md) · [Fighting style →](../identity/fighting-style.md) · [Shipboard Life index →](index.md)
