@@ -1,4 +1,4 @@
-# 8.8 Mortals, the Enginarium and the Hidden Labor of the Crusade
+# 3.2.8 Mortal Crew & Security
 
 <div class="archive-page-label">Shipboard Life · Crew decks, ship's services, serfs, security and the limits of living near gods</div>
 
