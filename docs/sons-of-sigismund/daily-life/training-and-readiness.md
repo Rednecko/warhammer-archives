@@ -1,4 +1,4 @@
-# 8.6 Training, Armor and the Work of Readiness
+# 3.2.6 Training & Readiness
 
 <div class="archive-page-label">Shipboard Life · The ordinary labor that makes an extraordinary warrior reliable</div>
 
