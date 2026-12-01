@@ -1,6 +1,6 @@
 # 8.9 Marshal, Shipmaster, Council and the Weight of Command
 
-<div class="archive-page-label">Daily Life · Authority, private study, command watches and the rooms where decisions are made</div>
+<div class="archive-page-label">Shipboard Life · Authority, private study, command watches and the rooms where decisions are made</div>
 
 <span class="archive-status">Bridge, Strategium and council functions established as separate</span> <span class="archive-status open">Private habits, protocols and scenes are original draft proposals</span>
 
@@ -78,4 +78,4 @@ He receives the opportunity to answer.
 
 The Marshal's name, Castellan's name and actual appointment, Shipmaster's name, Navigator, fixed advisory council, guest procedures, records access clearances and frequency of private meetings remain to be decided. We can develop character relationships through these rooms, but must not mistake a provisional scene for an established founding event.
 
-[Next: Medicine and Homecoming →](medicine-and-return.md) · [Bridge plan →](../fleet/upper-command.md) · [Marshal's Household →](../organization/marshals-household.md) · [Daily-life index →](index.md)
+[Next: Medicine and Homecoming →](medicine-and-return.md) · [Bridge plan →](../fleet/upper-command.md) · [Marshal's Household →](../organization/marshals-household.md) · [Shipboard Life index →](index.md)
