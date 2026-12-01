@@ -1,4 +1,4 @@
-# Rites, trials and oaths
+# 1.2.2 Rites, Oaths & Trial of Swords
 
 <div class="archive-page-label">The household's living traditions</div>
 
