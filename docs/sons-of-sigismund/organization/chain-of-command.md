@@ -1,4 +1,4 @@
-# 2.1 Overall Organization and Rank Structure
+# 2.3 Chain of Command & Ranks
 
 <div class="archive-page-label">Sons of Sigismund · Marshal, Castellan, Household veterans and four compact Crusading Squads</div>
 
