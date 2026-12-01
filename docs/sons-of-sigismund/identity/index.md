@@ -1,4 +1,4 @@
-# 0. Identity & Field Guide — Sons of Sigismund
+# 1. About & Origins — Sons of Sigismund
 
 <div class="archive-page-label">Start here · Who they are, how they fight, what they wear and how to build them</div>
 
@@ -25,7 +25,7 @@ This is the **first-stop guide** for readers, collectors and hobbyists who want 
 | **What is their motto?** | **Not yet formally established**. “Beacon of Faith and Wrath” is only a working idea | [Identity language](ethos-and-symbols.md) |
 | **Have they won battles?** | **Zero post-founding tabletop battles recorded** | [Scored campaign archive](../campaigns/index.md) |
 
-## Explore the identity guides
+## Explore the About section
 
 <div class="archive-grid two">
   <a class="archive-card" href="ethos-and-symbols/"><span class="card-index">0.1 · Character</span><span class="card-title">Ethos, Motto & Symbols</span><span class="card-copy">Attitude, outward character, founding purpose, symbolic language, and motto/battle-cry decisions.</span><span class="card-arrow">↗</span></a>
