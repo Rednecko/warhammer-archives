@@ -34,6 +34,29 @@ The **proposed visual heraldry** follows its owners: dark armor-toned hull surfa
 
 The underlying lore draft specifies **strike-cruiser identity and its purposes**, but explicitly leaves the **detailed external silhouette and class dimensions open**. The descriptive exterior above is therefore **working concept prose** to help future illustration, not a claim that we already selected the ship's final appearance.
 
+## External design and image register
+
+The **exterior identity belongs on this ship landing page**, before the walk through its individual levels. Its classification is **Adeptus Astartes strike cruiser**, **not** a battle barge, and the existing hull was **refitted and entrusted to the Household**. No exact subclass, official measurements or armament pattern has been adopted.
+
+### Exterior views to develop
+
+| Planned visual | What it should show | Current state |
+|---|---|---|
+| **Hero illustration — three-quarter exterior** | Overall cruiser silhouette, heavily armored prow, upper command silhouette, Gothic structure, Black Templars markings | **Artwork pending** |
+| **Port/starboard profile** | Relative proportions of prow, hull, deployment openings, upper superstructure and aft propulsion | **Hull pattern and proportions open** |
+| **Bow and bridge detail** | Armored front command viewpoint and heraldic decoration, without invented weapon counts | **Working concept** |
+| **Aft propulsion view** | Sternward drive masses and plausible engineering envelope | **Pattern and engine number open** |
+| **Flight openings and deck section** | How upper and lower Thunderhawk berths, Drop Pod galleries and the stepped central hangar relate to the hull | **Final engineering arrangement open** |
+| **Cutaway or deck locator** | Bridge, Sanctum, Brotherhood, hangar, primary mortal deck, and deep/aft engineering without claiming only six literal decks | **Diagram pending** |
+
+**Image placement rule:** published renderings, photos, floor plans and cutaways should appear **on the corresponding ship pages** with captions and approved image status, not in a disconnected miniatures gallery. The future exterior hero art and profile belong **here**; specific **room maps** belong on the [deck pages](deck-guide.md).
+
+### Classification, weapons and what not to invent
+
+The ship is a **strike cruiser-class Adeptus Astartes vessel** intended for war, rapid deployment, defense of the Household and retrieval of endangered relics. This description establishes its role, **not** a precise kilometer length, hull tonnage, shield count, number of batteries, named weapon mounts or specific propulsion statistics. Those details should be researched and chosen later against the external visual reference instead of filling a template with guessed specifications.
+
+**Connected records:** [Founding and acquisition →](../history/founding.md) · [Bridge and forward silhouette →](upper-command.md) · [Hangar apertures and launch machinery →](hangar-logistics.md) · [Aft drives →](engineering.md) · [Deck locator and cutaway →](deck-guide.md).
+
 ## Mortal personnel and security — where each group belongs
 
 The ship's **mortal population is organized by duty and access**, not simply packed into one lower accommodation district. This is the working plan for how the cruiser supports its Astartes, guests, aircraft and heavy machinery. Exact designations, rosters and staffing numbers remain **open**.
