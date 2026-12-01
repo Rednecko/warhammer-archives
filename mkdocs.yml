@@ -59,7 +59,9 @@ nav:
           - "1.2 Ethos, Symbols & Traditions":
               - "Ethos, Motto & Symbols": sons-of-sigismund/identity/ethos-and-symbols.md
               - "Rites, Oaths & Trial of Swords": sons-of-sigismund/traditions/index.md
-          - "1.3 Combat Doctrine": sons-of-sigismund/doctrine/index.md
+          - "1.3 Fighting Style & Doctrine":
+              - "1.3.1 How They Fight": sons-of-sigismund/identity/fighting-style.md
+              - "1.3.2 Detailed Combat Doctrine": sons-of-sigismund/doctrine/index.md
           - "1.4 Armor, Heraldry & Rank Markings":
               - "Heraldry & Rank Guide": sons-of-sigismund/identity/heraldry-and-ranks.md
               - "Detailed Heraldry & Honors": sons-of-sigismund/organization/heraldry.md
