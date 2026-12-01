@@ -1,6 +1,6 @@
 # 8.11 Quiet Hours, Private Habits and the Templar Sense of Humor
 
-<div class="archive-page-label">Daily Life · Learning, fellowship, silence and what warriors do when no one is watching</div>
+<div class="archive-page-label">Shipboard Life · Learning, fellowship, silence and what warriors do when no one is watching</div>
 
 <span class="archive-status open">Most customs in this chapter are provisional slice-of-life ideas</span>
 
@@ -78,4 +78,4 @@ It is not a long laugh, and later the Neophyte will remember it far more clearly
 
 No formal hobby calendar, nightly fellowship ritual, drinking practice, favorite musical piece, standardized personal possessions or uniform recreation requirement has been approved. These chapters are intended to let future characters **possess habits** rather than declare them universal law.
 
-[Next: Original Vignettes & Review Ledger →](vignettes-and-review-ledger.md) · [Great Brotherhood Hall →](../fleet/brotherhood.md) · [Household ethos →](../identity/ethos-and-symbols.md) · [Daily-life index →](index.md)
+[Next: Original Vignettes & Review Ledger →](vignettes-and-review-ledger.md) · [Great Brotherhood Hall →](../fleet/brotherhood.md) · [Household ethos →](../identity/ethos-and-symbols.md) · [Shipboard Life index →](index.md)
