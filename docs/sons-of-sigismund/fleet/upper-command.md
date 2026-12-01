@@ -1,4 +1,4 @@
-# 7.2 Upper Command and Bridge Complex
+# 3.1.1 Upper Command & Bridge
 
 <div class="archive-page-label">The Righteous Crusader · Uppermost command region · Working ship walkthrough</div>
 
