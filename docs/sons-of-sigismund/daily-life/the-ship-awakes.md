@@ -1,6 +1,6 @@
 # 8.1 When the Ship Wakes
 
-<div class="archive-page-label">Daily Life · Watches, waking hours and ordinary discipline</div>
+<div class="archive-page-label">Shipboard Life · Watches, waking hours and ordinary discipline</div>
 
 <span class="archive-status open">Proposed watch and routine descriptions — not a finalized ship's schedule</span>
 
@@ -78,4 +78,4 @@ It is only a practice blade. The lesson is not.
 
 We have **not chosen** a fixed number of hours of sleep, an exact meditation clock, mandatory meal seating, formal daily prayer order, standardized crew shifts, or whether every squad follows identical routines. The aim is to give the ship a believable pulse without turning a broad architectural sketch into an invented official operations manual.
 
-[Next: Brotherhood, Apprenticeship & the Hall →](brothers-and-neophytes.md) · [Brotherhood deck map →](../fleet/brotherhood.md) · [Main daily-life index →](index.md)
+[Next: Brotherhood, Apprenticeship & the Hall →](brothers-and-neophytes.md) · [Brotherhood deck map →](../fleet/brotherhood.md) · [Main Shipboard Life index →](index.md)
