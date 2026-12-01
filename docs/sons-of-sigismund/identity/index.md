@@ -25,7 +25,7 @@ This is the **first-stop guide** for readers, collectors and hobbyists who want 
 | **What is their motto?** | **Not yet formally established**. “Beacon of Faith and Wrath” is only a working idea | [Identity language](ethos-and-symbols.md) |
 | **Have they won battles?** | **Zero post-founding tabletop battles recorded** | [Scored campaign archive](../campaigns/index.md) |
 
-## Explore the five identity guides
+## Explore the identity guides
 
 <div class="archive-grid two">
   <a class="archive-card" href="ethos-and-symbols/"><span class="card-index">0.1 · Character</span><span class="card-title">Ethos, Motto & Symbols</span><span class="card-copy">Attitude, outward character, founding purpose, symbolic language, and motto/battle-cry decisions.</span><span class="card-arrow">↗</span></a>
@@ -33,7 +33,14 @@ This is the **first-stop guide** for readers, collectors and hobbyists who want 
   <a class="archive-card" href="fighting-style/"><span class="card-index">0.3 · Combat identity</span><span class="card-title">How They Fight</span><span class="card-copy">Battlefield temperament, force organization in action, recovery operations and story-to-table translation.</span><span class="card-arrow">↗</span></a>
   <a class="archive-card" href="tabletop/"><span class="card-index">0.4 · Player guide</span><span class="card-title">How They Play</span><span class="card-copy">Black Templars legal rules versus homebrew flavor, army-building direction, and games to record.</span><span class="card-arrow">↗</span></a>
   <a class="archive-card" href="paint-and-build/"><span class="card-index">0.5 · Hobby guide</span><span class="card-title">Build & Paint the Household</span><span class="card-copy">Black, white and gray recipe direction, subtle rank differentiation, weathering and pending paint plates.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="imperial-relations/"><span class="card-index">0.6 · Imperial relationships</span><span class="card-title">Allies & Imperial Relations</span><span class="card-copy">Parent Chapter authority, Astra Militarum, the 173rd, shipboard security, Mechanicus, Ecclesiarchy and other Imperial contacts.</span><span class="card-arrow">↗</span></a>
 </div>
+
+## Their place within the Imperium
+
+The household's identity also comes from **who it answers to and whom it fights beside**. It remains part of the **Black Templars under Helbrecht**; the founding Marshal's experience with mortal defenders on Armageddon shapes its respect for Imperial soldiers. The ship's infrastructure allows temporary allied regiments, specialist Tech-priests and visiting commanders to operate beside the Space Marines without turning them into Household members. **The 173rd Armored Rangers are a possible future ally**, not an established deployment.
+
+The [**Allies & Imperial Relations dossier**](imperial-relations.md) explains the parent Chapter, Imperial Guard/PDF forces, Mechanicus, Ecclesiarchy, Navy, Inquisition and other Astartes. It distinguishes established relationships from promising future storylines, and links back to ship access, character rosters and actual battle records.
 
 ## Their first impression
 
@@ -60,4 +67,4 @@ In a battle, they should feel like warriors **led in person**: Sword Brethren me
 
 This guide explains **the household's identity and appearance**. Its [founding history](../history/founding.md) records *how it began*; [organization](../organization/index.md) records *who reports to whom*; the [ship dossier](../fleet/righteous-crusader.md) describes *where it lives*; the [**Daily Life book**](../daily-life/index.md) describes *the ship and its people between battles*; and the [campaign archive](../campaigns/index.md) records *what actually occurred on the tabletop*. This prevents one “About” page from becoming six different books.
 
-[Main Sons of Sigismund dossier →](../index.md)
+[Allies & Imperial Relations →](imperial-relations.md) · [Main Sons of Sigismund dossier →](../index.md)
