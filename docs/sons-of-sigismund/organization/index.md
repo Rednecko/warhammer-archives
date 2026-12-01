@@ -31,14 +31,20 @@ The **intended long-term establishment is four Crusading Squads of 20 Space Mari
 ## Sections of Chapter Organization
 
 <div class="archive-grid two">
-  <a class="archive-card" href="chain-of-command/"><span class="card-index">2.1 · Overall structure</span><span class="card-title">Command and Ranks</span><span class="card-copy">Who commands whom, rank distinctions, specialist offices and the compact organization chart.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="marshals-household/"><span class="card-index">2.2 · Command retinue</span><span class="card-title">Marshal's Household</span><span class="card-copy">Small central retinue, personal honor guard and household roles.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="crusading-squads/"><span class="card-index">2.3 · Fighting formations</span><span class="card-title">Crusading Squads</span><span class="card-copy">Four planned 20-Marine formations, with two present at the founding and two reserved for growth.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="chain-of-command/"><span class="card-index">2.3 · Overall structure</span><span class="card-title">Command and Ranks</span><span class="card-copy">Who commands whom, rank distinctions, specialist offices and the compact organization chart.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="marshals-household/"><span class="card-index">2.1 · Command retinue</span><span class="card-title">Marshal's Household</span><span class="card-copy">Small central retinue, personal honor guard and household roles.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="crusading-squads/"><span class="card-index">2.2 · Fighting formations</span><span class="card-title">Crusading Squads</span><span class="card-copy">Four planned 20-Marine formations, with two present at the founding and two reserved for growth.</span><span class="card-arrow">↗</span></a>
   <a class="archive-card" href="membership/"><span class="card-index">2.4 · Membership</span><span class="card-title">Recruitment & Advancement</span><span class="card-copy">Black Templars aspirants, transfers, temporary service, permanent oaths and progression.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="heraldry/"><span class="card-index">2.5 · Identity</span><span class="card-title">Heraldry & Honors</span><span class="card-copy">Crosses, personal marks and earned yellow honors for Sword Brethren.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="armor-schemes/"><span class="card-index">2.6 · Miniature painting</span><span class="card-title">Armor & Paint Schemes</span><span class="card-copy">The grimdark black armor method and future miniature paint reference plates.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="shared-support/"><span class="card-index">2.7 · Shared services</span><span class="card-title">Support & Specialist Duties</span><span class="card-copy">How medical, forge, reliquary, voidship and temporary combat resources serve the whole household, without making four miniature company staffs.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="heraldry/"><span class="card-index">1.4 · Identity</span><span class="card-title">Heraldry & Honors</span><span class="card-copy">Crosses, personal marks and earned yellow honors for Sword Brethren.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="armor-schemes/"><span class="card-index">1.6 · Miniature painting</span><span class="card-title">Armor & Paint Schemes</span><span class="card-copy">The grimdark black armor method and future miniature paint reference plates.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="shared-support/"><span class="card-index">2.5 · Shared services</span><span class="card-title">Support & Specialist Duties</span><span class="card-copy">How medical, forge, reliquary, voidship and temporary combat resources serve the whole household, without making four miniature company staffs.</span><span class="card-arrow">↗</span></a>
 </div>
+
+## How to read this organization chart
+
+**This is the main personnel landing page.** Follow the connecting lines from the Marshal and Castellan to the central Household and the four intended Crusading Squads. Each node links to a **roster**, and the roster will contain **a warrior's name, rank, assigned squad or office, short notes, model/photo and personal biography** as those details are approved. There is no independent top-level “Notable Individuals” section.
+
+The diagram shows two distinct stages: **two squads existed as founding attachments**, while **four squads of twenty** are the long-term target. The six personal guards and other founding Sword Brethren belong to the original ten; the same people must never be counted again when serving alongside a squad. A blank name field is intentionally blank.
 
 ## Personnel and biography directory
 
