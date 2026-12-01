@@ -1,4 +1,4 @@
-# 2.7 Shared Support and Specialist Services
+# 2.5 Specialists & Shared Support
 
 <div class="archive-page-label">Sons of Sigismund · Central services and battlefield assignments</div>
 
