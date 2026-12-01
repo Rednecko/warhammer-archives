@@ -1,4 +1,4 @@
-# 7.3 Sanctum of Sigismund
+# 3.1.2 Sanctum of Sigismund
 
 <div class="archive-page-label">The Righteous Crusader · Principal sacred and command level</div>
 
