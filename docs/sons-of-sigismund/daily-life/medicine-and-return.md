@@ -1,4 +1,4 @@
-# 8.10 The Apothecarion, Wounds and the Return to the Ship
+# 3.2.10 Medicine & Homecoming
 
 <div class="archive-page-label">Shipboard Life · Medical care, recovery, casualty distinction and the memory of the fallen</div>
 
