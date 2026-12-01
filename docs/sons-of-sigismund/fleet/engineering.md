@@ -8,35 +8,35 @@ Below and aft of the inhabited districts lie the **major engineering and drive c
 
 The daily working population ordinarily returns to the **one principal Mortal Crew Deck**, although local watch stations, emergency duty posts and small technical areas remain near the machinery they serve. This arrangement supersedes an earlier, looser description of multiple distinct mortal crew living decks. It does **not** remove the physical depth of the engine and systems compartments.
 
-## 7.7.1 Main plasma drives and sternward machinery
+## 3.1.6.1 Main plasma drives and sternward machinery
 
 Heavy propulsion equipment and servicing facilities occupy reinforced sternward volumes. The original source supports the **location and function**, not engine count, specific drive pattern, output or exact geometry. Authorized technical personnel and servitors work in these spaces behind controlled safety boundaries.
 
 **Connections:** Deep/aft engine access ↔ protected technical corridors ↔ shipwide machinery and crew service lifts or stair runs. Specific placements and maintenance clearances are left to eventual mapping.
 
-## 7.7.2 Reactors and electrical distribution
+## 3.1.6.2 Reactors and electrical distribution
 
 Major power machinery, reactor operations and the systems that distribute power to the vessel's weapons, flight facilities, life support and command decks occupy appropriate protected spaces. The *exact* reactor architecture, rating and station names are unapproved.
 
 **Connections:** Protected engine and reactor watch areas ↔ distributed power conduits, control positions and service routes ↔ bridge status reporting. There is no requirement to walk through the Marshal's private rooms.
 
-## 7.7.3 Life support, water and environmental systems
+## 3.1.6.3 Life support, water and environmental systems
 
 Atmosphere, water, sanitation, temperature control and related infrastructure are **shipwide systems**. Their larger plant can be assigned among deeper engineering compartments; localized service closets, access hatches and utility runs will also exist near the decks they support.
 
 **Connections:** Engineering maintenance network ↔ technical shafts and service corridors ↔ principal crew habitation, Brotherhood quarters, Sanctum, hangar and other vital spaces, respecting security boundaries. Individual technical compartments are **not** fixed until maps are drafted.
 
-## 7.7.4 Weapons support, magazines and workshops
+## 3.1.6.4 Weapons support, magazines and workshops
 
 Weapons compartments, protected magazines and shipboard workshops belong near the systems they supply, connected by appropriate controlled freight and service routes. Dangerous ammunition remains segregated from sleeping areas, sacred collections and ordinary passenger routes. This does not imply a second full motor-pool deck or one huge weapons room.
 
 **Connections:** Protected magazines and stores ↔ freight handling and weapon support machinery; local workshops ↔ service shafts and secure technical passageways.
 
-## 7.7.5 Ship's engineering versus the Techmarine forge
+## 3.1.6.5 Ship's engineering versus the Techmarine forge
 
 The **Techmarine's forge** on the [Hangar and Logistics Deck](hangar-logistics.md) is dedicated to Astartes armor, weapons, ground vehicles and technical relic inspection. **Main ship engineering** keeps the cruiser functioning: propulsion, reactors, power and environment. They can work together, but the forge is **not** the main drive room or the entire ship's engine department.
 
-## 7.7.6 Simple working layout to preserve
+## 3.1.6.6 Simple working layout to preserve
 
 | Area | Placement and function | Detailed drawing |
 |---|---|---|
