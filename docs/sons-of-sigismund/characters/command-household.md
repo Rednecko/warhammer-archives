@@ -1,4 +1,4 @@
-# Command Household — Character Dossiers
+# 2.1.2 Command Personalities
 
 <div class="archive-page-label">Personae · Individuals, not a rank chart</div>
 
