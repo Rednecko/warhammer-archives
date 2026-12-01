@@ -1,4 +1,4 @@
-# 7.1 The Righteous Crusader — Flagship and Fortress-Monastery
+# 3. The Righteous Crusader — Ship & Fortress-Monastery
 
 <div class="archive-page-label">Sons of Sigismund · Existing Black Templars strike cruiser · Main ship dossier</div>
 
