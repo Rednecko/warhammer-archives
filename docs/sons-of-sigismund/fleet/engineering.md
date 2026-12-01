@@ -1,4 +1,4 @@
-# 7.7 Engineering, Drives and Shipwide Systems
+# 3.1.6 Engineering & Drives
 
 <div class="archive-page-label">The Righteous Crusader · Machinery principally aft and deep; service spaces distributed throughout the hull</div>
 
