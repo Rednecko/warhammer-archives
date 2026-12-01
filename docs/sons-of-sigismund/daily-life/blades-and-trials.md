@@ -1,4 +1,4 @@
-# 8.3 The Hall of Blades and the Trial of Swords
+# 3.2.3 Hall of Blades & Trial of Swords
 
 <div class="archive-page-label">Shipboard Life · Practice, challenge, witness and the burden of becoming a Sword Brother</div>
 
