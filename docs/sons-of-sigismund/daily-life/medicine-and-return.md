@@ -1,6 +1,6 @@
 # 8.10 The Apothecarion, Wounds and the Return to the Ship
 
-<div class="archive-page-label">Daily Life · Medical care, recovery, casualty distinction and the memory of the fallen</div>
+<div class="archive-page-label">Shipboard Life · Medical care, recovery, casualty distinction and the memory of the fallen</div>
 
 <span class="archive-status">Separate Astartes and mortal medical wings established</span> <span class="archive-status open">Specific hospital protocols, named staff and memorial sequences proposed</span>
 
@@ -80,4 +80,4 @@ No one asks how the wound feels until he decides to speak.
 
 We have not named the first Apothecary, established surgical staff counts, recovery times, the rules for visitors, gene-seed custody details, the funeral pattern, cremation/burial methods or any named post-founding fallen warriors. Those should be chosen with care, not guessed because a descriptive chapter has room to fill.
 
-[Next: Quiet Hours and Stories →](quiet-hours-and-stories.md) · [Apothecarion and Mortal Medicae →](../fleet/hangar-logistics.md) · [Hall of Vigil →](../fleet/sanctum.md) · [Daily-life index →](index.md)
+[Next: Quiet Hours and Stories →](quiet-hours-and-stories.md) · [Apothecarion and Mortal Medicae →](../fleet/hangar-logistics.md) · [Hall of Vigil →](../fleet/sanctum.md) · [Shipboard Life index →](index.md)
