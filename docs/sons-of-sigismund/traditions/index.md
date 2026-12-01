@@ -52,4 +52,4 @@ The Hall of Vigil is the ship's working memorial and mourning space. A fallen br
 </div>
 
 
-For a **long-form original narrative treatment** of the formal Hall of Blades, mentorship, Chaplaincy and remembrance, see [Daily Life: the Trial of Swords](../daily-life/blades-and-trials.md) and [Reclusiam and Hall of Vigil](../daily-life/prayer-and-remembrance.md). These are creative working expansions; this page remains the **source of established rites**.
+For a **long-form original narrative treatment** of the formal Hall of Blades, mentorship, Chaplaincy and remembrance, see [Shipboard Life: the Trial of Swords](../daily-life/blades-and-trials.md) and [Reclusiam and Hall of Vigil](../daily-life/prayer-and-remembrance.md). These are creative working expansions; this page remains the **source of established rites**.
