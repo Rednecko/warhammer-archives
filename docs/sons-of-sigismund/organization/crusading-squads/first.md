@@ -22,6 +22,19 @@ Two of the household's **original ten permanently sworn Sword Brethren** are est
 
 The two founding Sword Brethren above are **already included in the original ten**. They are **not** an additional detachment or the beginnings of a separate command staff. The original Crusader Squad's warriors are **attached**, rather than permanently sworn to the Sons at the founding.
 
+## Individual squad roster — names, ranks & notes
+
+This is the **future home for the actual people in this squad**, not just the squad's organization. Use a row for each approved member or a temporarily unknown group, then link individual biographies and miniature photographs from the same roster. **No names or Initiate/Neophyte ratios have been invented.**
+
+| Duty / slot | Rank or status | Name | Short note / assignment | Individual dossier |
+|---|---|---|---|---|
+| Founding Sword Brother A | Sword Brother | Name pending | One of the **two original ten** serving with this squad | Profile pending |
+| Founding Sword Brother B | Sword Brother | Name pending | Second original veteran alongside this squad | Profile pending |
+| Initiates | Initiate | **Names pending** | Actual current headcount and identities not established | Profiles to follow |
+| Neophytes | Neophyte | **Names pending** | Actual current headcount and mentor assignments not established | Profiles to follow |
+
+**Current founding roster ≠ eventual roster:** the intended long-term formation is **one assigned Household Sword Brother plus 19 Initiates and Neophytes (20 total)**. The two founding Sword Brethren serving alongside the original First Squad remain historical facts; the future single-veteran organization does not erase them.
+
 ## Deployments and support
 
 The squad answers to the Marshal's command. The Marshal, his guards or an appropriate specialist may accompany it **when a mission requires**, but there is **no assumed dedicated vehicle, Apothecary, Techmarine, Ancient or Castellan**. Assignments will appear here only once established.
