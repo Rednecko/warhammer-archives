@@ -1,4 +1,4 @@
-# Mandate and doctrine
+# 1.3 Combat Doctrine
 
 <div class="archive-page-label">Order identity · Founding commission</div>
 
