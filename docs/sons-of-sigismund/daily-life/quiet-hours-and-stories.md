@@ -1,4 +1,4 @@
-# 8.11 Quiet Hours, Private Habits and the Templar Sense of Humor
+# 3.2.11 Quiet Hours & Stories
 
 <div class="archive-page-label">Shipboard Life · Learning, fellowship, silence and what warriors do when no one is watching</div>
 
