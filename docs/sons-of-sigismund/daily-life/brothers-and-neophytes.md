@@ -1,6 +1,6 @@
 # 8.2 Brotherhood, Apprenticeship & the Great Hall
 
-<div class="archive-page-label">Daily Life · Living together, growing into a brother and learning the names of the dead</div>
+<div class="archive-page-label">Shipboard Life · Living together, growing into a brother and learning the names of the dead</div>
 
 <span class="archive-status">Mentorship and barracks structure established</span> <span class="archive-status open">Everyday social customs and scenes are original proposals</span>
 
@@ -86,4 +86,4 @@ It is a hall for eating. It is also a place where the work of remembering never 
 
 We have not fixed exact squad rivalries, meals, a compulsory fellowship custom, food sources, training schedules, the number or species of authorized guests, or unique named teachers. Any scene here may be revised or discarded without changing the established barracks architecture.
 
-[Next: Hall of Blades and Trial of Swords →](blades-and-trials.md) · [Full Brotherhood Deck →](../fleet/brotherhood.md) · [Membership rules →](../organization/membership.md) · [Back to daily life →](index.md)
+[Next: Hall of Blades and Trial of Swords →](blades-and-trials.md) · [Full Brotherhood Deck →](../fleet/brotherhood.md) · [Membership rules →](../organization/membership.md) · [Back to Shipboard Life →](index.md)
