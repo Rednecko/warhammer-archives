@@ -1,4 +1,4 @@
-# 2.3 Crusading Squads
+# 2.2 Crusading Squads
 
 <div class="archive-page-label">Sons of Sigismund · Four eventual 20-Marine fighting formations</div>
 
