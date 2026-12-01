@@ -1,4 +1,4 @@
-# Chapter Origins
+# 1.1 Founding & Origins
 
 <div class="archive-page-label">Sons of Sigismund · From Sword Brother to founding Marshal</div>
 
