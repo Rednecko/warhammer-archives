@@ -8,7 +8,7 @@ The **bridge complex** is the highest command region in our walkthrough, set **h
 
 The working plan does not claim that all bridge functions fit on one literal floor. This article follows the **upper command region** as a coherent destination. The precise bridge geometry, deck designation, officer names and complete personnel are **unconfirmed**.
 
-## 7.2.1 The main bridge
+## 3.1.1.1 The main bridge
 
 The bridge is a protected, hard-working operational chamber built around the Shipmaster's commanding station. Helm and navigation consoles, auspex and sensor displays, vox and strategic communications, ship weapons, engineering-status readouts, flight-control positions and servitor stations surround the ship's command core. The design archive suggests **approximately 25–40 mortal and servitor personnel during major operations** as a *planning estimate*, not a recorded complement.
 
@@ -18,19 +18,19 @@ The bridge holodisplay gives commanders a **live operational picture**; it does 
 
 **Connections:** Protected **port and starboard flanking corridors descend from the upper command region to the VIP/liaison wings at the sides of the Sanctum**, forming the ordinary bridge approach for the Shipmaster's watch and authorized visitors. They **do not** send mortal crews through the Grand Reclusiam, Grand Strategium or Marshal's private rooms. A separate **Astartes-rated, guarded command lift descends directly from the bridge complex to the Grand Strategium within the Sanctum**, letting the Marshal, Castellan and authorized Space Marines bypass the guest approaches. The exact landings and security vestibules remain to be drawn.
 
-## 7.2.2 Shipmaster and bridge officers
+## 3.1.1.2 Shipmaster and bridge officers
 
 The Shipmaster commands the routine conduct of the vessel: helm, navigation and shipboard watches, weapons coordination, engineering reports, flight movements and crew responses. During a military emergency the **Marshal or Castellan** may come to the bridge, while the ship's ordinary officers continue their specialized tasks. This is a distinct division of labor, not a second military company command system.
 
 **Connections:** The Shipmaster's own command area opens into the main bridge and its normal officer circulation. The engineering, flight, astropathic or other communications connections are *functional systems and routes*, not finalized adjacent rooms. No individual Shipmaster has been named yet.
 
-## 7.2.3 Navigator's protected domain
+## 3.1.1.3 Navigator's protected domain
 
 The **Navigator** possesses separate, protected quarters and navigation facilities within the broader upper command infrastructure. A Navigator is not simply another helmsman on the bridge. The exact Navigator suite, guard boundaries and relationship to the bridge's physical footprint have not yet been plotted.
 
 **Connection:** Authorized ship-command corridors and controlled communications link the Navigator's domain to bridge operations. The source establishes this **relationship**, not a particular door or floor-plan dimension.
 
-## 7.2.4 Two entrances and one clear distinction
+## 3.1.1.4 Two entrances and one clear distinction
 
 | Access route | Users | What it reaches |
 |---|---|---|
@@ -40,11 +40,11 @@ The **Navigator** possesses separate, protected quarters and navigation faciliti
 
 The **Grand Strategium is not the bridge**. The Strategium is where Astartes commanders plan a campaign around a hololith; the bridge actually runs the cruiser. The **private Council Chamber** in the Marshal's Inner Sanctum is a third, smaller venue for confidential leadership discussion. Training Command and Control galleries are yet another function, located down on the Brotherhood Deck.
 
-## 7.2.5 A command emergency — walkthrough
+## 3.1.1.5 A command emergency — walkthrough
 
 The watch receives reports and maintains immediate control of the ship. The Marshal, already working in the **Grand Strategium**, reviews the hololithic picture and may descend toward the Reclusiam to address the brotherhood, pass through the guarded arch into the Inner Sanctum, or take the **dedicated lift upward** into the bridge command complex. Meanwhile the Shipmaster's ordinary crew continues to enter by their own approaches; the cruiser never depends on the assembled Space Marines to perform basic navigation.
 
-## 7.2.6 Command-side mortal support and guard accommodation
+## 3.1.1.6 Command-side mortal support and guard accommodation
 
 Besides the main bridge stations, the controlled **port and starboard command/VIP approach corridors** support **small duty rooms or secured living quarters** for officers, command administrators, guests' attendants, assigned bridge security and VIP protection staff. These are the people who must work near the **Shipmaster's bridge or diplomatic guest wings**, not the hangar maintenance complement and not the deep engineering ratings.
 
@@ -52,7 +52,7 @@ Besides the main bridge stations, the controlled **port and starboard command/VI
 
 **Connections:** Command-side duty accommodation ↔ secured VIP-wing circulation and normal bridge approaches. The separate Astartes command lift from the Grand Strategium is **not** their unrestricted route, and these rooms **do not** open into the Inner Sanctum.
 
-## 7.2.7 Names, guard posts and future artwork
+## 3.1.1.7 Names, guard posts and future artwork
 
 **Personnel still to name:** the Shipmaster, the Navigator, the senior mortal bridge officers and any permanent command guard assignments. No character name has been filled in just to occupy a post.
 
