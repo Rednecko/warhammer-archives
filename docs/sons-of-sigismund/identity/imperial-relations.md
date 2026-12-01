@@ -28,7 +28,7 @@ They are nevertheless **Space Marines**. They are not the normal military-police
 
 **Potential link: the 173rd Armored Rangers.** This force is a plausible future allied formation for transport, joint campaigns or a shared narrative. It is **not** a confirmed permanent garrison aboard the cruiser and has **no recorded joint Sons of Sigismund battle** at present. We can create shared war stories once events are explicitly approved or games are played.
 
-[Allied spaces and hangar security →](../fleet/hangar-logistics.md) · [Mortal crew and security in daily life →](../daily-life/mortal-crew-and-security.md) · [Campaign archive →](../campaigns/index.md)
+[Allied spaces and hangar security →](../fleet/hangar-logistics.md) · [Mortal crew and security in shipboard life →](../daily-life/mortal-crew-and-security.md) · [Campaign archive →](../campaigns/index.md)
 
 ## Adeptus Mechanicus and the Tech-priests
 
@@ -94,4 +94,4 @@ That structure expresses how the Sons see themselves: they are prepared to fight
 
 This is an **identity and relationships guide** rather than a second roster. Once a specific liaison, commander, squad or battle becomes real in our fictional continuity or through tabletop play, its personal detail belongs on the [Organization & Personnel](../organization/index.md) and [Campaigns & Battles](../campaigns/index.md) pages.
 
-[Identity & Field Guide →](index.md) · [Founding →](../history/founding.md) · [Fleet →](../fleet/righteous-crusader.md) · [Daily Life →](../daily-life/index.md)
+[Identity & Field Guide →](index.md) · [Founding →](../history/founding.md) · [Fleet →](../fleet/righteous-crusader.md) · [Shipboard Life →](../daily-life/index.md)
