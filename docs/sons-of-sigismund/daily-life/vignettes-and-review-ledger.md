@@ -1,6 +1,6 @@
 # 8.12 Scenes from *The Righteous Crusader* — Vignettes and Review Ledger
 
-<div class="archive-page-label">Daily Life · Original fiction notebook and a structured list of decisions to critique</div>
+<div class="archive-page-label">Shipboard Life · Original fiction notebook and a structured list of decisions to critique</div>
 
 <span class="archive-status open">All scenes are illustrative, unplayed and provisional</span>
 
