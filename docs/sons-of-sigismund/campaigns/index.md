@@ -1,4 +1,4 @@
-# 9.1 Campaigns and Battles — Tabletop Chronicle
+# 5. Campaigns & Battles
 
 <div class="archive-page-label">Sons of Sigismund · Game results, campaign history and narrative after-action reports</div>
 
