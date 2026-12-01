@@ -1,4 +1,4 @@
-# 7.9 Deck Register, Capacity Notes and Planning Diagram
+# 3.1.8 Deck Register & Diagrams
 
 <div class="archive-page-label">The Righteous Crusader · Summary reference for future floor plans</div>
 
