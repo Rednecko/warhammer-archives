@@ -1,4 +1,4 @@
-# 8.12 Scenes from *The Righteous Crusader* — Vignettes and Review Ledger
+# 3.2.12 Scenes & Editorial Review
 
 <div class="archive-page-label">Shipboard Life · Original fiction notebook and a structured list of decisions to critique</div>
 
