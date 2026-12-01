@@ -6,7 +6,7 @@ The Sons of Sigismund are a **small Black Templars crusading household**, not a 
 
 The **Marshal's Household** includes the inner guard, sacred and spiritual offices, and the **Sword Brethren veteran cadre**. Sword Brethren remain members of the Household even when assigned to advise or lead one of the fighting formations. The long-term plan calls for **four Crusading Squads of 20 Marines each: one Sword Brother and 19 Initiates/Neophytes per squad**. Only two Crusader Squads are historically recorded at the founding; the other two are planned, not yet mustered.
 
-## 2.1.1 Overall organization chart
+## 2.3.1 Overall organization chart
 
 <div class="org-hierarchy">
   <div class="org-tier"><div class="org-node org-command"><span class="org-eyebrow">HOUSEHOLD COMMAND</span><strong>Marshal</strong><small>Full authority over the Sons of Sigismund</small></div></div>
@@ -26,7 +26,7 @@ The **Marshal's Household** includes the inner guard, sacred and spiritual offic
   <div class="org-chart-foot"><strong>Assignment lines, not separate chains of permanent veteran membership:</strong> The Sword Brethren serve within the Marshal's Household and can lead or aid the squads. This diagram includes two established formations and two planned ones; it does not claim all four have been recruited.</div>
 </div>
 
-## 2.1.2 Rank and authority
+## 2.3.2 Rank and authority
 
 | Rank, status or office | Responsibility | Position here |
 |---|---|---|
@@ -39,7 +39,7 @@ The **Marshal's Household** includes the inner guard, sacred and spiritual offic
 
 The **Chaplain** exercises spiritual authority; the **Emperor's Champion** holds a sacred battlefield calling. They belong in the Household's specialist offices, rather than displacing the Castellan from the ordinary command chain. Specialist offices are **not necessarily successive military ranks**.
 
-## 2.1.3 Household and field assignments
+## 2.3.3 Household and field assignments
 
 **Marshal's Household.** The central command group and guardian retinue contains the Marshal, his deputy Castellan, the founding Chaplain and Emperor's Champion, the inner guard and Sword Brethren. Its veteran cadre contains **the ten founding Sword Brethren**, distributed historically as six personal guards, two serving beside the First founding squad, one designated duelist and one reserve. The Castellan's **rank slot** is agreed for the hierarchy; this does not insert an unnamed eleventh Sword Brother or retroactively amend the founding roster.
 
@@ -47,7 +47,7 @@ The **Chaplain** exercises spiritual authority; the **Emperor's Champion** holds
 
 **Shared specialists and equipment.** Techmarines, Apothecaries, a possible Crusader Ancient, mortal ship crew and transport assets are accounted for only when actual appointments exist. Each fighting squad is not a miniature company with its own permanent headquarters, officers, forge service or vehicle pool. Its Sword Brother is a Household veteran on squad duty.
 
-## 2.1.4 Strength and development
+## 2.3.4 Strength and development
 
 | Formation | Founding status | Long-term target | Veterans currently recorded |
 |---|---|---|---|
