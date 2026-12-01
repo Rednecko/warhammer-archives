@@ -1,4 +1,4 @@
-# 7.4 Brotherhood Deck and Upper Launch Galleries
+# 3.1.3 Brotherhood Deck
 
 <div class="archive-page-label">The Righteous Crusader · Principal Astartes living and training level</div>
 
