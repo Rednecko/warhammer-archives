@@ -8,7 +8,7 @@ Descending below the sanctified command chambers, the order reaches its **inhabi
 
 This is one of the cruiser’s **widest planned regions**. At its outer flanks lie separate allied accommodation wings and aircraft servicing spaces. The great hangar also cuts vertically through the ship: two Thunderhawk positions, the Drop Pod embarkation galleries and the upper observation/control galleries sit at **Brotherhood Deck elevation**, while much of the deployment ground is **one working level lower**.
 
-## 7.4.1 Four Crusader Brotherhood residential complexes
+## 3.1.3.1 Four Crusader Brotherhood residential complexes
 
 Four broad **Crusader Brotherhood complexes**, arranged in mirrored pairs, flank the central Astartes thoroughfare. These are **future accommodation suites**. They do not mean four 30-Marine units were already present at founding, and their draft berths are **not automatically identical** to the now-agreed future structure of **four Crusading Squads of 20**.
 
@@ -47,7 +47,7 @@ A **compact private chamber** adjoins the armory and sparring spaces for the vet
 !!! info "Residential capacity versus the actual organization"
     The **original architectural layout** gives each suite **20 Neophyte + 10 Initiate berths** (nominal room capacity: **30**); across four suites, **80 Neophyte + 40 Initiate berths**. **Retain all thirty sleeping berths in every suite by design.** They are extra room for recruitment and training surges, temporary reassignment, visiting or allied Astartes from other Chapters, suitable post-treatment recovery and in-processing/out-processing. Many beds may be unoccupied most of the time. The long-term **military strength remains four Crusading Squads of 20 total** (one Sword Brother plus 19 Initiates/Neophytes per squad), and the actual ratios among those 19 remain open. **Architectural spare capacity is not active troop strength.**
 
-## 7.4.2 Shared training control galleries
+## 3.1.3.2 Shared training control galleries
 
 Between each **mirrored pair of Brotherhoods** a smaller connecting passage serves a **training-only Command and Control (C&C) gallery**. The design has **three entrances**: one from the first supervising Sword Brother's chamber, one from the second, and one from the shared corridor.
 
@@ -55,7 +55,7 @@ These galleries **look down into the two enormous combat arenas on the lower Han
 
 **Connections:** Brotherhood A mentor chamber ↔ training C&C ↔ Brotherhood B mentor chamber, plus the shared corridor; C&C visual/controlled access toward the lower arena.
 
-## 7.4.3 Port and starboard veteran wings
+## 3.1.3.3 Port and starboard veteran wings
 
 Farther along the main residential corridor are **two matching veteran wings**. Each is a narrow but usable corridor with **fifteen individual private chambers**, positioned on both sides of its passage, for **thirty rooms in all**. These may eventually accommodate Sword Brethren, other veterans, an Ancient or banner bearer, and authorized visiting/attached Astartes. **Keep all thirty rooms as surge and guest capacity**, even if many remain vacant. A veteran's present assignment does not generate an additional person or require every room to be occupied.
 
@@ -63,7 +63,7 @@ A typical veteran cell contains one sleeping berth, personal shrine, storage for
 
 **Connections:** Main residential corridor ↔ port veteran corridor and starboard veteran corridor ↔ private cells and each wing's contemplation room. These are separate from the six Marshal's **household guards**, who quarter in the **Inner Sanctum above**.
 
-## 7.4.4 Great Brotherhood Hall
+## 3.1.3.4 Great Brotherhood Hall
 
 The residential spine culminates at the **Great Brotherhood Hall**. Broad **open Gothic arches, without closing doors**, reveal one **continuous communal room** filled with long shared tables, devotional and campaign decoration, bookshelves and readable data-slates. The original concept targets seating for roughly **160 Marines**, including officers and guests as appropriate; this is long-term **architectural capacity**, not the current fielded number.
 
@@ -71,7 +71,7 @@ Here the brothers share food and drink, discuss tactics and doctrine, remember p
 
 **Connections:** Main Brotherhood corridor ↔ **wide open arches** ↔ uninterrupted central hall. No public-through-route to the allied wings, and no subdivision into several separate halls.
 
-## 7.4.5 Upper Thunderhawk berths and launch galleries
+## 3.1.3.5 Upper Thunderhawk berths and launch galleries
 
 The **main hangar opens through this level**. One elevated **Thunderhawk berth lies port**, and one **starboard**, each with its own safe approach and flight clearance; these are the **upper two positions** of a **four-Thunderhawk working capacity concept**. The **lower two positions** are on the Hangar and Logistics Deck.
 
@@ -89,7 +89,7 @@ This expands the source's existing grand observation gallery and upper/ lower ha
 
 **Connections:** Brotherhood residential corridor and grand lift observation approaches ↔ raised side speaking/overlook area ↔ upper embarkation staging ↔ lower hangar by the **existing controlled personnel and freight routes**; no open civilian shortcut is implied.
 
-## 7.4.6 Port and starboard allied wings
+## 3.1.3.6 Port and starboard allied wings
 
 Beyond secured gates outside the central Astartes precinct lie **two auxiliary wings**, each originally planned for approximately **200 visiting allied troops or personnel**. Barracks, smaller mess areas, washrooms, supply rooms, arms storage, exercise space and first-aid stations run along their separate residential corridors. This is accommodation for Imperial allies—not automatic permanent membership in the Sons of Sigismund.
 
@@ -107,7 +107,7 @@ The **smaller flight-support crew residential complex is based on the Hangar and
 
 **Connections:** Hangar-level crew accommodations and small mess ↔ secure side stairs/lifts ↔ Brotherhood-elevation Thunderhawk and Drop Pod working galleries. The Astartes and allied residential wings keep their separate security gates. Command bridge/VIP personnel and the deep engineering staff live in their own other zones.
 
-## 7.4.7 Training access and normal daily movement
+## 3.1.3.7 Training access and normal daily movement
 
 A brother wakes in his alcove, uses the equipment passage, draws wargear from the small armory, and practices in the sparring hall. For a larger exercise he takes the **dedicated squad training route** into the lower arena, observed by the training C&C gallery. For a sudden deployment he leaves by the main Astartes passage for a **Thunderhawk or Drop Pod** at Brotherhood elevation. For ordinary communal gathering he continues down the long residential spine to the **Great Brotherhood Hall**.
 
