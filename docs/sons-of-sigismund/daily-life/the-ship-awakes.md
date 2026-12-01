@@ -1,4 +1,4 @@
-# 8.1 When the Ship Wakes
+# 3.2.1 When the Ship Wakes
 
 <div class="archive-page-label">Shipboard Life · Watches, waking hours and ordinary discipline</div>
 
