@@ -1,4 +1,4 @@
-# 0.3 Fighting Style — The Household in Battle
+# 1.3.1 How They Fight
 
 <div class="archive-page-label">Identity & Field Guide · Fictional combat character and its tabletop expression</div>
 
