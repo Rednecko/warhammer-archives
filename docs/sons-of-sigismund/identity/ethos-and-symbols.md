@@ -46,7 +46,7 @@ For the reasons behind the founding, see [Chapter Origins](../history/founding.m
 
 - **Identity:** outward demeanor, symbolic themes, inherited and Household loyalties.
 - **Rites and traditions:** exact tests, oaths and words used in ceremonies—recorded in the [Traditions](../traditions/index.md) chapter.
-- **Daily life:** routines, meals, shipboard recreation and what happens between missions—explored in the [dedicated Daily Life book](../daily-life/index.md).
+- **Shipboard life:** routines, meals, shipboard recreation and what happens between missions—explored in the [dedicated Shipboard Life book](../daily-life/index.md).
 - **Campaigns:** real played outcomes, alongside clearly labeled in-universe story.
 
-[Identity overview →](index.md) · [Heraldry and rank →](heraldry-and-ranks.md) · [Daily Life and Household culture →](../daily-life/index.md)
+[Identity overview →](index.md) · [Heraldry and rank →](heraldry-and-ranks.md) · [Shipboard Life and Household culture →](../daily-life/index.md)
