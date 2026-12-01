@@ -1,4 +1,4 @@
-# Reliquary of the Sons of Sigismund
+# 4. Relics & Reliquary
 
 <div class="archive-page-label">Sacred objects · The first two relics</div>
 
