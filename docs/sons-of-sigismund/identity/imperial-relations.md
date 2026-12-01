@@ -1,4 +1,4 @@
-# 0.6 Allies & Imperial Relations
+# 1.7 Allies & Imperial Relations
 
 <div class="archive-page-label">Identity & Field Guide · How the Sons of Sigismund stand among the Imperium's other forces</div>
 
