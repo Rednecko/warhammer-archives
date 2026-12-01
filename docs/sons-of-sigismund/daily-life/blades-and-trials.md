@@ -1,6 +1,6 @@
 # 8.3 The Hall of Blades and the Trial of Swords
 
-<div class="archive-page-label">Daily Life · Practice, challenge, witness and the burden of becoming a Sword Brother</div>
+<div class="archive-page-label">Shipboard Life · Practice, challenge, witness and the burden of becoming a Sword Brother</div>
 
 <span class="archive-status">Trial's purpose, sponsor and veteran duels established</span> <span class="archive-status open">Detailed staging, scoring and ceremonial procedures proposed for critique</span>
 
