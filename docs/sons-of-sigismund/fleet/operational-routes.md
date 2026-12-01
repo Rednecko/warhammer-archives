@@ -87,4 +87,4 @@ The Sword Brother supporting each future **Crusading Squad** is still a **member
 | Hangar → relic processing → vault | Examined and authorized objects only | Unregistered artifacts entering sacred collections |
 | Mortal crew service network | Permanent crew and approved workers | Daily industrial duties using the Marshal's private halls |
 
-[Daily life: lived-in scenes and customs →](../daily-life/index.md) · [Ship overview →](righteous-crusader.md) · [Start uppermost: Bridge →](upper-command.md) · [Architectural register →](deck-guide.md)
+[Shipboard Life: lived-in scenes and customs →](../daily-life/index.md) · [Ship overview →](righteous-crusader.md) · [Start uppermost: Bridge →](upper-command.md) · [Architectural register →](deck-guide.md)
