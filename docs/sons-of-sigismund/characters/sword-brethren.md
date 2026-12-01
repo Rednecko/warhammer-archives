@@ -1,4 +1,4 @@
-# Sword Brethren — Character Dossiers
+# 2.1.3 Sword Brethren — Personal Dossiers
 
 <div class="archive-page-label">Personae · A living directory of individual brothers</div>
 
