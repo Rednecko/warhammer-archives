@@ -1,4 +1,4 @@
-# 9.2 Armageddon Campaign
+# 5.1 Armageddon Campaign
 
 <div class="archive-page-label">Sons of Sigismund · Only initial campaign dossier</div>
 
