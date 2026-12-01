@@ -1,6 +1,6 @@
 # 8.8 Mortals, the Enginarium and the Hidden Labor of the Crusade
 
-<div class="archive-page-label">Daily Life · Crew decks, ship's services, serfs, security and the limits of living near gods</div>
+<div class="archive-page-label">Shipboard Life · Crew decks, ship's services, serfs, security and the limits of living near gods</div>
 
 <span class="archive-status">Main lower crew deck and specialized support precincts established</span> <span class="archive-status open">Population, legal guard status, social systems and scenes subject to review</span>
 
@@ -92,4 +92,4 @@ The ship continues.
 
 How many permanent serfs exist? How are security recruits chosen? Are there marriages and families aboard? What is the social distance between a bridge watch officer and an engine maintainer? Does the Shipmaster appoint commanders for each support region? What percentage of workers are augmented or servitors? What are meals like? Are holidays observed? These are meaningful world-building choices and intentionally remain unfinalized.
 
-[Next: Marshal, Shipmaster & Council →](marshal-and-command.md) · [Lower crew deck →](../fleet/mortal-crew.md) · [Hangar support →](../fleet/hangar-logistics.md) · [Daily-life index →](index.md)
+[Next: Marshal, Shipmaster & Council →](marshal-and-command.md) · [Lower crew deck →](../fleet/mortal-crew.md) · [Hangar support →](../fleet/hangar-logistics.md) · [Shipboard Life index →](index.md)
