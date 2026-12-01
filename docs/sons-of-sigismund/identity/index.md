@@ -42,6 +42,60 @@ The household's identity also comes from **who it answers to and whom it fights 
 
 The [**Allies & Imperial Relations dossier**](imperial-relations.md) explains the parent Chapter, Imperial Guard/PDF forces, Mechanicus, Ecclesiarchy, Navy, Inquisition and other Astartes. It distinguishes established relationships from promising future storylines, and links back to ship access, character rosters and actual battle records.
 
+## Small details that make the Household distinct
+
+The broad **identity** of the Sons is established, but a convincing army also has dozens of little distinctions: the way a warrior responds to an outsider, how a brother carries his honors, whether armor markings show duty or seniority, how the force presents itself among Imperial allies, and which customs are personal rather than compulsory. We are collecting those here **before** deciding which deserve full pages. This is a **working About / Identity register**, not a series of binding decrees.
+
+### Basic profile — things a first-time reader will ask
+
+| Subject | Current answer | Status / next decision |
+|---|---|---|
+| **Official identity** | **A Black Templars crusading household**, not a Chapter with its own Founding, Chapter Master or gene-seed lineage | **Established**; [Founding](../history/founding.md) |
+| **Paternal lineage** | Black Templars and Imperial Fists descent from **Rogal Dorn** | **Inherited setting background**; no separate genetic description needed |
+| **Allegiance** | Imperium of Man; under **High Marshal Helbrecht** and the Black Templars | **Established**; [Imperial relations](imperial-relations.md) |
+| **Base / homeworld** | Fleet-based; ***The Righteous Crusader*** is the fortress-monastery | **Established**; [ship dossier](../fleet/righteous-crusader.md) |
+| **Status and age** | Founded after the future Marshal's Armageddon actions; no approved exact year | **Established general origin; date open** |
+| **Character and temperament** | Close-knit, stern, oath-minded, martial, personally led; reverent toward faithful mortal sacrifice | **Established direction**, with personality differences to explore |
+| **View of civilians and Guardsmen** | Respect for defenders who endure and for testimony worth preserving; never an automatic promise of equal rank or authority | **Established theme**, specific policies **open** |
+| **First impression on the battlefield** | Weathered black armor, white shoulders, Templar crosses, personal devotionals | **Established scheme**; [rank and heraldry](heraldry-and-ranks.md) |
+| **Distinctive honor** | **Optional yellow** earned by Sword Brethren and retained by those already entitled to it | **Established**, precise preferred placements **open** |
+| **Heraldic differences between squads** | Not finalized; distinguish personal honors from squad codes | **Placeholder**; avoid prescribing mandatory colors |
+| **Helmets, eye lenses and shoulder trim** | Black Templars foundation; no mandatory household-wide rank chart yet | **Placeholder**; a model reference plate can settle this later |
+| **Symbols and devotional objects** | Crosses, banners, parchments, blade motifs and relic custodianship | **Established themes**; exact design language **working** |
+| **Formal motto, war cry and salutes** | Not formally adopted; a few editorial/working phrases exist | **Placeholder**; [ethos and symbols](ethos-and-symbols.md) |
+| **Dress beyond power armor** | Tabards, cloaks, cloth, ceremony garments and individual marks can fit Templar imagery | **Working visual ideas**, no compulsory costume code |
+| **Battlefield behavior** | Resolute Templar offense combined with mission-focused recovery and defense | **Established direction**; [fighting style](fighting-style.md) |
+| **Preferred weaponry or favorite transport** | No mandatory household-wide single loadout; use the real permitted Black Templars units | **Placeholder**; [tabletop guide](tabletop.md) |
+| **Defining flaw or point of internal tension** | Not approved; potential tension between zealous assault and protecting relics/people | **Proposed storytelling question**, not an adopted trait |
+| **Relationship to outsiders** | Black Templars command, Imperial allies, controlled visitors and technical partners | **Working detail**; [Imperial relations](imperial-relations.md) |
+| **Current strength** | Two Crusader Squads attached at the founding; **four 20-warrior squads** are the future aim, not a present muster | **Established distinction**; [organization](../organization/index.md) |
+| **Unit names, personal titles and battlefield honors** | Mostly unwritten or unearned | **Placeholder**; fill in [rosters](../organization/crusading-squads/index.md) and real [battle records](../campaigns/index.md) |
+| **Ships, vehicles and aviation inventory** | The cruiser is confirmed; capacity on the ship does **not** confirm that aircraft or vehicles are owned | **Ship established, equipment inventory open**; [fleet](../fleet/righteous-crusader.md) |
+
+### Quick culture and presentation questions — proposals only
+
+These are **creative questions for our next critique rounds**, not approved customs.
+
+**How do brothers greet one another?** A curt clasp of the forearm, a shared sign of the cross, a simple spoken acknowledgment or a distinctive oath might suit the Household. We have **not selected one**. A chosen gesture should work in armor and not become a compulsory ritual whenever two Marines pass in a corridor.
+
+**How do they welcome attached Black Templars?** A visiting brother might be received as a fellow Templar immediately but only be counted as a permanent Son after an **Oath of Allegiance**. Their existing [membership page](../organization/membership.md) establishes the distinction; welcoming ceremonies, if any, are **open**.
+
+**Are historical details expected of every warrior?** A Sword Brother could be required to understand the provenance of the artifacts he protects; an Initiate could be encouraged to learn the names and accounts of faithful mortals. The exact expectations, tests and recordkeeping are **proposed**, explored in [Shipboard Life](../daily-life/index.md).
+
+**How do they deal with failure?** We know the Marshal values discipline, skill and courage; we have **not** decided whether his culture leans toward hard public penance, quiet correction, mentorship or a combination. This should become a personal-character and Household question, not a generic Space Marine stereotype.
+
+**What is considered worthy of commemoration?** The founding relics show the value of memory; the threshold for displaying a damaged Guard standard, naming a fallen ship's rating or honoring a disputed record remains **open**. The [Hall of Vigil and relic procedures](../daily-life/relics-and-archives.md) offer possible answers.
+
+**What distinguishes a completed miniature?** Worn black armor and white crosses are recognizable from a distance; richer rank marks, symbolic equipment and optional veteran yellow can make each model personal. We still need **real finished-model photos** and approved visual plates, not imaginary examples presented as photographs.
+
+### What to keep out of this section
+
+Do not reproduce entire unit rosters, the Marshal's biography, a genetic laboratory report, a ship engineering specification, or all 19,000 words of daily shipboard routines here. Instead link the [personnel records](../organization/index.md), [origins](../history/founding.md), [ship](../fleet/righteous-crusader.md), [Shipboard Life](../daily-life/index.md), [relics](../relics/index.md) and [scored battles](../campaigns/index.md). **If a topic is unknown, label it as a placeholder with a useful question rather than inventing a definitive answer.**
+
+## Reference and provenance guide
+
+Our [**Sources and Editorial Notes**](../archive/sources.md) page explains which references establish parent-Chapter background, which are **official books and lore articles**, and which details originate in **our private project decisions**. The [**Continuity Register**](../archive/canon-status.md) shows **established, working, open and superseded** material. A link to a Black Templars article is **context and reference**, not evidence that a custom Sons of Sigismund practice is official.
+
 ## Their first impression
 
 On the tabletop, the Sons should look like **veteran Black Templars who have served hard** rather than a pristine ceremonial parade force: weathered near-black armor, chalk-white shoulder guards, crosses standing clear against the grime, script-bearing seals, worn metal, and occasional crimson and bronze. A Sword Brother **may** carry a carefully placed yellow shoulder, stripe or plate to show an earned personal privilege—but another equally senior veteran may choose **not** to.
