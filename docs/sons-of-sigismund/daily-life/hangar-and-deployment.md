@@ -1,6 +1,6 @@
 # 8.7 Thunderhawks, Drop Pods and the Working Hangar
 
-<div class="archive-page-label">Daily Life · Flight crews, the stepped galleries, logistics and the moment before launch</div>
+<div class="archive-page-label">Shipboard Life · Flight crews, the stepped galleries, logistics and the moment before launch</div>
 
 <span class="archive-status">Four Thunderhawk positions and twelve-pod capacity are working plans</span> <span class="archive-status open">Craft inventory, shift practices and named crew remain unapproved</span>
 
@@ -82,4 +82,4 @@ Behind the assembled Astartes, a mortal crew chief raises two fingers to a subor
 
 Exact aircraft-clearance dimensions, flight control locations, civilian landing rules, pod launch orientation, walkway offsets, the installed fleet complement, named crew, sortie rates and practical vehicle-loading constraints remain open. That is why this chapter describes **experience and circulation**, not final engineering certifications.
 
-[Next: Mortal Crew and Security →](mortal-crew-and-security.md) · [Full hangar architecture →](../fleet/hangar-logistics.md) · [Deployment routes →](../fleet/operational-routes.md) · [Daily-life index →](index.md)
+[Next: Mortal Crew and Security →](mortal-crew-and-security.md) · [Full hangar architecture →](../fleet/hangar-logistics.md) · [Deployment routes →](../fleet/operational-routes.md) · [Shipboard Life index →](index.md)
