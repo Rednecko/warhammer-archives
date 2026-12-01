@@ -1,4 +1,4 @@
-# 8. Shipboard Life Aboard *The Righteous Crusader*
+# 3.2 Shipboard Life Aboard *The Righteous Crusader*
 
 <div class="archive-page-label">Sons of Sigismund · An extended chronicle of warriors, mortals, rituals and the working ship</div>
 
