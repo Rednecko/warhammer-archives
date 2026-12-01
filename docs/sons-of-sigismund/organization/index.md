@@ -28,17 +28,17 @@ The **intended long-term establishment is four Crusading Squads of 20 Space Mari
   <div class="org-chart-foot"><strong>Two stages, one chart:</strong> two founding squad attachments are historically recorded; four 20-Marine squads are the intended future structure. Sword Brethren on squad duty remain members of the Household, not four newly created veteran units.</div>
 </div>
 
-## Sections of Chapter Organization
+## Explore Organization & Personnel
 
 <div class="archive-grid two">
-  <a class="archive-card" href="chain-of-command/"><span class="card-index">2.3 · Overall structure</span><span class="card-title">Command and Ranks</span><span class="card-copy">Who commands whom, rank distinctions, specialist offices and the compact organization chart.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="marshals-household/"><span class="card-index">2.1 · Command retinue</span><span class="card-title">Marshal's Household</span><span class="card-copy">Small central retinue, personal honor guard and household roles.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="crusading-squads/"><span class="card-index">2.2 · Fighting formations</span><span class="card-title">Crusading Squads</span><span class="card-copy">Four planned 20-Marine formations, with two present at the founding and two reserved for growth.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="membership/"><span class="card-index">2.4 · Membership</span><span class="card-title">Recruitment & Advancement</span><span class="card-copy">Black Templars aspirants, transfers, temporary service, permanent oaths and progression.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="heraldry/"><span class="card-index">1.4 · Identity</span><span class="card-title">Heraldry & Honors</span><span class="card-copy">Crosses, personal marks and earned yellow honors for Sword Brethren.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="armor-schemes/"><span class="card-index">1.6 · Miniature painting</span><span class="card-title">Armor & Paint Schemes</span><span class="card-copy">The grimdark black armor method and future miniature paint reference plates.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="shared-support/"><span class="card-index">2.5 · Shared services</span><span class="card-title">Support & Specialist Duties</span><span class="card-copy">How medical, forge, reliquary, voidship and temporary combat resources serve the whole household, without making four miniature company staffs.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="marshals-household/"><span class="card-index">2.1 · Command & Household</span><span class="card-title">The Marshal's Household</span><span class="card-copy">Marshal, Castellan office, Chaplain, Emperor's Champion, ten founding Sword Brethren and direct links to their biographies.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="crusading-squads/"><span class="card-index">2.2 · Fighting formations</span><span class="card-title">Crusading Squads & Rosters</span><span class="card-copy">Each squad's Sword Brother, Initiates, Neophytes, name, rank, notes, future portraits and tabletop assignments.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="chain-of-command/"><span class="card-index">2.3 · Reporting hierarchy</span><span class="card-title">Chain of Command & Ranks</span><span class="card-copy">Authority, rank distinctions, specialist offices and how orders and mentorship work.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="membership/"><span class="card-index">2.4 · Personnel progression</span><span class="card-title">Recruitment & Advancement</span><span class="card-copy">Neophyte, Initiate and Sword Brother progression; attachments versus permanent allegiance.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="shared-support/"><span class="card-index">2.5 · Supporting departments</span><span class="card-title">Specialists & Shared Support</span><span class="card-copy">Apothecarion, forge, reliquary, ship's personnel and support assigned when needed, not duplicated by squad.</span><span class="card-arrow">↗</span></a>
 </div>
+
+For **armor and rank markings, personal symbols and miniature painting**, use [1. About & Origins](../identity/index.md). Those are visual identity topics rather than additional units in the organization chart.
 
 ## How to read this organization chart
 
