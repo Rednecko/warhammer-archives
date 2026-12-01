@@ -1,4 +1,4 @@
-# 0.1 Ethos, Motto & Symbols
+# 1.2.1 Ethos, Motto & Symbols
 
 <div class="archive-page-label">Identity & Field Guide · Character, values and recognizability</div>
 
