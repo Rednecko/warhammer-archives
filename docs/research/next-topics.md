@@ -8,6 +8,23 @@ This checklist compares our actual **Sons of Sigismund** encyclopedia with the *
 
 **Priority of authority:** later explicit user decisions → [our continuity register](../sons-of-sigismund/archive/canon-status.md) → established project dossiers → official Black Templars background → fan-wiki templates. Mark unanswered questions *open*, not *canon*.
 
+## December 2026 structure audit — where the topics now live
+
+**The current navigation supersedes this older checklist's suggested top-level categories.** Treat the longer checklist below as a pool of questions, not an instruction to create redundant main sections.
+
+| Subject | Actual home in the wiki | Still open |
+|---|---|---|
+| **About / Identity and small facts** | [Identity & Field Guide](../sons-of-sigismund/identity/index.md) | Motto, greetings, temperament details, symbols, rank decorations, dress, chosen customs |
+| **Traditions and rites** | [Traditions quick guide in Identity](../sons-of-sigismund/identity/index.md#traditions-sacred-practices-the-household-at-a-glance), [formal rite record](../sons-of-sigismund/traditions/index.md), [Shipboard Life](../sons-of-sigismund/daily-life/index.md) | Exact trial format, allegiance-oath wording, custodianship rite, funeral details |
+| **Allied relationships** | [Identity / Imperial Relations](../sons-of-sigismund/identity/imperial-relations.md) | Named alliances and formal arrangements |
+| **Character identities and unit rosters** | [Organization & Personnel](../sons-of-sigismund/organization/index.md) | The Marshal's name, personnel, Sword Brethren, Initiates, Neophytes, assignments |
+| **Ship exterior, classification and future pictures** | [Flagship's main page](../sons-of-sigismund/fleet/righteous-crusader.md) | Exact hull shape, armament, exterior renderings, cross-section and dimensions |
+| **Everyone living and working aboard** | [Shipboard Life book](../sons-of-sigismund/daily-life/index.md) | Which proposed everyday scenes and customs become approved lore |
+| **Miniature and hobby photos** | Relevant [Painting](../sons-of-sigismund/identity/paint-and-build.md), [Organization](../sons-of-sigismund/organization/index.md), [Fleet](../sons-of-sigismund/fleet/righteous-crusader.md) and [Battle records](../sons-of-sigismund/campaigns/index.md) | Photos and original diagrams as they're made; **no detached gallery** |
+| **Gene-seed** | Existing Black Templars / Imperial Fists affiliation in [Identity](../sons-of-sigismund/identity/index.md) | **No independent gene-seed dossier needed**; do not invent a mutation |
+
+For all new topics, label **Established**, **Working**, **Open / Placeholder**, or **Recorded**. Invented possibilities are welcomed as ideas, **not silently accepted as historical facts**. [Sources and editorial notes →](../sons-of-sigismund/archive/sources.md) · [Continuity register →](../sons-of-sigismund/archive/canon-status.md).
+
 ## Coverage at a glance
 
 | Wiki subject | What we have already | Biggest remaining gap |
