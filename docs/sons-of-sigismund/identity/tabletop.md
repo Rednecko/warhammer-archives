@@ -1,4 +1,4 @@
-# 0.4 Tabletop Field Guide — Playing the Sons
+# 1.5 Tabletop Field Guide
 
 <div class="archive-page-label">Identity & Field Guide · The fiction-to-rules bridge for hobbyists</div>
 
