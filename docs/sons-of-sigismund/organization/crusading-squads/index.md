@@ -9,10 +9,10 @@ The Sons of Sigismund are organized around **four small Crusading Squads as thei
 **Only the First and Second formations existed at the founding**, as two attached Black Templars Crusader Squads. Squads III and IV are planned future formations, **not extra founded units**. Their labels are placeholders until their identities are developed.
 
 <div class="archive-grid two">
-  <a class="archive-card" href="first/"><span class="card-index">2.3.1 · Founded</span><span class="card-title">First Crusading Squad</span><span class="card-copy">Original attached squad; two Sword Brethren historically served alongside it. Long-term 20-Marine model remains a future target.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="second/"><span class="card-index">2.3.2 · Founded</span><span class="card-title">Second Crusading Squad</span><span class="card-copy">Original attached squad; leader and veteran still unnamed. Long-term target is 20 Marines.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="third/"><span class="card-index">2.3.3 · Planned</span><span class="card-title">Third Crusading Squad</span><span class="card-copy">Future 20-Marine squad; no personnel recorded or assigned yet.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="fourth/"><span class="card-index">2.3.4 · Planned</span><span class="card-title">Fourth Crusading Squad</span><span class="card-copy">Future 20-Marine squad; no personnel recorded or assigned yet.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="first/"><span class="card-index">2.2.1 · Founded</span><span class="card-title">First Crusading Squad</span><span class="card-copy">Original attached squad; two Sword Brethren historically served alongside it. Long-term 20-Marine model remains a future target.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="second/"><span class="card-index">2.2.2 · Founded</span><span class="card-title">Second Crusading Squad</span><span class="card-copy">Original attached squad; leader and veteran still unnamed. Long-term target is 20 Marines.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="third/"><span class="card-index">2.2.3 · Planned</span><span class="card-title">Third Crusading Squad</span><span class="card-copy">Future 20-Marine squad; no personnel recorded or assigned yet.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="fourth/"><span class="card-index">2.2.4 · Planned</span><span class="card-title">Fourth Crusading Squad</span><span class="card-copy">Future 20-Marine squad; no personnel recorded or assigned yet.</span><span class="card-arrow">↗</span></a>
 </div>
 
 ## How the Squads fit the Household
