@@ -21,6 +21,18 @@ The squad's warriors are **initially attached, not yet permanently sworn**. We h
 
 One of the original ten Sword Brethren is **reserved for a later Crusader Squad**. That does **not** automatically make him the Second Crusading Squad's leader. The separately designated household duelist also remains unassigned here.
 
+## Individual squad roster — names, ranks & notes
+
+This is where the individual Sword Brother, Initiates, Neophytes, their equipment, personality notes, photos and links to biographies will eventually live. The **Second Squad existed as a founding attachment**, but neither its complete roster nor its designated Household veteran has been decided.
+
+| Duty / slot | Rank or status | Name | Short note / assignment | Individual dossier |
+|---|---|---|---|---|
+| Assigned veteran | Sword Brother | **Not assigned** | Future squad veteran; don't silently move another founding Sword Brother here | — |
+| Initiates | Initiate | **Names pending** | Number and individual members not yet approved | Profiles to follow |
+| Neophytes | Neophyte | **Names pending** | Number and mentors not yet approved | Profiles to follow |
+
+**Long-term goal:** 1 Sword Brother + 19 Initiates/Neophytes, **20 total**. This future establishment is not the proven founding headcount.
+
 ## Developing this squad
 
 As characters and models become established, we will add individual Initiates, Neophytes, mentors if chosen, equipment, oaths and recorded battle history. **No post-founding tabletop battle has been played.**
