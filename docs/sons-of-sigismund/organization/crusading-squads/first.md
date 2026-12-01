@@ -1,4 +1,4 @@
-# 2.3.1 First Crusading Squad
+# 2.2.1 First Crusading Squad
 
 <div class="archive-page-label">Sons of Sigismund · Crusading Squad roster I</div>
 
