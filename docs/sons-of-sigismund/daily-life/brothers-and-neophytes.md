@@ -1,4 +1,4 @@
-# 8.2 Brotherhood, Apprenticeship & the Great Hall
+# 3.2.2 Brotherhood & Apprenticeship
 
 <div class="archive-page-label">Shipboard Life · Living together, growing into a brother and learning the names of the dead</div>
 
