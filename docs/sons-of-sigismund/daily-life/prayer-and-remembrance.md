@@ -1,6 +1,6 @@
 # 8.4 Reclusiam, Hall of Vigil and the Chaplaincy
 
-<div class="archive-page-label">Daily Life · Worship, contemplation, names and the spoken memory of the faithful</div>
+<div class="archive-page-label">Shipboard Life · Worship, contemplation, names and the spoken memory of the faithful</div>
 
 <span class="archive-status">Sacred spaces and Litany established</span> <span class="archive-status open">Specific daily liturgical customs and memorial forms proposed</span>
 
@@ -68,4 +68,4 @@ For once, that is prayer enough.
 
 No canonical calendar of feasts, ceremonial titles for every prayer, number of Chaplains, mandatory fasting requirements, funeral exactitude, public relic exhibitions or particular sacred relic claims have been established. We can create them deliberately later. Existing official Black Templars faith and role concepts are the *background*, while the Sons' detailed practices are an **original working interpretation**.
 
-[Next: The Life of a Relic →](relics-and-archives.md) · [Sacred deck map →](../fleet/sanctum.md) · [Established rites →](../traditions/index.md) · [Daily-life index →](index.md)
+[Next: The Life of a Relic →](relics-and-archives.md) · [Sacred deck map →](../fleet/sanctum.md) · [Established rites →](../traditions/index.md) · [Shipboard Life index →](index.md)
