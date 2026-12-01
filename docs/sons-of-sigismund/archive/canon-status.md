@@ -41,7 +41,7 @@ The wiki is a living narrative. Status labels prevent old drafts, proposed figur
 
 - The wiki's **Identity & Field Guide** is the reader-facing entry point for ethos, markings, fighting style, official-rule tabletop interpretation and painting. It is a **reusable editorial structure** for other armies, not a new Chapter or custom rules set. Existing detailed doctrine, heraldry and paint registers remain sources for their topics.
 
-- The [Daily Life Aboard *The Righteous Crusader*](../daily-life/index.md) chapter is an **extended creative first draft**. New daily rituals, spoken lines, individual habits and operational micro-procedures are **proposals**, not canon until separately approved. The existing Trial of Swords, Oath of Allegiance, reserved Litany induction line, physical-versus-data vault boundaries and crew geography remain established.
+- The [Shipboard Life Aboard *The Righteous Crusader*](../daily-life/index.md) chapter is an **extended creative first draft**. New daily rituals, spoken lines, individual habits and operational micro-procedures are **proposals**, not canon until separately approved. The existing Trial of Swords, Oath of Allegiance, reserved Litany induction line, physical-versus-data vault boundaries and crew geography remain established.
 
 ## Working / proposed material
 
