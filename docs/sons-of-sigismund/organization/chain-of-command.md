@@ -58,6 +58,6 @@ The **Chaplain** exercises spiritual authority; the **Emperor's Champion** holds
 
 **The envisioned field establishment is 80 Marines across four squads** at full strength. That count includes their four assigned Sword Brethren; it is **not** 80 Marines plus four separate squad leaders. Household members assigned to squads are not double-counted as additional personnel.
 
-The founding register and first muster are preserved in [Chapter Origins](../../history/founding.md), not rewritten to pretend that the intended future strength was already assembled.
+The founding register and first muster are preserved in [Chapter Origins](../history/founding.md), not rewritten to pretend that the intended future strength was already assembled.
 
 [Marshal's Household →](marshals-household.md) · [Crusading Squads →](crusading-squads/index.md) · [Recruitment →](membership.md)
