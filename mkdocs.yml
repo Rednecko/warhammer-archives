@@ -33,6 +33,10 @@ theme:
 
 extra_css:
   - assets/stylesheets/extra.css
+  - assets/stylesheets/sigismund.css
+
+extra_javascript:
+  - assets/javascripts/sigismund.js
 
 plugins:
   - search
@@ -52,11 +56,11 @@ markdown_extensions:
 nav:
   - The Archive: index.md
   - Sons of Sigismund:
-      - "Home": sons-of-sigismund/index.md
-      - "1. About & Origins":
-          - "About the Household": sons-of-sigismund/identity/index.md
+      - "Overview": sons-of-sigismund/index.md
+      - "1. Origins & Creed":
+          - "Identity & Field Guide": sons-of-sigismund/identity/index.md
           - "1.1 Founding & Origins": sons-of-sigismund/history/founding.md
-          - "1.2 Ethos, Symbols & Traditions":
+          - "1.2 Creed, Symbols & Rites":
               - "Ethos, Motto & Symbols": sons-of-sigismund/identity/ethos-and-symbols.md
               - "Rites, Oaths & Trial of Swords": sons-of-sigismund/traditions/index.md
           - "1.3 Fighting Style & Doctrine":
@@ -73,8 +77,8 @@ nav:
           - "1.8 Sources & Editorial Status":
               - "Source References": sons-of-sigismund/archive/sources.md
               - "Canon & Open Questions": sons-of-sigismund/archive/canon-status.md
-      - "2. Organization & Personnel":
-          - "Organization Chart & Overview": sons-of-sigismund/organization/index.md
+      - "2. Crusade Muster & Command":
+          - "Muster & Command Overview": sons-of-sigismund/organization/index.md
           - "2.1 Marshal's Household":
               - "Household Roster": sons-of-sigismund/organization/marshals-household.md
               - "Founding Marshal — Biography": sons-of-sigismund/characters/founding-marshal.md
@@ -88,7 +92,7 @@ nav:
               - "2.2.4 Fourth Squad — Planned": sons-of-sigismund/organization/crusading-squads/fourth.md
           - "2.3 Chain of Command & Ranks": sons-of-sigismund/organization/chain-of-command.md
           - "2.4 Recruitment & Advancement": sons-of-sigismund/organization/membership.md
-          - "2.5 Specialists & Shared Support": sons-of-sigismund/organization/shared-support.md
+          - "2.5 Specialists & Crusade Support": sons-of-sigismund/organization/shared-support.md
       - "3. The Ship & Shipboard Life":
           - "The Righteous Crusader — Ship Overview": sons-of-sigismund/fleet/righteous-crusader.md
           - "3.1 Decks & Compartments":
@@ -114,11 +118,11 @@ nav:
               - "Medicine & Homecoming": sons-of-sigismund/daily-life/medicine-and-return.md
               - "Quiet Hours & Stories": sons-of-sigismund/daily-life/quiet-hours-and-stories.md
               - "Scenes & Editorial Review": sons-of-sigismund/daily-life/vignettes-and-review-ledger.md
-      - "4. Relics & Reliquary":
+      - "4. Sacred Relics & Reliquary":
           - "Relic Catalogue": sons-of-sigismund/relics/index.md
           - "4.1 Custodianship & Records": sons-of-sigismund/relics/custodianship.md
-      - "5. Campaigns & Battles":
-          - "Campaign & Scoring Archive": sons-of-sigismund/campaigns/index.md
+      - "5. Crusade Chronicles":
+          - "Campaigns & Battle Records": sons-of-sigismund/campaigns/index.md
           - "5.1 Armageddon": sons-of-sigismund/campaigns/armageddon.md
           - "5.2 Battle Record Template": sons-of-sigismund/campaigns/battle-log-template.md
           - "5.3 Campaign Template": sons-of-sigismund/campaigns/campaign-template.md

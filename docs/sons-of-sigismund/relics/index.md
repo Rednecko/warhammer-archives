@@ -1,4 +1,4 @@
-# 4. Relics & Reliquary
+# 4. Sacred Relics & Reliquary
 
 <div class="archive-page-label">Sacred objects · The first two relics</div>
 

@@ -1,4 +1,4 @@
-# 2. Organization & Personnel
+# 2. Crusade Muster & Command
 
 <div class="archive-page-label">Sons of Sigismund · A compact crusading household</div>
 
@@ -8,7 +8,7 @@ The **intended long-term establishment is four Crusading Squads of 20 Space Mari
 
 **At the founding, only two Black Templars Crusader Squads were attached** to the new order. The First and Second Crusading Squads represent those same two formations; the Third and Fourth are reserved positions for later expansion. The founding ten Sword Brethren are not multiplied to populate this target structure.
 
-## Organization at a glance
+## The muster at a glance {#organization-at-a-glance}
 
 <div class="org-hierarchy">
   <div class="org-tier"><div class="org-node org-command"><span class="org-eyebrow">SONS OF SIGISMUND · COMMAND</span><strong>Marshal</strong><small>Commands the whole household; commissioned by High Marshal Helbrecht</small></div></div>
@@ -28,21 +28,22 @@ The **intended long-term establishment is four Crusading Squads of 20 Space Mari
   <div class="org-chart-foot"><strong>Two stages, one chart:</strong> two founding squad attachments are historically recorded; four 20-Marine squads are the intended future structure. Sword Brethren on squad duty remain members of the Household, not four newly created veteran units.</div>
 </div>
 
-## Explore Organization & Personnel
+## Muster rolls and offices {#explore-organization-personnel}
 
-<div class="archive-grid two">
-  <a class="archive-card" href="marshals-household/"><span class="card-index">2.1 · Command & Household</span><span class="card-title">The Marshal's Household</span><span class="card-copy">Marshal, Castellan office, Chaplain, Emperor's Champion, ten founding Sword Brethren and direct links to their biographies.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="crusading-squads/"><span class="card-index">2.2 · Fighting formations</span><span class="card-title">Crusading Squads & Rosters</span><span class="card-copy">Each squad's Sword Brother, Initiates, Neophytes, name, rank, notes, future portraits and tabletop assignments.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="chain-of-command/"><span class="card-index">2.3 · Reporting hierarchy</span><span class="card-title">Chain of Command & Ranks</span><span class="card-copy">Authority, rank distinctions, specialist offices and how orders and mentorship work.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="membership/"><span class="card-index">2.4 · Personnel progression</span><span class="card-title">Recruitment & Advancement</span><span class="card-copy">Neophyte, Initiate and Sword Brother progression; attachments versus permanent allegiance.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="shared-support/"><span class="card-index">2.5 · Supporting departments</span><span class="card-title">Specialists & Shared Support</span><span class="card-copy">Apothecarion, forge, reliquary, ship's personnel and support assigned when needed, not duplicated by squad.</span><span class="card-arrow">↗</span></a>
-</div>
+| Section | Register |
+|---|---|
+| [2.1 The Marshal's Household](marshals-household.md) | Marshal, Castellan office, Chaplain, Emperor's Champion and the founding Sword Brethren |
+| [2.2 Crusading Squads](crusading-squads/index.md) | The four squad rolls, founding attachments and planned formations |
+| [2.3 Chain of Command & Ranks](chain-of-command.md) | Authority, rank distinctions, reporting and assignments |
+| [2.4 Recruitment & Advancement](membership.md) | Aspirants, Neophytes, Initiates, permanent allegiance and advancement |
+| [2.5 Specialists & Crusade Support](shared-support.md) | Apothecarion, forge, reliquary, ship personnel and shared support |
 
-For **armor and rank markings, personal symbols and miniature painting**, use [1. About & Origins](../identity/index.md). Those are visual identity topics rather than additional units in the organization chart.
+
+For **armor and rank markings, personal symbols and miniature painting**, use [1. Origins & Creed](../identity/index.md). Those are visual identity topics rather than additional units in the organization chart.
 
 ## How to read this organization chart
 
-**This is the main personnel landing page.** Follow the connecting lines from the Marshal and Castellan to the central Household and the four intended Crusading Squads. Each node links to a **roster**, and the roster will contain **a warrior's name, rank, assigned squad or office, short notes, model/photo and personal biography** as those details are approved. There is no independent top-level “Notable Individuals” section.
+**This is the household's main muster and command register.** Follow the connecting lines from the Marshal and Castellan to the central Household and the four intended Crusading Squads. Each node links to a **roster**, and the roster will contain **a warrior's name, rank, assigned squad or office, short notes, model/photo and personal biography** as those details are approved. There is no independent top-level “Notable Individuals” section.
 
 The diagram shows two distinct stages: **two squads existed as founding attachments**, while **four squads of twenty** are the long-term target. The six personal guards and other founding Sword Brethren belong to the original ten; the same people must never be counted again when serving alongside a squad. A blank name field is intentionally blank.
 
@@ -61,4 +62,4 @@ This section is the **single place to look up the command chain and the people w
 
 **Roster placeholders stay placeholders.** We know the two original attached squads and the future goal of four 20-Marine formations; we are not fabricating twenty names to fill a table. Photos can sit beside each character or squad roster once the models and approved images are ready.
 
-The historical founding muster stays in [Chapter Origins](../history/founding.md), while the [Identity & Field Guide](../identity/index.md) covers shared appearance, symbolism, doctrine and Imperial relationships. The [Fleet](../fleet/righteous-crusader.md) describes their home.
+The historical founding muster stays in [Founding & Origins](../history/founding.md), while the [Identity & Field Guide](../identity/index.md) covers shared appearance, symbolism, doctrine and Imperial relationships. The [Fleet](../fleet/righteous-crusader.md) describes their home.

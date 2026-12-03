@@ -1,4 +1,4 @@
-# 5. Campaigns & Battles
+# 5. Crusade Chronicles — Campaigns & Battles
 
 <div class="archive-page-label">Sons of Sigismund · Game results, campaign history and narrative after-action reports</div>
 

@@ -1,4 +1,4 @@
-# 1. About & Origins — Sons of Sigismund
+# 1. Origins & Creed — Identity & Field Guide
 
 <div class="archive-page-label">Start here · Who they are, how they fight, what they wear and how to build them</div>
 
@@ -25,16 +25,19 @@ This is the **first-stop guide** for readers, collectors and hobbyists who want 
 | **What is their motto?** | **Not yet formally established**. “Beacon of Faith and Wrath” is only a working idea | [Identity language](ethos-and-symbols.md) |
 | **Have they won battles?** | **Zero post-founding tabletop battles recorded** | [Scored campaign archive](../campaigns/index.md) |
 
-## Explore the About section
+## Explore Origins & Creed {#explore-the-about-section}
 
-<div class="archive-grid two">
-  <a class="archive-card" href="ethos-and-symbols/"><span class="card-index">1.2.1 · Character</span><span class="card-title">Ethos, Motto & Symbols</span><span class="card-copy">Attitude, outward character, founding purpose, symbolic language, and motto/battle-cry decisions.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="heraldry-and-ranks/"><span class="card-index">1.4.1 · Visual guide</span><span class="card-title">Heraldry, Armor & Rank</span><span class="card-copy">Pauldrons, crosses, veteran yellow honors, helmet conventions and what remains undecided.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="fighting-style/"><span class="card-index">1.3 · Combat identity</span><span class="card-title">How They Fight</span><span class="card-copy">Battlefield temperament, force organization in action, recovery operations and story-to-table translation.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="tabletop/"><span class="card-index">1.5 · Player guide</span><span class="card-title">How They Play</span><span class="card-copy">Black Templars legal rules versus homebrew flavor, army-building direction, and games to record.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="paint-and-build/"><span class="card-index">1.6.1 · Hobby guide</span><span class="card-title">Build & Paint the Household</span><span class="card-copy">Black, white and gray recipe direction, subtle rank differentiation, weathering and pending paint plates.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="imperial-relations/"><span class="card-index">1.7 · Imperial relationships</span><span class="card-title">Allies & Imperial Relations</span><span class="card-copy">Parent Chapter authority, Astra Militarum, the 173rd, shipboard security, Mechanicus, Ecclesiarchy and other Imperial contacts.</span><span class="card-arrow">↗</span></a>
-</div>
+| Section | What it covers |
+|---|---|
+| [1.1 Founding & Origins](../history/founding.md) | The Sword Brother, Armageddon, the relics, Helbrecht's commission and first muster |
+| [1.2 Creed, Symbols & Rites](ethos-and-symbols.md) · [Rites & Oaths](../traditions/index.md) | Faith, demeanor, motto, traditions and advancement rites |
+| [1.3 Fighting Style](fighting-style.md) · [Detailed Doctrine](../doctrine/index.md) | The household's battlefield character and its operational doctrine |
+| [1.4 Heraldry & Rank Guide](heraldry-and-ranks.md) · [Detailed Honors](../organization/heraldry.md) | Armor, insignia, rank markings and veteran yellow |
+| [1.5 Tabletop Style](tabletop.md) | Official rules and collection direction |
+| [1.6 Build & Paint](paint-and-build.md) · [Working Paint Recipes](../organization/armor-schemes.md) | Miniatures, paint, weathering and visual references |
+| [1.7 Allies & Imperial Relations](imperial-relations.md) | Black Templars authority, Astra Militarum, Mechanicus and other Imperial contacts |
+| [1.8 Source References](../archive/sources.md) · [Continuity Register](../archive/canon-status.md) | Evidence, approved decisions and open questions |
+
 
 ## Their place within the Imperium
 

@@ -8,6 +8,12 @@ This checklist compares our actual **Sons of Sigismund** encyclopedia with the *
 
 **Priority of authority:** later explicit user decisions → [our continuity register](../sons-of-sigismund/archive/canon-status.md) → established project dossiers → official Black Templars background → fan-wiki templates. Mark unanswered questions *open*, not *canon*.
 
+## Review sequence — December 3, 2026
+
+The encyclopedia framework is now arranged around **Origins & Creed**, **Crusade Muster & Command**, **The Ship & Shipboard Life**, **Sacred Relics & Reliquary**, and **Crusade Chronicles**. These are editorial labels, not new in-universe titles or units. Existing URLs remain stable.
+
+For the next lore pass, begin with [Founding & Origins](../sons-of-sigismund/history/founding.md), reviewing the existing narrative line by line before assigning names and approving new details. The ship dossiers remain intact; the remaining checklist below is a pool of topics, not permission to invent facts. Review the Marshal and founding characters before populating the muster rolls; then move through heraldry, rites, allies, relics and campaign records. The framework may be refined as decisions are made.
+
 ## December 2026 structure audit — where the topics now live
 
 **The current navigation supersedes this older checklist's suggested top-level categories.** Treat the longer checklist below as a pool of questions, not an instruction to create redundant main sections.
@@ -17,7 +23,7 @@ This checklist compares our actual **Sons of Sigismund** encyclopedia with the *
 | **About / Identity and small facts** | [Identity & Field Guide](../sons-of-sigismund/identity/index.md) | Motto, greetings, temperament details, symbols, rank decorations, dress, chosen customs |
 | **Traditions and rites** | [Traditions quick guide in Identity](../sons-of-sigismund/identity/index.md#traditions-sacred-practices-the-household-at-a-glance), [formal rite record](../sons-of-sigismund/traditions/index.md), [Shipboard Life](../sons-of-sigismund/daily-life/index.md) | Exact trial format, allegiance-oath wording, custodianship rite, funeral details |
 | **Allied relationships** | [Identity / Imperial Relations](../sons-of-sigismund/identity/imperial-relations.md) | Named alliances and formal arrangements |
-| **Character identities and unit rosters** | [Organization & Personnel](../sons-of-sigismund/organization/index.md) | The Marshal's name, personnel, Sword Brethren, Initiates, Neophytes, assignments |
+| **Character identities and unit rosters** | [Crusade Muster & Command](../sons-of-sigismund/organization/index.md) | The Marshal's name, personnel, Sword Brethren, Initiates, Neophytes, assignments |
 | **Ship exterior, classification and future pictures** | [Flagship's main page](../sons-of-sigismund/fleet/righteous-crusader.md) | Exact hull shape, armament, exterior renderings, cross-section and dimensions |
 | **Everyone living and working aboard** | [Shipboard Life book](../sons-of-sigismund/daily-life/index.md) | Which proposed everyday scenes and customs become approved lore |
 | **Miniature and hobby photos** | Relevant [Painting](../sons-of-sigismund/identity/paint-and-build.md), [Organization](../sons-of-sigismund/organization/index.md), [Fleet](../sons-of-sigismund/fleet/righteous-crusader.md) and [Battle records](../sons-of-sigismund/campaigns/index.md) | Photos and original diagrams as they're made; **no detached gallery** |
