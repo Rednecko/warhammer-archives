@@ -78,7 +78,8 @@ The wiki is a living narrative. Status labels prevent old drafts, proposed figur
 
 | Area | Pending decisions |
 |---|---|
-| Founder | Dunmere birthworld and recruitment outline (working draft), mentor's identity, final biography, bionic arm injury, how he responds to failure |
+| Founder | Dunmere birthworld and recruitment outline (working draft); Arthur Voss as mentor (proposed); final biography, bionic arm injury sequence (proposed), response to failure |
+| Companions | Roland Mercer and Edmund Locke, their personal histories, Locke's proposed death before founding, and Hale's earlier service are working narrative details; no new roster assignments approved |
 | Command | Champion, Chaplain, Castellan and Sword Brethren names; how the First Squad's historical two-veteran attachment evolves into the eventual one-per-squad model |
 | Founding | Date, exact local battle sites around Hive Infernus, regional Warboss, sanctuary, Absolution's earlier bearers and exact provenance |
 | Heraldry | Formal motto, warcry, final full insignia chart |

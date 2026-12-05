@@ -14,6 +14,10 @@ The selected miniature depicts a veteran bearing a rigid metallic eagle-and-bone
 
 A dossier can include his past crusade, relationship to the Marshal, mentor or apprentices, distinctive weapons and heraldry, entrusted relics and **recorded** battles or wounds. Undecided details will remain open.
 
+## Earlier companions — working dossiers
+
+The four-chapter founding narrative introduces **Arthur Voss**, Thorne's former mentor; **Roland Mercer**, a competitive swordsman; and **Edmund Locke**, a steady veteran proposed to have died from wounds sustained during the Infernus counteroffensive. These names, relationships, personality details and fate are working fiction until approved. Hale's earlier companionship is likewise a proposed expansion of his established Armageddon role. No new living warrior has been assigned a permanent roster slot by this draft.
+
 ## The brotherhood's future history
 
 Approximately five of Thorne's original companions remain with him when the household is founded, including Hale. The others return to their previous Black Templars forces. Other veterans join through appointments and transfers; the total founding veteran muster remains open. That shared past is established, but the personal stories are still to be written. When their identities are agreed, their pages can describe exactly **why each brother chose or accepted service in this household**.

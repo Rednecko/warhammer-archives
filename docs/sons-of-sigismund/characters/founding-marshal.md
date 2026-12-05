@@ -25,6 +25,8 @@ The working biography places Thorne on Dunmere, an Imperial feudal world with fo
 
 During a crusade before Armageddon, Thorne recovered a missing Chaplain's sword, Absolution. His mentor received custody after authentication and later entrusted it to Thorne upon his elevation to Sword Brother. See [the full relic history](../relics/index.md#the-founding-sword) and [Founding & Origins](../history/founding.md).
 
+The expanded origins proposes **Arthur Voss** as Thorne's mentor, and places Thorne's bionic injury during the Infernus campaign before the rallying of the defenders. The name and exact injury sequence are provisional.
+
 ## A warrior of Sigismund's tradition
 
 He reveres Sigismund's uncompromising martial discipline, sacred oaths, duty and faith. He is an exceptional, fearless swordsman. The relic blade is not something he leaves in a display case while directing the battle from afar: he intends to **carry it into the fighting**.
