@@ -27,7 +27,7 @@ Armageddon is the first theater associated with the Sons of Sigismund. Its impor
 
 ## I. Historical prologue — before the founding
 
-Aldric Thorne was a **Black Templars Sword Brother**, not yet the leader of the Sons of Sigismund. During fighting around Hive Infernus he recovered the sword Absolution and the standard the Last Testament, inspired Imperial defenders, publicly defeated an original regional Ork Warboss, and helped enable a sustained **regional Imperial victory**.
+Aldric Thorne was a **Black Templars Sword Brother**, not yet the leader of the Sons of Sigismund. During fighting around Hive Infernus he recovered the sword Absolution, personally assembled the Last Testament from ancient skeletal remains and an Aquila standard, inspired Imperial defenders, publicly defeated an original regional Ork Warboss, and helped enable a sustained **regional Imperial victory**.
 
 That is established **founding backstory**, not a match in this campaign's scored ledger. Its precise local battle sites, dates and individual engagements remain to be developed, and no tabletop points, player opponents or win records may be inferred from the narrative.
 

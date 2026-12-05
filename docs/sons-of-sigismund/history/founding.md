@@ -45,9 +45,11 @@ Thorne fights in the industrial territories surrounding **Hive Infernus on Armag
 
 ### 1.2.2 The sword and the standard {#the-sword-and-the-standard}
 
-At a desperate stage, the Sword Brother recovers **two historically significant relics**: the ancient battle standard **the Last Testament** and the relic sword **Absolution**. Their provenance and specific recovery circumstances remain open. Their importance is chiefly **historical and symbolic**; no extraordinary supernatural properties have been asserted.
+Centuries earlier, a Black Templars Sword Brother had fallen defending a sanctuary in the Hive Infernus region alongside Imperial Guardsmen while civilians were evacuated. His recovered skeletal remains were preserved in a sarcophagus at the sanctuary, displayed as a memorial to his sacrifice and that of the mortal defenders. His name and the precise date of the earlier defense remain open.
 
-He rallies the defenders around the standard and delivers a fierce exhortation that rallies an endangered Imperial position. **That is the beginning of the campaign's change, not an instantaneous victory.**
+During the renewed Ork offensive, **Aldric Thorne** recognizes that the failing Imperial defenders need a tangible reminder of what their predecessors had endured. He goes to the sarcophagus, takes the preserved remains and personally mounts them upon a metallic Aquila standard. He carries the newly assembled reliquary standard back to the battlefield and delivers a fierce exhortation, rallying the endangered Imperial position. This is the origin of **the Last Testament**: the bones are ancient, but the standard in its present form is Thorne's creation. He subsequently entrusts it to his fellow Sword Brother **Oswin Hale**, who carries it in the campaign and later as the household's Ancient.
+
+Thorne also recovers the relic sword **Absolution** during the campaign; its provenance and precise recovery circumstances remain open. Neither relic is assumed to possess supernatural powers. **That is the beginning of the campaign's change, not an instantaneous victory.**
 
 ### 1.2.3 A message carried by many {#a-message-carried-by-many}
 
@@ -87,7 +89,7 @@ Helbrecht recognizes a warrior capable of martial command, measured strategy, me
 
 At a later formal ceremony, Helbrecht commissions the **Sons of Sigismund**, a distinct Black Templars crusading household still subject to the High Marshal. Their mandate is to **prosecute the Eternal Crusade**, recover and authenticate endangered Imperial relics, safeguard archives and sacred sites, and bring the histories of the faithful into the field when they can inspire resistance.
 
-The recovered **sword and standard** become the first relics entrusted to the new household. The exact wording and ceremonial details of the founding decree are not yet written.
+**Absolution and the Last Testament** become the first relics entrusted to the new household. The exact wording and ceremonial details of the founding decree are not yet written.
 
 ### 1.3.3 The cruiser and first muster {#the-cruiser-and-first-muster}
 

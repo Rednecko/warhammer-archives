@@ -17,7 +17,8 @@ The wiki is a living narrative. Status labels prevent old drafts, proposed figur
 - The Sons of Sigismund are a **Black Templars crusading household**, not a separate successor Chapter.
 - High Marshal Helbrecht commissioned the founding Marshal following his **pre-commission Armageddon campaign**.
 - The founder was a distinguished Sword Brother; he **did not petition Helbrecht** for promotion.
-- The recovered **relic sword** and **battle standard** were pivotal in his sustained morale campaign and public duel against an **original regional Ork Warboss**.
+- The recovered **relic sword** Absolution and **reliquary standard** the Last Testament were pivotal in his sustained morale campaign and public duel against an **original regional Ork Warboss**.
+- The Last Testament's skeletal remains belong to an earlier Black Templars Sword Brother who fell defending a sanctuary near Hive Infernus alongside Imperial Guardsmen during a civilian evacuation. They were displayed in a sarcophagus, not already attached to a standard. During the later Ork offensive, Thorne personally retrieves the bones, mounts them upon an Aquila standard, carries it into battle to rally the defenders, and subsequently entrusts it to Oswin Hale. The fallen brother's name, exact sanctuary, date and keys' significance remain open.
 - The duel enabled, rather than magically completed, a significant **Imperial regional victory**.
 - The order's flagship is the strike cruiser ***The Righteous Crusader***, functioning as mobile fortress-monastery and reliquary.
 - **Ship classification remains Adeptus Astartes strike cruiser (cruiser class)**: the hull was assigned and refitted, not built new; exterior shape, exact variant, dimensions, engines and weaponry remain open.
