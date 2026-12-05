@@ -11,9 +11,9 @@
 | **Current office** | Founding Marshal, Sons of Sigismund |
 | **Primary fighting role** | Frontline sword-bearing commander |
 | **Signature artifact** | [Absolution](../relics/index.md#the-founding-sword), recovered and later inherited from his mentor before Armageddon |
-| **Birthworld** | Dunmere (working original lore; pending review) |
+| **Birthworld** | Dunmere |
 | **Model reference** | Caped commander on rubble, sword striking an Ork, bionic arm holding a pistol; exact pistol type open |
-| **Bionic arm** | Injury during the Armageddon campaign is a proposed origin; circumstances and timing pending |
+| **Bionic arm** | Lost an arm during the Infernus campaign; fought one-handed until a medicae fitted an emergency bionic replacement during a five-to-ten-minute break in the battle |
 | **Disposition** | Severe traditionalist, reserved until a decisive moment |
 | **Leadership** | Personal, close-knit, repeatedly fighting beside the same brothers |
 
@@ -21,11 +21,11 @@
 
 ## Early life and service
 
-The working biography places Thorne on Dunmere, an Imperial feudal world with fortified settlements and a Black Templars recruiting keep. He passed the aspirant trials, served as a Neophyte under an experienced Initiate, and eventually earned his power armor. His mentor instilled discipline, restraint of pride and a sense of responsibility for the past. Dunmere and the recruitment details are provisional; the mentor's name and chronology remain open.
+Thorne was born on Dunmere, an Imperial feudal world with fortified settlements and a Black Templars recruiting keep. He passed the aspirant trials, served as a Neophyte under an experienced Initiate, and eventually earned his power armor. His mentor instilled discipline, restraint of pride and a sense of responsibility for the past. His mentor was Arthur Voss; exact dates remain open.
 
 During a crusade before Armageddon, Thorne recovered a missing Chaplain's sword, Absolution. His mentor received custody after authentication and later entrusted it to Thorne upon his elevation to Sword Brother. See [the full relic history](../relics/index.md#the-founding-sword) and [Founding & Origins](../history/founding.md).
 
-The expanded origins proposes **Arthur Voss** as Thorne's mentor, and places Thorne's bionic injury during the Infernus campaign before the rallying of the defenders. The name and exact injury sequence are provisional.
+**Arthur Voss**, his former mentor, had become a Sword Brother by Armageddon and led a separate contingent. Thorne's bionic injury occurred before the rallying of the defenders; he continued fighting one-handed and returned almost immediately after an emergency battlefield replacement.
 
 ## A warrior of Sigismund's tradition
 
@@ -43,7 +43,7 @@ His pre-commission campaign around Hive Infernus on Armageddon demonstrates how 
 
 He is not a distant commander overseeing a thousand scattered Astartes. The early Sons of Sigismund are tightly concentrated and often commit to several small, related engagements in a limited theater. He repeatedly fights alongside the same core of Sword Brethren, Initiates and attached crusaders.
 
-Approximately five of his original Sword Brethren companions, including Oswin Hale, remain with him at the founding; the others return to their former Black Templars forces. His personal honor guard positions and later appointments remain separate roster decisions. The relationship between them is central to the household's character, although individual biographies have not yet been written.
+Oswin Hale and Roland Mercer remain with him in the initial assembled muster. Other surviving companions return to their former forces or remain on separate crusading duties; further appointments are pending. His personal honor guard positions and later appointments remain separate roster decisions. The relationship between them is central to the household's character, although individual biographies have not yet been written.
 
 ## A humility Helbrecht recognized
 

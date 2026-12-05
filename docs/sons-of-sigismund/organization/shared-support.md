@@ -15,9 +15,9 @@ This page is a **responsibilities and assignment register**. It does not create 
 | Function | Primary authority or relationship | Established detail |
 |---|---|---|
 | **Household command** | Marshal, assisted by Castellan | Castellan is the agreed deputy **rank/office**; individual bearer and date of appointment open |
-| **Spiritual affairs** | Chaplaincy | **One founding Chaplain** established; controls rites and counsel within the household |
-| **Sacred champion's duties** | Emperor's Champion | **One founding Champion**; not a general-purpose second-in-command |
-| **Veteran mentorship** | Sword Brethren of the Marshal's Household | Ten at founding; veterans may serve beside Crusading Squads without leaving the Household |
+| **Spiritual affairs** | Chaplaincy | Chaplain awaits muster; planned spiritual authority |
+| **Sacred champion's duties** | Emperor's Champion | One Chapter Champion assembled; not a general-purpose deputy |
+| **Veteran mentorship** | Sword Brethren of the Marshal's Household | Two assembled at founding; Hale and Mercer may serve beside squads without leaving the Household |
 | **Voidship operations** | Shipmaster and regular ship's command, under the Marshal's wider authority | The precise Shipmaster and crew organization remain open |
 
 **A rank is not the same thing as an office or assignment.** The Sword Brother in a Crusading Squad is simultaneously a veteran within the Marshal's Household and a leader or mentor on field duty. Neither the Chaplain nor the Emperor's Champion is silently made a Castellan.
@@ -31,8 +31,8 @@ This page is a **responsibilities and assignment register**. It does not create 
 | **Apothecarion** | Treatment of Space Marines and stewardship of gene-seed, including the wounded and fallen | Facilities in ship planning; **named Apothecary and complement unconfirmed** |
 | **Forge and Techmarine service** | Repairs to weapons, armor, vehicles, and technical examination of recovered objects | Forge facilities planned; **specific Techmarines and appointments open** |
 | **Reliquary custodians** | Intake, identification, documentation, quarantine where appropriate, preservation and transfer of recovered artifacts | The duty is **established**; bearer, archival office titles and staffing open |
-| **Chaplaincy and remembrance** | Religious rites, remembrance of sacrifice, oaths and spiritual examination of relic custody | One founding Chaplain **established**; expanded chaplaincy staffing open |
-| **Standard bearer / Crusade Ancient** | Ceremonial and battlefield care of the founding battle standard | **Working miniature role**; the banner's formal bearer and assignment are not approved |
+| **Chaplaincy and remembrance** | Religious rites, remembrance of sacrifice, oaths and spiritual examination of relic custody | Chaplain awaits muster; staffing open |
+| **Standard bearer / Crusade Ancient** | Ceremonial and battlefield care of the founding battle standard | Oswin Hale bears the Last Testament; squad assignment open |
 | **Mortal bridge and ship crew** | Navigation, communications, engineering, maintenance, supply and watchkeeping aboard *The Righteous Crusader* | Necessary ship functions; **shipmaster and crew numbers unconfirmed** |
 | **Armories and transport pool** | Store and issue weapons, ammunition, supplies, land vehicles and assault craft as available | Ship functions planned; **no finalized vehicle-by-vehicle order of battle** |
 
@@ -46,7 +46,7 @@ At full intended strength, the field organization is **four squads of twenty**â€
 
 A mission may place a Chaplain, Champion, Apothecary, Techmarine, transport or several Household veterans alongside a particular squad. This is a **temporary or purpose-specific assignment**, unless the roster explicitly says otherwise.
 
-The First Crusading Squad's **two founding Sword Brethren** are a historical assignment; they cannot be reduced retroactively to one just because one per squad is the long-term plan. The six founding honor guards, household duelist and reserve Sword Brother remain part of the **same original ten**, not additional squads or a second veteran establishment.
+The two assembled Sword Brethren, Hale and Mercer, have no fixed squad assignments yet. Further guard, duelist and reserve positions await muster.
 
 <a id="274-equipment-and-supply-record"></a>
 
@@ -69,7 +69,7 @@ An entry in the [flagship's deck guide](../fleet/deck-guide.md) describing **pos
 
 ## 2.5.5 Decisions still needed
 
-The following are **open**, not obstacles to presenting the structure: the Castellan's identity and date of appointment; first named Apothecary and Techmarine (if appointed); the banner's bearer; how relic examination is shared by Chaplaincy, forge and archivists; mortal shipmaster and serf relationships; the vehicle register; and whether temporary support is organized through set battlefield protocols.
+The following are **open**, not obstacles to presenting the structure: the Castellan's identity and date of appointment; first named Apothecary and Techmarine (if appointed); the Ancient's exact assignments; how relic examination is shared by Chaplaincy, forge and archivists; mortal shipmaster and serf relationships; the vehicle register; and whether temporary support is organized through set battlefield protocols.
 
 The core principle stays simple: **one command household, four eventual small Crusading Squads, and specialists assigned according to missionâ€”not four mini-companies with duplicate staffs.**
 

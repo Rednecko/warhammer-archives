@@ -12,37 +12,33 @@ The **Marshal's Household** is the small command and personal retinue at the cen
 |---|---|---|---|
 | **Marshal** | 1 | [Aldric Thorne](../characters/founding-marshal.md) | Founded the household after the Hive Infernus campaign; carries Absolution |
 | **Castellan** | **Role agreed; bearer open** | *Not yet named* | Second-in-command in the planned hierarchy; not retroactively added to founding muster |
-| **Emperor's Champion** | 1 | *To be named* | Special sacred combat calling; not an ordinary deputy or the designated household duelist |
-| **Founding Chaplain** | 1 | *To be named* | Spiritual authority and rites; possible future High Chaplain profile remains under review |
-| **Personal Sword Brethren honor guard** | **6** | *All six unnamed* | Permanent original cadre; a mix of earlier companions and later appointments |
+| **Chapter Champion** | 1 | *To be named* | Exceptional swordsman; working title for the Emperor's Champion miniature |
+| **Chaplain** | Awaiting muster | *Not appointed* | Future spiritual office |
+| **Sword Brethren** | **2 assembled** | Oswin Hale and Roland Mercer | Further veterans awaiting muster |
 
-The six honor guard positions are a separate organizational decision; they are not a subset of a fixed ten-man founding roster. Their personal stories belong in [Sword Brethren character dossiers](../characters/sword-brethren.md), while their **historical appointment** belongs in [Chapter Origins](../history/founding.md#the-cruiser-and-first-muster).
+The initial assembled Household consists of Thorne, the Chapter Champion, Hale and Mercer. Six personal guard positions remain a future organizational concept, not six additional warriors present at founding.
 
-## 2.1.2 Personal honor guard assignments
+## 2.1.2 Veteran assignments
 
-| Household slot | Brother | Personal duties / equipment |
-|---|---|---|
-| Guard I | Unnamed | Personal post and weapons undecided |
-| Guard II | Unnamed | Personal post and weapons undecided |
-| Guard III | Unnamed | Personal post and weapons undecided |
-| Guard IV | Unnamed | Personal post and weapons undecided |
-| Guard V | Unnamed | Personal post and weapons undecided |
-| Guard VI | Unnamed | Personal post and weapons undecided |
+| Brother | Established role |
+|---|---|
+| [Oswin Hale](../characters/sword-brethren.md) | Brother-Ancient; bearer of the Last Testament |
+| [Roland Mercer](../characters/sword-brethren.md) | Sword Brother; exact field assignment open |
 
-These are **roster placeholders, not ranks or official heraldic identifiers**. A Bladeguard-style depiction and their quarters in the ship's Inner Sanctum are **working model and layout concepts**, not newly approved facts about each individual's equipment.
+Further guard appointments remain to be made. The ten Initiates and eight Neophytes are attached to the crusading force and are not yet permanently sworn.
 
 ## 2.1.3 Household-aligned duties
 
-The household also benefits from the services of the **designated Sword Brother duelist**, whose individual history and appointment remain to be developed, **not a seventh honor guard and not a second Emperor's Champion**. His command reporting and daily assignment are still open.
+A separate veteran duelist was considered in earlier organizational planning; no additional warrior is counted in the assembled muster. The Chapter Champion is the established exceptional swordsman.
 
-The founding battle standard, **the Last Testament**, is carried by [Brother-Ancient Oswin Hale](../characters/sword-brethren.md), one of approximately five original companions who remain with Thorne. His exact roster assignment remains open.
+The founding battle standard, **the Last Testament**, is carried by [Brother-Ancient Oswin Hale](../characters/sword-brethren.md), one of the two Sword Brethren in the initial assembled force. His exact roster assignment remains open.
 
 **Techmarines, Apothecaries, forge staff, relic archivists, shipmaster and serfs** support the order and its flagship, but none should be counted as an additional founding officer without a deliberate decision. The **Castellan** is the agreed second-in-command position in the household hierarchy, but his name, individual identity and historical appointment remain undecided. The **four eventual Crusading Squads** each have a target of one Household Sword Brother serving among a total of 20 Marines. This is an assignment of existing Household veterans, not independent membership in four separate veteran formations.
 
 ## 2.1.4 Household fighting role
 
-The household is the Marshal's immediate command, guardian retinue and personal fighting nucleus. Its members may accompany either small Crusading Squad or form the center of a combined operation. That does **not** mean every brother or specialist reports through the Emperor's Champion, nor does it fix the future composition of every mission.
+The household is the Marshal's immediate command, guardian retinue and personal fighting nucleus. Its members may accompany either small Crusading Squad or form the center of a combined operation. That does **not** mean every brother or specialist reports through the Chapter Champion, nor does it fix the future composition of every mission.
 
-<div class="archive-strip"><strong>Roster boundary:</strong> The Marshal's Household is a compact command group. Its known honor guard comprises <strong>six</strong> men, not a huge permanent force. The first two Crusading Squads are documented as founding attachments, while a Third and Fourth are planned under <a href="../crusading-squads/">Crusading Squads</a>.</div>
+<div class="archive-strip"><strong>Roster boundary:</strong> Approximately 22 warriors are assembled at founding, including 18 attached Initiates and Neophytes. Further veterans and officers await muster. The squad framework is a plan, not additional personnel.</div>
 
 [Overall organization chart →](chain-of-command.md) · [Crusading Squads →](crusading-squads/index.md) · [Founding muster →](../history/founding.md#the-cruiser-and-first-muster)

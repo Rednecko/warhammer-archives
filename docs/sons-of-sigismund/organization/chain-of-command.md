@@ -13,9 +13,9 @@ The **Marshal's Household** includes the inner guard, sacred and spiritual offic
   <div class="org-connector"></div>
   <div class="org-tier"><div class="org-node"><span class="org-eyebrow">DEPUTY COMMAND · UNNAMED</span><strong>Castellan</strong><small>Second-in-command; identity and formal commission date still open</small></div></div>
   <div class="org-connector"></div>
-  <div class="org-tier"><div class="org-node org-command"><span class="org-eyebrow">COMMAND RETINUE AND SPECIALIST OFFICES</span><strong>Marshal's Household</strong><small>Chaplain · Emperor's Champion · six founding inner guards · specialist duties as actually established</small><a class="org-node-link" href="../marshals-household/">Open Household roster →</a></div></div>
+  <div class="org-tier"><div class="org-node org-command"><span class="org-eyebrow">COMMAND RETINUE AND SPECIALIST OFFICES</span><strong>Marshal's Household</strong><small>Chapter Champion · Hale and Mercer · other specialist offices awaiting muster</small><a class="org-node-link" href="../marshals-household/">Open Household roster →</a></div></div>
   <div class="org-connector"></div>
-  <div class="org-tier"><div class="org-node"><span class="org-eyebrow">HOUSEHOLD VETERANS · ASSIGNED WHERE NEEDED</span><strong>Sword Brethren</strong><small>Household membership retained on field assignment · founding total open; personal guards are a separate appointment</small></div></div>
+  <div class="org-tier"><div class="org-node"><span class="org-eyebrow">HOUSEHOLD VETERANS · ASSIGNED WHERE NEEDED</span><strong>Sword Brethren</strong><small>Household membership retained on field assignment · two assembled at founding; future personal guard appointments open</small></div></div>
   <div class="org-connector"></div>
   <div class="org-operational org-four-squads">
     <div class="org-node"><span class="org-eyebrow">I · FOUNDED</span><strong>First Crusading Squad</strong><small>Original attached Crusader Squad; historically two Sword Brethren served alongside it</small><a class="org-node-link" href="../crusading-squads/first/">Roster →</a></div>
@@ -37,11 +37,11 @@ The **Marshal's Household** includes the inner guard, sacred and spiritual offic
 | **Initiate** | Fully inducted Space Marine | Forms the Crusading Squads alongside Neophytes |
 | **Neophyte** | Developing battle-brother under mentorship | Serves alongside the Initiates |
 
-The **Chaplain** exercises spiritual authority; the **Emperor's Champion** holds a sacred battlefield calling. They belong in the Household's specialist offices, rather than displacing the Castellan from the ordinary command chain. Specialist offices are **not necessarily successive military ranks**.
+The **Chaplain** exercises spiritual authority; the **Chapter Champion** is the household's exceptional swordsman (working title). They belong in the Household's specialist offices, rather than displacing the Castellan from the ordinary command chain. Specialist offices are **not necessarily successive military ranks**.
 
 ## 2.3.3 Household and field assignments
 
-**Marshal's Household.** The central command group and guardian retinue contains the Marshal, his deputy Castellan, the founding Chaplain and Emperor's Champion, the inner guard and Sword Brethren. Its veteran cadre includes surviving Armageddon companions and newly appointed or transferred Sword Brethren. Six guard positions, two veterans serving alongside the First Squad, a duelist and a later-squad reserve are separately recorded earlier appointments for review; they no longer define a closed founding group. The Castellan's **rank slot** is agreed for the hierarchy; it does not retroactively establish his individual founding appointment.
+**Marshal's Household.** The initial assembled command comprises the Marshal, Chapter Champion, Oswin Hale and Roland Mercer. Further guard, Chaplain and specialist appointments await muster. The planned Castellan and personal guards are not additional warriors at founding. The Castellan's **rank slot** is agreed for the hierarchy; it does not retroactively establish his individual founding appointment.
 
 **Four Crusading Squads, two originally mustered.** The intended eventual structure has four modest 20-Marine fighting formations. Each squad is envisioned as **one Sword Brother and 19 other Marines**, split between Initiates and Neophytes in proportions still to be determined. The two original Crusader Squads are the starting point for Squads I and II; Squads III and IV are future expansion, not recorded founding assignments. The First Squad's **original two-veteran assignment remains a historical fact** even though the eventual uniform model is one veteran per squad.
 
@@ -51,8 +51,8 @@ The **Chaplain** exercises spiritual authority; the **Emperor's Champion** holds
 
 | Formation | Founding status | Long-term target | Veterans currently recorded |
 |---|---|---|---|
-| First Crusading Squad | One original attached Crusader Squad | 20 total, including 1 Sword Brother | Two founding Sword Brethren alongside |
-| Second Crusading Squad | One original attached Crusader Squad | 20 total, including 1 Sword Brother | No specific named assignment |
+| First Crusading Squad | Founding attachment framework; allocation open | 20 total, including 1 Sword Brother | Assignments open |
+| Second Crusading Squad | Founding attachment framework; allocation open | 20 total, including 1 Sword Brother | No specific named assignment |
 | Third Crusading Squad | Not yet formed | 20 total, including 1 Sword Brother | None |
 | Fourth Crusading Squad | Not yet formed | 20 total, including 1 Sword Brother | None |
 

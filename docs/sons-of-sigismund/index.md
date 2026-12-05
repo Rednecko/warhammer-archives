@@ -29,7 +29,7 @@ The **Sons of Sigismund** are a **crusading household of the [Black Templars](ht
     <div><dt>Emblem</dt><dd><a href="organization/heraldry/">Black Templars cross · personal honors under review</a></dd></div>
     <div><dt>Specialty</dt><dd><a href="doctrine/">Relic recovery, sacred custody and crusading warfare</a></dd></div>
     <div><dt>Motto</dt><dd>Not formally established</dd></div>
-    <div><dt>Fighting strength</dt><dd><a href="organization/">Four 20-Marine squads planned; founding roster smaller</a></dd></div>
+    <div><dt>Fighting strength</dt><dd><a href="organization/">Approx. 22 assembled; four 20-Marine squads planned</a></dd></div>
     <div><dt>Campaign</dt><dd><a href="campaigns/armageddon/">Armageddon · 0 post-founding scored games</a></dd></div>
   </dl>
   <div class="codex-infobox__links">
@@ -44,7 +44,7 @@ The **Sons of Sigismund** are a **crusading household of the [Black Templars](ht
 
 Their warriors fight at the front alongside their Marshal. Their distinctive purpose is to preserve not only the sacred possessions of great warriors, but also the standards, testimony and names of ordinary Imperial defenders. Their home is the strike cruiser *The Righteous Crusader*, refitted as a mobile fortress-monastery and reliquary.
 
-The household is young. Surviving Armageddon companions, transferred veterans and two attached Crusader Squads belong to the founding account; four twenty-warrior squads are the longer-term goal. No post-founding tabletop battles are yet recorded.
+The household is young. Its initial assembled force numbers approximately 22 warriors: the Marshal, Chapter Champion, two Sword Brethren, ten Initiates and eight Neophytes. Four twenty-warrior squads are the longer-term goal. No post-founding tabletop battles are yet recorded.
 
 <a id="explore-the-archive"></a>
 
@@ -76,9 +76,9 @@ Grimdark black armor, neutral gray volume highlights, white pauldrons and hard-w
 
 ## 2. Crusade Muster & Command {#crusade-muster-and-command}
 
-The Marshal commands a compact household rather than a Chapter-sized force. A Castellan is the agreed deputy office; its bearer and appointment date remain open. Approximately five of Thorne's original Sword Brethren companions remain with him at the commission, including Brother-Ancient Oswin Hale; the others return to their former Black Templars forces. Additional veteran appointments and total founding strength remain open. They remain members of the Marshal's Household even when assigned to the fighting squads.
+The Marshal commands a compact household rather than a Chapter-sized force. A Castellan is the agreed deputy office; its bearer and appointment date remain open. Brother-Ancient Oswin Hale and Sword Brother Roland Mercer are the two veterans in the initial assembled force. Additional veteran appointments await muster. They remain members of the Marshal's Household even when assigned to the fighting squads.
 
-The First and Second Crusading Squads are the founding attachments. The Third and Fourth are planned future formations. The intended establishment is one Household Sword Brother and nineteen Initiates or Neophytes in each twenty-warrior squad, with specialists shared across the household.
+The eighteen attached Initiates and Neophytes have not yet been divided between the First and Second Crusading Squads. The Third and Fourth are planned future formations. The intended establishment is one Household Sword Brother and nineteen Initiates or Neophytes in each twenty-warrior squad, with specialists shared across the household.
 
 *Main article: [Crusade Muster & Command](organization/index.md).*
 

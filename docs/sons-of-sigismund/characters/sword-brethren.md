@@ -6,7 +6,7 @@ The **developing founding muster and veteran appointments** are recorded in [Cha
 
 ## Individual dossiers
 
-Oswin Hale is the first named Sword Brother companion of Aldric Thorne; his full biography and the other companions' identities remain open. The origins narrative will develop individual companions organically, including the intended standard-bearer, rather than treating a fixed group of ten as a collective identity.
+Oswin Hale and Roland Mercer are the two Sword Brethren in Aldric Thorne's initial assembled muster. Arthur Voss and Edmund Locke are named figures in his earlier history. The origins narrative will develop individual companions organically, including the intended standard-bearer, rather than treating a fixed group of ten as a collective identity.
 
 ### Brother-Ancient Oswin Hale — the standard-bearer
 
@@ -14,12 +14,16 @@ The selected miniature depicts a veteran bearing a rigid metallic eagle-and-bone
 
 A dossier can include his past crusade, relationship to the Marshal, mentor or apprentices, distinctive weapons and heraldry, entrusted relics and **recorded** battles or wounds. Undecided details will remain open.
 
-## Earlier companions — working dossiers
+## Roland Mercer — Sword Brother
 
-The four-chapter founding narrative introduces **Arthur Voss**, Thorne's former mentor; **Roland Mercer**, a competitive swordsman; and **Edmund Locke**, a steady veteran proposed to have died from wounds sustained during the Infernus counteroffensive. These names, relationships, personality details and fate are working fiction until approved. Hale's earlier companionship is likewise a proposed expansion of his established Armageddon role. No new living warrior has been assigned a permanent roster slot by this draft.
+A competitive and accomplished swordsman, Mercer was a worthy opponent in the training cages and fought alongside Thorne during the Infernus campaign. He remains with the new household at its founding. His exact field assignment remains open.
+
+## Earlier companions
+
+**Arthur Voss** was Thorne's mentor as an Initiate and later became a Sword Brother. During Armageddon he commanded a separate contingent. He is not part of the initial assembled household. **Edmund Locke**, a steady veteran companion, died of wounds sustained during the Infernus counteroffensive. Hale's earlier companionship and these personal histories are established.
 
 ## The brotherhood's future history
 
-Approximately five of Thorne's original companions remain with him when the household is founded, including Hale. The others return to their previous Black Templars forces. Other veterans join through appointments and transfers; the total founding veteran muster remains open. That shared past is established, but the personal stories are still to be written. When their identities are agreed, their pages can describe exactly **why each brother chose or accepted service in this household**.
+Hale and Mercer are the two Sword Brethren in the initial assembled force. Other surviving companions return to their previous Black Templars forces or remain on separate duties; additional veterans are awaiting muster. That shared past is established, but the personal stories are still to be written. When their identities are agreed, their pages can describe exactly **why each brother chose or accepted service in this household**.
 
 [Command household character directory →](command-household.md) · [Founding historical register →](../history/founding.md#the-cruiser-and-first-muster)

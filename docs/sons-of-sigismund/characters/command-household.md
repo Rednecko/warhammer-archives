@@ -10,13 +10,13 @@ His established character direction is stern and Sigismund-inspired, an extraord
 
 [Read the Marshal's biography →](founding-marshal.md)
 
-## The Emperor's Champion
+## The Chapter Champion {#the-emperors-champion}
 
-A sacred champion is present in the founding household. **His name, previous service, vision, investiture and personal relationships remain open.** He is distinct from the separately designated Sword Brother who serves as the household duelist.
+The Chapter Champion is present in the initial assembled household and is an exceptional swordsman. Chapter Champion is the working narrative title for the Emperor's Champion miniature; his name, previous service, investiture and personal relationships remain open. He is distinct from the two assembled Sword Brethren.
 
-## The Founding Chaplain
+## The Chaplain {#the-founding-chaplain}
 
-The founding Chaplain's identity and personal history are not established. A **High Chaplain in Terminator armor** has been considered as a future character concept; it is not yet confirmed to describe the original Chaplain.
+A Chaplain is planned but has not yet joined the initial assembled muster. His identity and personal history are not established. A **High Chaplain in Terminator armor** has been considered as a future character concept; it is not yet confirmed to describe the original Chaplain.
 
 ## The Marshal's Companions
 

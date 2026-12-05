@@ -70,7 +70,9 @@ Thorne and several fellow Sword Brethren fought alongside Imperial defenders in 
 
 The Ork offensive had overwhelmed successive Imperial positions. Exhausted Guardsmen defended trenches, industrial installations and fortified approaches while their officers struggled to maintain a coherent line.
 
-Thorne fought at the forefront, accompanied by Hale, Mercer, Locke and other brothers. During the fighting, he suffered a grievous wound that cost him an arm. After receiving a bionic replacement, he returned to the defensive line.
+Thorne fought at the forefront, accompanied by Hale, Mercer, Locke and other brothers. Arthur Voss, by then a Sword Brother in his own right, led another contingent of Initiates, Neophytes and fellow veterans elsewhere in the campaign.
+
+During the fighting, Thorne lost an arm. He continued fighting one-handed with Absolution until a battlefield medicae reached his position. Breaking away from the fighting for only five to ten minutes, he received an emergency bionic replacement and immediately returned to the battle.
 
 The Imperial defenders had witnessed an Astartes suffer a devastating injury and return to stand beside them. Yet courage alone could not reverse the deterioration of the entire front.
 
@@ -132,9 +134,9 @@ Absolution and the Last Testament became the first relics entrusted to the new h
 
 ### The first muster {#the-cruiser-and-first-muster}
 
-Approximately five of Thorne's original Sword Brethren companions remained with him, including Oswin Hale. The other surviving companions returned to their former Black Templars formations, bound by their own duties and crusading obligations.
+Oswin Hale and Roland Mercer remained beside Thorne at the founding. Other surviving companions returned to their former Black Templars formations or remained bound to separate crusading duties.
 
-Other veterans were appointed or transferred to the new Marshal. A Chaplain, an Emperor's Champion and two attached Crusader Squads formed part of the initial household, alongside the veteran brothers.
+The initial assembled force consisted of the Marshal, the two Sword Brethren, a Chapter Champion renowned for his swordsmanship, approximately ten Initiates and eight Neophytes. The Initiates and Neophytes were attached to the household, not yet permanently sworn. Further veterans and officers remained to be mustered; the precise distribution of the attached crusaders between formations was not yet recorded.
 
 Hale retained custody of the Last Testament and became the household's Ancient.
 
@@ -153,6 +155,6 @@ With their commission granted, their brothers assembled and their vessel prepare
 *Further reading: [The Marshal's Household](../organization/marshals-household.md) · [Crusade Muster & Command](../organization/index.md) · [The Righteous Crusader](../fleet/righteous-crusader.md).*
 
 !!! note "Editorial and historical boundary"
-    Dunmere and Thorne's recruitment remain working lore. Arthur Voss, Roland Mercer, Edmund Locke, their personal histories, Locke's death and the precise sequence of Thorne's bionic injury are new narrative proposals pending approval. The original Chaplain, the fallen warrior of the sanctuary, exact dates and local engagements remain unnamed or undecided. The Infernus victory preceded the household's commission; no post-founding battle has been recorded. See the [continuity register](../archive/canon-status.md).
+    The four-chapter origins, Dunmere, Arthur Voss, Roland Mercer, Edmund Locke, Locke's death and Thorne's revised battlefield injury account form the approved starting history. The initial assembled muster is approximately 22 warriors; additional appointments and squad assignments remain open. The original Chaplain, the fallen warrior of the sanctuary, exact dates and local engagements remain unnamed or undecided. The Infernus victory preceded the household's commission; no post-founding battle has been recorded. See the [continuity register](../archive/canon-status.md).
 
 *Setting references: [Black Templars](https://wh40k.lexicanum.com/wiki/Black_Templars) · [Neophytes](https://wh40k.lexicanum.com/wiki/Neophyte_(Black_Templars)). This household and its personal histories are original fan lore.*

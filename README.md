@@ -29,7 +29,7 @@ In **Settings → Pages**, set the deployment source to **GitHub Actions**. The 
 
 - New decisions override contradictory older drafts.
 - Earlier 60 permanent + 100 rotating strength was a **future planning idea**, not the founding roster.
-- The founding order brings together surviving Armageddon companions, transferred veterans and two initially attached Crusader Squads; the total veteran muster is open.
+- The initial assembled founding force is approximately 22 warriors: the Marshal, Chapter Champion, two Sword Brethren, ten Initiates and eight Neophytes. Further appointments await muster.
 - The Marshal's regional Ork victory was **pre-commission**.
 - The Sons of Sigismund have **zero recorded post-founding battles** until one is played.
 

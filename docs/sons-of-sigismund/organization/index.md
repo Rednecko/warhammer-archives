@@ -6,7 +6,7 @@ The Sons of Sigismund are a **small Black Templars crusading household** led by 
 
 The **intended long-term establishment is four Crusading Squads of 20 Space Marines each**: **one Sword Brother plus 19 Initiates and Neophytes per squad**. This is a future organizational target, **not an existing 80-Marine muster**. The proportion of Initiates to Neophytes and each squad's personal name are still open. No squad automatically receives its own Castellan, Apothecary, Techmarine or standing vehicle detachment.
 
-**At the founding, only two Black Templars Crusader Squads were attached** to the new order. The First and Second Crusading Squads represent those same two formations; the Third and Fourth are reserved positions for later expansion. Household Sword Brethren are not counted twice to populate this target structure.
+**At the founding, approximately 22 warriors are assembled:** the Marshal, Chapter Champion, Oswin Hale, Roland Mercer, ten Initiates and eight Neophytes. The eighteen Initiates and Neophytes are attached, not permanently sworn; their distribution between the First and Second formations remains open. The Third and Fourth are reserved for later expansion. Household Sword Brethren are not counted twice to populate this target structure.
 
 ## The muster at a glance {#organization-at-a-glance}
 
@@ -15,24 +15,24 @@ The **intended long-term establishment is four Crusading Squads of 20 Space Mari
   <div class="org-connector"></div>
   <div class="org-tier"><div class="org-node"><span class="org-eyebrow">SECOND-IN-COMMAND · NAME OPEN</span><strong>Castellan</strong><small>Deputy to the Marshal; no named bearer or retroactive founding appointment established</small></div></div>
   <div class="org-connector"></div>
-  <div class="org-tier"><div class="org-node org-command"><span class="org-eyebrow">CENTRAL COMMAND & RETINUE</span><strong>Marshal's Household</strong><small>Chaplain · Emperor's Champion · inner guard · other specialist offices as confirmed</small><a class="org-node-link" href="marshals-household/">Household register →</a></div></div>
+  <div class="org-tier"><div class="org-node org-command"><span class="org-eyebrow">CENTRAL COMMAND & RETINUE</span><strong>Marshal's Household</strong><small>Chapter Champion · two assembled Sword Brethren · further officers awaiting muster</small><a class="org-node-link" href="marshals-household/">Household register →</a></div></div>
   <div class="org-connector"></div>
-  <div class="org-tier"><div class="org-node"><span class="org-eyebrow">HOUSEHOLD VETERAN CADRE</span><strong>Sword Brethren</strong><small>Armageddon companions and newly assigned veterans; final founding strength open. Field assignments do not change Household membership.</small></div></div>
+  <div class="org-tier"><div class="org-node"><span class="org-eyebrow">HOUSEHOLD VETERAN CADRE</span><strong>Sword Brethren</strong><small>Oswin Hale and Roland Mercer assembled; further veterans awaiting muster. Field assignments do not change Household membership.</small></div></div>
   <div class="org-connector"></div>
   <div class="org-operational org-four-squads">
-    <div class="org-node"><span class="org-eyebrow">FORMATION I · FOUNDED</span><strong>First Crusading Squad</strong><small>Original attached squad · founding: two Sword Brethren alongside · long-term target: one per 20</small><a class="org-node-link" href="crusading-squads/first/">Roster →</a></div>
-    <div class="org-node"><span class="org-eyebrow">FORMATION II · FOUNDED</span><strong>Second Crusading Squad</strong><small>Original attached squad · veteran assignment open · long-term target: one per 20</small><a class="org-node-link" href="crusading-squads/second/">Roster →</a></div>
+    <div class="org-node"><span class="org-eyebrow">FORMATION I · FOUNDED</span><strong>First Crusading Squad</strong><small>Founding attachment framework · assignments open · future target: one veteran per 20</small><a class="org-node-link" href="crusading-squads/first/">Roster →</a></div>
+    <div class="org-node"><span class="org-eyebrow">FORMATION II · FOUNDED</span><strong>Second Crusading Squad</strong><small>Founding attachment framework · assignments open · future target: one veteran per 20</small><a class="org-node-link" href="crusading-squads/second/">Roster →</a></div>
     <div class="org-node org-provisional"><span class="org-eyebrow">FORMATION III · PLANNED</span><strong>Third Crusading Squad</strong><small>Future formation · one Sword Brother plus 19 Initiates and Neophytes</small><a class="org-node-link" href="crusading-squads/third/">Planned roster →</a></div>
     <div class="org-node org-provisional"><span class="org-eyebrow">FORMATION IV · PLANNED</span><strong>Fourth Crusading Squad</strong><small>Future formation · one Sword Brother plus 19 Initiates and Neophytes</small><a class="org-node-link" href="crusading-squads/fourth/">Planned roster →</a></div>
   </div>
-  <div class="org-chart-foot"><strong>Two stages, one chart:</strong> two founding squad attachments are historically recorded; four 20-Marine squads are the intended future structure. Sword Brethren on squad duty remain members of the Household, not four newly created veteran units.</div>
+  <div class="org-chart-foot"><strong>Two stages, one chart:</strong> approximately 22 warriors assembled; four 20-Marine squads are the intended future structure. Sword Brethren on squad duty remain members of the Household, not four newly created veteran units.</div>
 </div>
 
 ## Muster rolls and offices {#explore-organization-personnel}
 
 | Section | Register |
 |---|---|
-| [2.1 The Marshal's Household](marshals-household.md) | Marshal, Castellan office, Chaplain, Emperor's Champion and the founding Sword Brethren |
+| [2.1 The Marshal's Household](marshals-household.md) | Marshal, Chapter Champion, assembled Sword Brethren and future offices |
 | [2.2 Crusading Squads](crusading-squads/index.md) | The four squad rolls, founding attachments and planned formations |
 | [2.3 Chain of Command & Ranks](chain-of-command.md) | Authority, rank distinctions, reporting and assignments |
 | [2.4 Recruitment & Advancement](membership.md) | Aspirants, Neophytes, Initiates, permanent allegiance and advancement |
@@ -45,7 +45,7 @@ For **armor and rank markings, personal symbols and miniature painting**, use [1
 
 **This is the household's main muster and command register.** Follow the connecting lines from the Marshal and Castellan to the central Household and the four intended Crusading Squads. Each node links to a **roster**, and the roster will contain **a warrior's name, rank, assigned squad or office, short notes, model/photo and personal biography** as those details are approved. There is no independent top-level “Notable Individuals” section.
 
-The diagram shows two distinct stages: **two squads existed as founding attachments**, while **four squads of twenty** are the long-term target. Personal guards and other Sword Brethren belong to the Household; the same people must never be counted again when serving alongside a squad. A blank name field is intentionally blank.
+The diagram shows two distinct stages: **18 Initiates and Neophytes are attached at founding; squad assignments remain open**, while **four squads of twenty** are the long-term target. Personal guards and other Sword Brethren belong to the Household; the same people must never be counted again when serving alongside a squad. A blank name field is intentionally blank.
 
 ## Personnel and biography directory
 
@@ -54,7 +54,7 @@ This section is the **single place to look up the command chain and the people w
 | Where to look | Which information belongs there |
 |---|---|
 | [Command chart](chain-of-command.md) | Roles, authorities, reporting and hierarchy |
-| [Marshal's Household](marshals-household.md) | Marshal, Castellan position, Champion, Chaplain, the six honor guards and other actual Household veterans |
+| [Marshal's Household](marshals-household.md) | Marshal, Castellan position, Champion, Chaplain, Hale and Mercer, with future guard appointments |
 | [First](crusading-squads/first.md), [Second](crusading-squads/second.md), [Third](crusading-squads/third.md), [Fourth](crusading-squads/fourth.md) squads | Squad-specific **Sword Brother, Initiates and Neophytes**, their assignments, wargear and approved deployments |
 | [Marshal biography](../characters/founding-marshal.md) | Personal history, appearance, disposition and deeds |
 | [Command personalities](../characters/command-household.md) | Chaplain, Emperor's Champion, Castellan and other significant figures |

@@ -24,10 +24,10 @@ The wiki is a living narrative. Status labels prevent old drafts, proposed figur
 - The order's flagship is the strike cruiser ***The Righteous Crusader***, functioning as mobile fortress-monastery and reliquary.
 - **Ship classification remains Adeptus Astartes strike cruiser (cruiser class)**: the hull was assigned and refitted, not built new; exterior shape, exact variant, dimensions, engines and weaponry remain open.
 - **The bulk of the hull-maintenance and engine-room mortal crew** live on one principal Mortal Crew Deck beneath the hangar; **specialized command/VIP staff, flight/Thunderhawk/Tech-priest support, and a rear-hangar PDF-style security contingent have separate smaller quarters near their workplaces**. Utility corridors and engineering compartments remain distributed. This refines—not eliminates—the original central crew deck idea.
-- Founding Marshal **Aldric Thorne**, formerly Sword Brother; **Brother-Ancient Oswin Hale**, standard-bearer; relic sword **Absolution**; sacred standard **the Last Testament**; defining campaign in the territories around **Hive Infernus**, Armageddon Secundus. Approximately five original Sword Brethren companions, including Hale, remain with Thorne at the founding; others return to their previous Black Templars forces.
-- Founding veterans include surviving Armageddon companions and other brothers appointed or transferred at the commission. Highlight individual characters in the origins narrative rather than a fixed group of ten; the total founding veteran strength is open. Earlier six guard positions, two First Squad veterans, duelist and reserve are separate organizational details for review, not a closed roster.
-- Miniature references (December 5): the Marshal has a bionic pistol-bearing arm, a sword and cape; the intended standard-bearer has an eagle-and-bones reliquary standard, keys and veteran yellow. Exact weapon type, injury circumstances, relic provenance and the bearer’s history remain open.
-- Original founding command includes a **Marshal, Emperor's Champion and Chaplain**; two attached Crusader Squads are **not yet permanently sworn**.
+- Founding Marshal **Aldric Thorne**, formerly Sword Brother; **Brother-Ancient Oswin Hale**, standard-bearer; relic sword **Absolution**; sacred standard **the Last Testament**; defining campaign in the territories around **Hive Infernus**, Armageddon Secundus. Hale and Roland Mercer are the two Sword Brethren in the initial assembled force; others return to their previous forces or remain on separate duties.
+- Phase One initial assembled muster: approximately 22 warriors — Marshal Aldric Thorne, Chapter Champion (name open), Sword Brethren Oswin Hale and Roland Mercer, ten Initiates and eight Neophytes. The Initiates and Neophytes are attached, not permanently sworn. Further veterans and offices await muster; earlier six guard positions and other appointments are planning concepts, not current personnel.
+- Miniature references (December 5): the Marshal has a bionic pistol-bearing arm, a sword and cape; the intended standard-bearer has an eagle-and-bones reliquary standard, keys and veteran yellow. Exact pistol type remains open. Thorne loses an arm at Infernus, fights one-handed and receives an emergency bionic replacement from battlefield medicae during a five-to-ten-minute break, then returns to combat.
+- Initial assembled command includes the Marshal and **Chapter Champion** (working title for the Emperor's Champion miniature); no Chaplain or Castellan is counted as present. Attached Initiates and Neophytes are not yet permanently sworn.
 - Permanent membership comes from an **Oath of Allegiance**, distinguished from the **Trial of Swords** and relic-specific custodianship vows.
 - Sword Brethren gain an **optional, permanent yellow-heraldry privilege** through their earned standing.
 - The **Litany of the Blade** is established; its final line is used **only at induction**.
@@ -35,7 +35,7 @@ The wiki is a living narrative. Status labels prevent old drafts, proposed figur
 - The established **organizational rank structure places a Castellan below the Marshal as deputy**; no named bearer or founding appointment has yet been approved.
 - **Sword Brethren remain members of the Marshal's Household** even when assigned to fight with a Crusading Squad.
 - The **long-term target is four Crusading Squads of 20 Space Marines each**, with **one Household Sword Brother and 19 Initiates/Neophytes per squad** (exact mix open). This is a future 80-Marine field target, **not the founding muster**.
-- Only **two Crusader Squads** are recorded in the original founding force; formations III and IV are reserved for future growth.
+- The earlier First and Second squad attachment framework remains available; the 18 attached Initiates and Neophytes have not yet been divided between squads. Formations III and IV remain future plans.
 - **Zero post-founding tabletop battles have been recorded.**
 
 - **Hangar/PDF security concept:** small guard barracks, check-in, arms storage and briefing offices **within the hangar support precinct** for access control, VIP escorts and Guardsman arrivals; formal PDF, ship's armsmen or mixed status unconfirmed; do **not** call them established Arbites.
@@ -78,8 +78,8 @@ The wiki is a living narrative. Status labels prevent old drafts, proposed figur
 
 | Area | Pending decisions |
 |---|---|
-| Founder | Dunmere birthworld and recruitment outline (working draft); Arthur Voss as mentor (proposed); final biography, bionic arm injury sequence (proposed), response to failure |
-| Companions | Roland Mercer and Edmund Locke, their personal histories, Locke's proposed death before founding, and Hale's earlier service are working narrative details; no new roster assignments approved |
+| Founder | Dunmere, recruitment, Arthur Voss as mentor and battlefield bionic replacement approved; exact dates and response to failure open |
+| Companions | Hale and Mercer are the two assembled Sword Brethren; Locke died before founding; Voss leads a separate contingent as Sword Brother. Additional biographies and appointments remain open |
 | Command | Champion, Chaplain, Castellan and Sword Brethren names; how the First Squad's historical two-veteran attachment evolves into the eventual one-per-squad model |
 | Founding | Date, exact local battle sites around Hive Infernus, regional Warboss, sanctuary, Absolution's earlier bearers and exact provenance |
 | Heraldry | Formal motto, warcry, final full insignia chart |
