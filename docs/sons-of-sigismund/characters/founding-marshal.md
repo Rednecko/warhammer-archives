@@ -10,13 +10,20 @@
 | **Previous rank** | Veteran Black Templars Sword Brother |
 | **Current office** | Founding Marshal, Sons of Sigismund |
 | **Primary fighting role** | Frontline sword-bearing commander |
-| **Signature artifact** | **Absolution**; provenance open |
+| **Signature artifact** | [Absolution](../relics/index.md#the-founding-sword), recovered and later inherited from his mentor before Armageddon |
+| **Birthworld** | Dunmere (working original lore; pending review) |
 | **Model reference** | Caped commander on rubble, sword striking an Ork, bionic arm holding a pistol; exact pistol type open |
 | **Bionic arm** | Injury during the Armageddon campaign is a proposed origin; circumstances and timing pending |
 | **Disposition** | Severe traditionalist, reserved until a decisive moment |
 | **Leadership** | Personal, close-knit, repeatedly fighting beside the same brothers |
 
 <div class="archive-quote">His authority rests not in his distance from the battlefield, but in his refusal to ask a brother to face what he will not face himself.</div>
+
+## Early life and service
+
+The working biography places Thorne on Dunmere, an Imperial feudal world with fortified settlements and a Black Templars recruiting keep. He passed the aspirant trials, served as a Neophyte under an experienced Initiate, and eventually earned his power armor. His mentor instilled discipline, restraint of pride and a sense of responsibility for the past. Dunmere and the recruitment details are provisional; the mentor's name and chronology remain open.
+
+During a crusade before Armageddon, Thorne recovered a missing Chaplain's sword, Absolution. His mentor received custody after authentication and later entrusted it to Thorne upon his elevation to Sword Brother. See [the full relic history](../relics/index.md#the-founding-sword) and [Founding & Origins](../history/founding.md).
 
 ## A warrior of Sigismund's tradition
 

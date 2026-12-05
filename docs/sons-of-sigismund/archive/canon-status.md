@@ -17,7 +17,8 @@ The wiki is a living narrative. Status labels prevent old drafts, proposed figur
 - The Sons of Sigismund are a **Black Templars crusading household**, not a separate successor Chapter.
 - High Marshal Helbrecht commissioned the founding Marshal following his **pre-commission Armageddon campaign**.
 - The founder was a distinguished Sword Brother; he **did not petition Helbrecht** for promotion.
-- The recovered **relic sword** Absolution and **reliquary standard** the Last Testament were pivotal in his sustained morale campaign and public duel against an **original regional Ork Warboss**.
+- **Absolution predates Armageddon:** originally a Black Templars Chaplain's instrument of judgment against traitors and heretics; recovered by Thorne during an earlier expedition with his mentor, authenticated and entrusted to the mentor, then inherited by Thorne upon becoming a Sword Brother. Its broad history is approved; exact names, dates, places and the wording of the inheritance saying remain open.
+- The inherited **relic sword** Absolution and **reliquary standard** the Last Testament were pivotal in his sustained morale campaign and public duel against an **original regional Ork Warboss**.
 - The Last Testament's skeletal remains belong to an earlier Black Templars Sword Brother who fell defending a sanctuary near Hive Infernus alongside Imperial Guardsmen during a civilian evacuation. They were displayed in a sarcophagus, not already attached to a standard. During the later Ork offensive, Thorne personally retrieves the bones, mounts them upon an Aquila standard, carries it into battle to rally the defenders, and subsequently entrusts it to Oswin Hale. The fallen brother's name, exact sanctuary, date and keys' significance remain open.
 - The duel enabled, rather than magically completed, a significant **Imperial regional victory**.
 - The order's flagship is the strike cruiser ***The Righteous Crusader***, functioning as mobile fortress-monastery and reliquary.
@@ -77,9 +78,9 @@ The wiki is a living narrative. Status labels prevent old drafts, proposed figur
 
 | Area | Pending decisions |
 |---|---|
-| Founder | Final biography, bionic arm injury, how he responds to failure |
+| Founder | Dunmere birthworld and recruitment outline (working draft), mentor's identity, final biography, bionic arm injury, how he responds to failure |
 | Command | Champion, Chaplain, Castellan and Sword Brethren names; how the First Squad's historical two-veteran attachment evolves into the eventual one-per-squad model |
-| Founding | Date, exact local battle sites around Hive Infernus, regional Warboss and relic provenance |
+| Founding | Date, exact local battle sites around Hive Infernus, regional Warboss, sanctuary, Absolution's earlier bearers and exact provenance |
 | Heraldry | Formal motto, warcry, final full insignia chart |
 | Membership | Precise allegiance and relic-oath wording |
 | Fleet | Literal deck dimensions, named Shipmaster and Navigator, bridge officers and guard posts, final visual plan, ship complement and operating procedures |

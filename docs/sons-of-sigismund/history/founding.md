@@ -1,120 +1,97 @@
 # 1.1 Founding & Origins
 
-<div class="archive-page-label">Sons of Sigismund · From Sword Brother to founding Marshal</div>
+<div class="archive-page-label">Sons of Sigismund · The life, crusades and commission of Aldric Thorne</div>
 
-<span class="archive-status">Founding scaffold established</span> <span class="archive-status open">Personal origins, relic provenance and dates pending</span>
+The **Sons of Sigismund** are a crusading household of the Black Templars, established by High Marshal Helbrecht following the deeds of [Aldric Thorne](../characters/founding-marshal.md) on Armageddon. Their founding united the Eternal Crusade with a particular charge: to recover and safeguard the relics and histories of Imperial sacrifice, and to carry that memory into battle.
 
-The Sons of Sigismund were not created through a numbered Founding of Space Marine Chapters. They are a **newly commissioned crusading household within the Black Templars**, created by High Marshal Helbrecht after the extraordinary conduct of veteran Sword Brother **Aldric Thorne** during the fighting around Hive Infernus on Armageddon.
+Their history begins not with the commission of a new Marshal, but with the making of a Sword Brother.
 
-**This article ends before the order's first post-founding deployment.** The Marshal's earlier battles belong to his personal history; the Sons of Sigismund have not yet fought a recorded battle under their new name.
+## I. The making of Aldric Thorne {#the-sword-brother-before-armageddon}
 
-**Flagship reference:** [***The Righteous Crusader*** — Adeptus Astartes strike cruiser, exterior concept, ship overview and deck-by-deck walkthroughs →](../fleet/righteous-crusader.md). The vessel was assigned and refitted as the household's mobile fortress-monastery after the commission described below.
+### The aspirant
 
-| Origins reference | Established answer or open question |
-|---|---|
-| **Reason for founding** | Continue the Eternal Crusade while recovering and preserving Imperial relics and using the memory of sacrifice to sustain the faithful |
-| **Date of founding** | During the era of Helbrecht's command, following the pre-commission Armageddon campaign; exact date still open |
-| **Progenitor and lineage** | Black Templars; primarch lineage from Rogal Dorn through the Imperial Fists |
-| **Gene-seed** | Inherits Black Templars/Imperial Fists lineage; no unusual, separate purity characteristic established for the household |
-| **Demeanor** | Close-knit, martial, traditionalist; a Marshal who leads personally and speaks with force when it matters |
-| **Defining flaw** | Not yet established; do not create one simply because a generic Chapter template requests it |
+Thorne came from Dunmere, a rugged Imperial feudal world where fortified settlements stood among old battlefields and the local people kept watch over the graves of their forebears. A Black Templars recruiting keep offered him a path beyond the wars of his birthworld. Having survived the trials of an aspirant, he was taken into the Chapter and entrusted to an experienced Initiate.
 
-<div class="archive-steps">
-  <div class="archive-step"><h3>I · The Sword Brother</h3><p>His upbringing, service, mentorship and character before the defining Armageddon campaign.</p></div>
-  <div class="archive-step"><h3>II · The Campaign of Armageddon</h3><p>The relics, repeated rallies, the Warboss's challenge and the Imperial regional counteroffensive.</p></div>
-  <div class="archive-step"><h3>III · The Summons and the Writ of Crusade</h3><p>Helbrecht's recognition and commission, the new household's purpose, its ship and first muster.</p></div>
-</div>
+As a Neophyte, Thorne learned the arts of war alongside the duties of prayer, discipline and service. His mentor taught him that mastery of the blade was inseparable from mastery of one's own pride. He absorbed the example of Sigismund, whose devotion to duty would remain central to his character.
 
-## 1.1 The Sword Brother — Before Armageddon {#the-sword-brother-before-armageddon}
+### The Initiate
 
-Long before the Sons of Sigismund existed, **Aldric Thorne** served the **Black Templars** as a veteran **Sword Brother**. By the time of the Armageddon campaign, he was a distinguished warrior of long service: a master swordsman, capable strategist, respected mentor and experienced frontline leader.
+In time, Thorne earned his black power armor and served as an Initiate. He distinguished himself through swordsmanship, measured tactical judgment and a willingness to endure the same dangers as his brothers. Although normally reserved, he possessed a force of conviction that became apparent in moments of crisis.
 
-His personality is profoundly shaped by **Sigismund's example**. He is a severe traditionalist whose faith, discipline, sworn duty and martial standards are evident in both life and battle. His command does not depend upon distance or ceremony. He prefers to share hardship with the warriors under him, and he will later retain that habit as Marshal of a small, close-knit household.
+*Further reading: [Marshal Aldric Thorne — biography](../characters/founding-marshal.md) · [Recruitment & advancement](../organization/membership.md).*
 
-Ordinarily reserved and measured in speech, he possesses an unusual ability to speak with **explosive conviction** when a decisive appeal is needed. That quality becomes central to the Armageddon campaign, but it need not mean he has always been an enthusiastic public speaker. His humility is equally important: he does not seek a new office, and his later recognition comes through the testimony of those who served with him.
+!!! note "Draft detail"
+    Dunmere, its character and the outline of Thorne's recruitment are original working lore for review. His birth date, mentor's name and precise service chronology remain open.
 
-**His actual upbringing still needs to be written.** His birth or recruitment world, early mentors, first crusading force, career as an Initiate, promotion into the Sword Brethren and the personal experiences that formed these convictions remain **open**. These are subjects for future development, not events to invent retroactively.
+## II. The crusades before Armageddon {#the-crusades-before-armageddon}
 
-The founding Sword Brother may already have several Initiates and Neophytes under his mentorship during the campaigns before his commission. Several Sword Brethren fought alongside Thorne throughout the Armageddon campaign, including **Oswin Hale**, the future standard-bearer. The identities of the other companions remain open.
+### The recovery of Absolution
 
-## 1.2 The Defining Armageddon Campaign {#the-defining-armageddon-campaign}
+During an earlier crusade, Thorne and his mentor entered the ruins of an abandoned Imperial fortress. There Thorne discovered the remains of a long-lost Black Templars Chaplain and recovered his power sword, [**Absolution**](../relics/index.md#the-founding-sword).
 
-### 1.2.1 The weakening of the Imperial line {#the-weakening-of-the-imperial-line}
+The weapon had once served as an instrument of judgment against traitors and oathbreakers. After its return to the Chapter and authentication, custody passed to Thorne's mentor. Years later, when Thorne earned his place among the Sword Brethren, his mentor entrusted him with the blade.
 
-Thorne fights in the industrial territories surrounding **Hive Infernus on Armageddon Secundus** while human defenses face a severe Ork offensive. Imperial trench networks, fortifications and local commanders are losing ground, and in some places the defenders' resolve is failing. The campaign is fought by many Imperial formations, not by a lone Astartes.
+Absolution became a reminder that an ancient weapon was not a personal trophy, but a responsibility inherited from those who had served before him.
 
-### 1.2.2 The sword and the standard {#the-sword-and-the-standard}
+### The Sword Brother
 
-Centuries earlier, a Black Templars Sword Brother had fallen defending a sanctuary in the Hive Infernus region alongside Imperial Guardsmen while civilians were evacuated. His recovered skeletal remains were preserved in a sarcophagus at the sanctuary, displayed as a memorial to his sacrifice and that of the mortal defenders. His name and the precise date of the earlier defense remain open.
+Before Armageddon, Thorne had become an accomplished swordsman, strategist and mentor. He fought beside his brothers rather than apart from them, preferring to demonstrate the standards he expected of others. His severe traditionalism was tempered by humility: he sought neither an independent command nor recognition for its own sake.
 
-During the renewed Ork offensive, **Aldric Thorne** recognizes that the failing Imperial defenders need a tangible reminder of what their predecessors had endured. He goes to the sarcophagus, takes the preserved remains and personally mounts them upon a metallic Aquila standard. He carries the newly assembled reliquary standard back to the battlefield and delivers a fierce exhortation, rallying the endangered Imperial position. This is the origin of **the Last Testament**: the bones are ancient, but the standard in its present form is Thorne's creation. He subsequently entrusts it to his fellow Sword Brother **Oswin Hale**, who carries it in the campaign and later as the household's Ancient.
+The recovery of Absolution had already taught him the value of restoring forgotten Imperial history. On Armageddon, that lesson would take on a new meaning.
 
-Thorne also recovers the relic sword **Absolution** during the campaign; its provenance and precise recovery circumstances remain open. Neither relic is assumed to possess supernatural powers. **That is the beginning of the campaign's change, not an instantaneous victory.**
+*Further reading: [Absolution — provenance and custodians](../relics/index.md#the-founding-sword) · [Sword Brethren — personal dossiers](../characters/sword-brethren.md).*
 
-### 1.2.3 A message carried by many {#a-message-carried-by-many}
+## III. Armageddon and the founding {#the-defining-armageddon-campaign}
 
-Over **weeks or months**, the Sword Brother continues to move through the threatened network, leading assaults, speaking to defenders and helping Imperial officers restore their forces' ability to resist. The **Initiates** who accompany him learn that a warrior can inspire more than those immediately at his side. With **Neophytes** helping to relay messages and provide support, they travel to other positions and assist the wider effort.
+### The breaking line {#the-weakening-of-the-imperial-line}
 
-Officers, priests, vox crews and Guardsmen themselves carry the message still farther. The key lesson of the campaign is not that every soldier must hear the Sword Brother's voice; it is that **others begin to rally their comrades without him**.
+Thorne and several fellow Sword Brethren, among them [Oswin Hale](../characters/sword-brethren.md), fought alongside Imperial forces in the industrial territories surrounding Hive Infernus on Armageddon Secundus. The Ork offensive was steadily overwhelming defensive positions, and the resolve of the mortal defenders was failing.
 
-### 1.2.4 Drawing out the Warboss {#drawing-out-the-warboss}
+### The Last Testament {#the-sword-and-the-standard}
 
-The Sword Brother and cooperating Imperial officers identify a **significant regional Ork Warboss**: an original, still-unnamed enemy rather than a pre-existing named canonical figure. Over several weeks, the Sword Brother defeats lesser Ork bosses and cultivates the reputation necessary to draw out the Warboss.
+In a nearby sanctuary lay the preserved remains of a Black Templars Sword Brother who had died centuries earlier defending civilians alongside Imperial Guardsmen.
 
-The challenge is intentional. He and his comrades seek an **open, highly visible battlefield**, combining a calculated operational trap with a public confrontation the Warboss will find difficult to refuse.
+Recognizing the need to restore the defenders' faith, Thorne retrieved the bones from their sarcophagus, mounted them upon a metallic Aquila standard and carried them back into battle. He raised the standard before the defenders and delivered a fierce exhortation. The fallen warrior would stand in defense of Infernus once more.
 
-### 1.2.5 The duel and the counteroffensive {#the-duel-and-the-counteroffensive}
+The newly assembled reliquary became known as [**the Last Testament**](../relics/index.md#the-founding-standard). Thorne subsequently entrusted it to Hale.
 
-At the decisive meeting, the ancient banner is prominently displayed and the Sword Brother carries the recovered relic sword. Before Imperial and Ork combatants, he defeats the Warboss in a **difficult personal duel**.
+### A message carried by many {#a-message-carried-by-many}
 
-The Warboss's death disrupts local Ork leadership and gives Imperial defenders an extraordinary surge in morale. **It does not win the war by itself.** Imperial commanders and troops exploit the moment in a sustained counteroffensive and recover a **significant regional sector**. Armageddon's wider conflict continues.
+Over the following weeks and months, Thorne and his comrades moved through the threatened defensive network, leading assaults and restoring the defenders' resolve. Initiates and Neophytes helped carry the message to other positions. Imperial officers, priests, vox crews and Guardsmen spread it further, until the soldiers themselves began rallying their comrades without Thorne's presence.
 
-The founder's companions, human officers and ordinary defenders are essential participants in the victory. It is precisely the combination of **swordsmanship, deliberate strategy, humility, instruction and inspiration** that eventually brings this campaign to Helbrecht's attention.
+### The Warboss and the counteroffensive {#drawing-out-the-warboss}
 
-The precise sequence of the campaign's individual engagements, battles, Ork leaders and Imperial units will be developed here later. These are **pre-commission narrative battles**—not invented post-founding tabletop wins.
+<a id="the-duel-and-the-counteroffensive"></a>
 
-## 1.3 The Summons and the Writ of Crusade {#the-summons-and-the-writ-of-crusade}
+Working with Imperial commanders, Thorne sought to draw out the regional Ork Warboss whose forces threatened the sector. Through repeated victories against lesser bosses and a deliberate challenge, he brought about a confrontation before both armies.
 
-*“Writ of Crusade” is a **working title** for the formal founding decree, not yet a ratified in-universe document name.*
+With Absolution in hand and the Last Testament displayed, Thorne defeated the Warboss in a hard-fought duel. The disruption of the Ork leadership and renewed Imperial morale enabled a sustained counteroffensive. Imperial forces reclaimed a significant regional sector; the wider war for Armageddon continued.
 
-### 1.3.1 Summoned before the High Marshal {#summoned-before-the-high-marshal}
+### The summons before Helbrecht {#summoned-before-the-high-marshal}
 
-The veteran does **not** petition for promotion or ask for a new command. Reports from the campaign and testimony of Imperial defenders reach **High Marshal Helbrecht**, who summons the Sword Brother privately and questions his methods and motivations.
+<a id="the-summons-and-the-writ-of-crusade"></a>
 
-The Sword Brother gives credit to his comrades and the Imperial forces whose sacrifices won the sector. He explains the significance of **preserving and carrying relics**: material reminders of Imperial memory that can encourage the living to endure and fight.
+Reports of the campaign reached High Marshal Helbrecht. Summoned privately, Thorne credited his brothers and the mortal defenders rather than claiming the victory for himself. He spoke of the power of preserving the histories and relics of the faithful, not merely safeguarding sacred objects but inspiring the living through their example.
 
-Helbrecht recognizes a warrior capable of martial command, measured strategy, mentorship and exceptional spiritual leadership. **It is Helbrecht who offers him the position of Marshal.**
+Recognizing his qualities as a commander, mentor and warrior, Helbrecht offered Thorne a Marshal's commission. Thorne had not sought it.
 
-### 1.3.2 The founding writ and public commission {#the-founding-writ-and-public-commission}
+### The commission of the Sons of Sigismund {#the-founding-writ-and-public-commission}
 
-At a later formal ceremony, Helbrecht commissions the **Sons of Sigismund**, a distinct Black Templars crusading household still subject to the High Marshal. Their mandate is to **prosecute the Eternal Crusade**, recover and authenticate endangered Imperial relics, safeguard archives and sacred sites, and bring the histories of the faithful into the field when they can inspire resistance.
+At a subsequent ceremony, Helbrecht established the Sons of Sigismund as a crusading household within the Black Templars. Their charge was to prosecute the Eternal Crusade, recover and authenticate endangered relics, safeguard sacred records and sites, and carry the memory of Imperial sacrifice into the field. Absolution and the Last Testament became the household's first entrusted relics.
 
-**Absolution and the Last Testament** become the first relics entrusted to the new household. The exact wording and ceremonial details of the founding decree are not yet written.
+### The first muster {#the-cruiser-and-first-muster}
 
-### 1.3.3 The cruiser and first muster {#the-cruiser-and-first-muster}
+Approximately five of Thorne's original Sword Brethren companions, including Hale, remained with him. The others returned to their former Black Templars formations. Additional veterans were appointed or transferred, and the household's founding command included a Chaplain and an Emperor's Champion, together with two attached Crusader Squads. The precise veteran strength and individual appointments remain open.
 
-An existing Black Templars strike cruiser, ***The Righteous Crusader***, is assigned and refitted **in or near the Armageddon theater**. Its purpose is to serve as the household's **mobile fortress-monastery, fighting ship and reliquary**, with protected archives, artifact examination facilities, quarters and the logistics required for independent missions or support to other Black Templars forces. Its complete interior architecture belongs in the [separate flagship section](../fleet/righteous-crusader.md), not this origins history.
+An existing Adeptus Astartes strike cruiser, [***The Righteous Crusader***](../fleet/righteous-crusader.md), was assigned and refitted as their mobile fortress-monastery and reliquary.
 
-Approximately five of Thorne's original Sword Brethren companions, including Oswin Hale, remain with him at the commission. The other companions return to their previous Black Templars forces. The first muster also includes veterans appointed or transferred to his command; its total strength remains open. The formal **founding register** belongs here, at the moment the household is constituted—not in the later description of its rank structure.
+*Further reading: [Crusade Muster & Command](../organization/index.md) · [The Marshal's Household](../organization/marshals-household.md) · [Armageddon campaign register](../campaigns/armageddon.md).*
 
-| Founding appointment or formation | Strength | Historical status at the commission |
-| --- | ---: | --- |
-| Founding Marshal | 1 | Aldric Thorne, former Sword Brother elevated by Helbrecht |
-| Emperor's Champion | 1 | Individual identity and investiture history open |
-| Founding Chaplain | 1 | Individual identity open |
-| Sword Brethren | **Open** | Approximately five former companions remain, including Hale; additional appointed or transferred veterans are separate |
-| Attached Crusader Squads | **2 squads** | Initiates and Neophytes not yet permanently sworn |
+<a id="before-the-first-deployment"></a>
 
-The founding veterans are not a fixed, named group of ten. The origins narrative will highlight particular Sword Brethren whose deeds and relationships matter, including the warrior associated with the recovered standard. Other brothers will enter the household through Helbrecht's appointments and transfers. Six personal guard positions, the First Squad's two-veteran assignment, the duelist and a later-squad reserve remain earlier individual organizational decisions to review on their own merits, not a closed founding roster. Their names and the final veteran strength remain open; see the [Sword Brethren character register](../characters/sword-brethren.md).
+With the commission granted, the household assembled and the cruiser prepared, the Sons of Sigismund stood ready to begin their own crusade.
 
-Exact Initiate and Neophyte squad sizes are open, as are the first specialists' assignments. The household may later accept volunteers and transfers through the **Oath of Allegiance**. Older proposed strengths of twenty founding Sword Brethren or sixty permanently sworn warriors **do not describe this muster**.
+!!! note "Historical boundary"
+    The Infernus victory preceded the household's founding. No post-founding battle has yet been recorded. The date of the commission, the Warboss's name, the sanctuary's name, Thorne's bionic injury and the exact founding roster remain open.
 
-### 1.3.4 Before the first deployment {#before-the-first-deployment}
-
-With the commission given, the cruiser prepared, and the founding force assembled, the Sons of Sigismund are ready for their first mission in the continuing Armageddon war.
-
-**Chapter Origins ends here. The household has fought no post-founding battle.**
-
-<div class="archive-strip"><strong>Continuity boundary:</strong> The regional Warboss's defeat happened before Helbrecht's commission. No first-crusade result, casualty, promotion or relic discovery has been established after the founding.</div>
-
-[Founding Marshal profile →](../characters/founding-marshal.md) · [Sword Brethren character dossiers →](../characters/sword-brethren.md) · [The Righteous Crusader →](../fleet/righteous-crusader.md) · [Campaign chronicle →](../campaigns/index.md)
+*Setting references: [Black Templars recruitment and organization](https://wh40k.lexicanum.com/wiki/Black_Templars) · [Neophytes](https://wh40k.lexicanum.com/wiki/Neophyte_(Black_Templars)) · [Armageddon geography](https://www.warhammer-community.com/en-gb/articles/uhmcsz3s/lore-of-armageddon-part-2-the-surface-of-armageddon/). The household and its personal histories are original fan lore.*

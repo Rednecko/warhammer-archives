@@ -52,7 +52,7 @@ The household is young. Surviving Armageddon companions, transferred veterans an
 
 ### Founding and history
 
-Aldric Thorne recovered the sword **Absolution** during fighting around Hive Infernus on Armageddon. He personally mounted the ancient skeletal remains of a fallen Sword Brother onto an Aquila standard, creating **the Last Testament** and carrying it into battle to rally Imperial defenders. His eventual defeat of a regional Ork Warboss enabled a wider Imperial counteroffensive. Helbrecht subsequently summoned and commissioned him to lead the new household. The precise date, local battle sites and relic provenance remain undecided.
+Before Armageddon, Aldric Thorne recovered the relic sword **Absolution** and later inherited it from his mentor upon becoming a Sword Brother. During fighting around Hive Infernus, he personally mounted the ancient skeletal remains of a fallen Sword Brother onto an Aquila standard, creating **the Last Testament** and carrying it into battle to rally Imperial defenders. His eventual defeat of a regional Ork Warboss enabled a wider Imperial counteroffensive. Helbrecht subsequently summoned and commissioned him to lead the new household. The precise date, local battle sites and relic provenance remain undecided.
 
 *Main article: [Founding & Origins](history/founding.md).*
 
@@ -98,7 +98,7 @@ The ship's architectural dossiers and its long-form everyday-life narrative are 
 
 ## 4. Sacred Relics & Reliquary {#sacred-relics-and-reliquary}
 
-The household's founding relics are **Absolution**, carried by Marshal Aldric Thorne, and **the Last Testament**, the reliquary standard assembled by Thorne from ancient remains and subsequently entrusted to Brother-Ancient Oswin Hale. Absolution's provenance and further details of the standard's history remain open. Their value is historical and devotional; extraordinary powers have not been established. A separate Oath of Custodianship has been proposed for entrusted artifacts.
+The household's founding relics are **Absolution**, carried by Marshal Aldric Thorne, and **the Last Testament**, the reliquary standard assembled by Thorne from ancient remains and subsequently entrusted to Brother-Ancient Oswin Hale. Absolution once belonged to a Black Templars Chaplain and passed to Thorne through his mentor before Armageddon; the earlier bearers' names and further details of the standard's history remain open. Their value is historical and devotional; extraordinary powers have not been established. A separate Oath of Custodianship has been proposed for entrusted artifacts.
 
 *Main articles: [Relic Catalogue](relics/index.md) · [Custodianship & Records](relics/custodianship.md).*
 

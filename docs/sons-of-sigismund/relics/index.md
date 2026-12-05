@@ -2,15 +2,29 @@
 
 <div class="archive-page-label">Sacred objects · The first two relics</div>
 
-<span class="archive-status">Founding artifacts established</span> <span class="archive-status open">Provenance and recovery history open</span>
+<span class="archive-status">Founding artifacts established</span> <span class="archive-status open">Earlier bearers, dates and selected details open</span>
 
 In the Sons of Sigismund, relics are not simply armaments of prestige. They are tangible fragments of Imperial memory and the sacrifices of the faithful. The order exists partly because its founding Marshal showed, on Armageddon, what such memory could achieve when carried into battle.
 
 ## The founding sword — Absolution {#the-founding-sword}
 
-**Absolution** is a historically significant relic sword, recovered by Aldric Thorne during the Armageddon Ork campaign around Hive Infernus. He bore it through the long effort to rally the defenders and wielded it in a hard-fought **public duel against an original regional Ork Warboss**.
+**Absolution** is an ancient master-crafted power sword, carried by Aldric Thorne long before his campaign around Hive Infernus. Its reputation is rooted in judgment, fidelity to sworn oaths and the punishment of heresy, rather than supernatural properties.
 
-Its age, former bearers, exact type and acquisition circumstances remain undecided. It is not assumed to possess supernatural powers.
+### The Chaplain's instrument of judgment
+
+Centuries earlier, the blade belonged to a Black Templars Chaplain who fought in the suppression of an Imperial rebellion. His crozius represented his spiritual authority; Absolution was the instrument of judgment he carried against traitors and oathbreakers. To those who knowingly forsook the Emperor, he offered a final judgment through death. The Chaplain eventually disappeared with his crusading force, and the blade was presumed lost.
+
+### Recovery and inheritance
+
+During an earlier crusade, Thorne accompanied his mentor into the ruins of an abandoned Imperial fortress. There he discovered the Chaplain's remains and recovered Absolution. The weapon was returned to the Chapter, authenticated and entrusted to his mentor, who carried it for years. Upon Thorne's elevation to Sword Brother, his mentor presented him with the blade in recognition of his skill, discipline and devotion.
+
+A proposed saying associated with the inheritance captures its character:
+
+> To the faithful, offer protection. To the repentant, offer penance. To the heretic, offer Absolution.
+
+Thorne regards the sword as an inherited responsibility, not a trophy. He wielded it during the Infernus campaign and in his public duel against the regional Ork Warboss. It became one of the household's first entrusted relics at the commission.
+
+The Chaplain's name, mentor's name, original rebellion, fortress, exact dates and the wording of the inheritance saying remain open. [Read Thorne's early history](../history/founding.md#the-crusades-before-armageddon).
 
 ## The founding standard — The Last Testament {#the-founding-standard}
 
