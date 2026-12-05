@@ -6,7 +6,7 @@
 
 The **First Crusading Squad** is our name for the **first attached Black Templars Crusader Squad** serving the new order. It is a **small, flexible formation**, with an eventual target of **20 Space Marines total**, rather than a company with staff or dedicated support units. Its actual founding size is still open.
 
-Two of the household's **original ten permanently sworn Sword Brethren** are established as serving alongside this squad **at the founding**. Their individual names and duties are still to be developed. The **long-term four-squad organization** envisions **one Sword Brother per 20-Marine Crusading Squad**, but this does **not** erase the First Squad's historical two-veteran assignment.
+Two Household Sword Brethren were previously assigned to serve alongside this squad at the founding; their individual appointments remain to be reviewed. Their individual names and duties are still to be developed. The **long-term four-squad organization** envisions **one Sword Brother per 20-Marine Crusading Squad**, but this does **not** erase the First Squad's historical two-veteran assignment.
 
 ## Personnel register
 
@@ -20,7 +20,7 @@ Two of the household's **original ten permanently sworn Sword Brethren** are est
 | Eventual target | **20 Marines total**: 1 Household Sword Brother on squad duty + 19 Initiates/Neophytes; exact proportions open |
 | Formal squad name / personal heraldry | **Open** |
 
-The two founding Sword Brethren above are **already included in the original ten**. They are **not** an additional detachment or the beginnings of a separate command staff. The original Crusader Squad's warriors are **attached**, rather than permanently sworn to the Sons at the founding.
+The two Sword Brethren above belong to the Household and are not counted twice. They are **not** an additional detachment or the beginnings of a separate command staff. The original Crusader Squad's warriors are **attached**, rather than permanently sworn to the Sons at the founding.
 
 ## Individual squad roster — names, ranks & notes
 
@@ -28,7 +28,7 @@ This is the **future home for the actual people in this squad**, not just the sq
 
 | Duty / slot | Rank or status | Name | Short note / assignment | Individual dossier |
 |---|---|---|---|---|
-| Founding Sword Brother A | Sword Brother | Name pending | One of the **two original ten** serving with this squad | Profile pending |
+| Founding Sword Brother A | Sword Brother | Name pending | One of the two Household veterans serving alongside this squad | Profile pending |
 | Founding Sword Brother B | Sword Brother | Name pending | Second original veteran alongside this squad | Profile pending |
 | Initiates | Initiate | **Names pending** | Actual current headcount and identities not established | Profiles to follow |
 | Neophytes | Neophyte | **Names pending** | Actual current headcount and mentor assignments not established | Profiles to follow |

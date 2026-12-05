@@ -16,7 +16,7 @@ These files serve as **private writing and development records**; this public pa
 
 ## When sources disagree
 
-The **latest explicitly approved user decision takes precedence** over older drafts. In particular, the founding history now places the Sword Brother's Ork campaign on Armageddon, makes Helbrecht the initiator of his commission, and establishes **ten** founding Sword Brethren, not the larger planning strengths found in earlier documents.
+The **latest explicitly approved user decision takes precedence** over older drafts. In particular, the founding history now places the Sword Brother's Ork campaign on Armageddon, makes Helbrecht the initiator of his commission, and treats his surviving companions and later appointments as individual people, not a predetermined founding group of ten or the larger planning strengths found in earlier documents.
 
 Detailed ship spaces remain valuable, but many counts are **working capacity concepts** and must not be treated as the actual original army muster.
 

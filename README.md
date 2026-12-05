@@ -4,7 +4,7 @@ A public, mobile-friendly Warhammer 40,000 **fan wiki**—with **owner-controlle
 
 ## Explore
 
-- **Sons of Sigismund** — founding, officers, ten Sword Brethren, doctrines, heraldry, rites, relic register, *The Righteous Crusader*, and live campaign chronicle.
+- **Sons of Sigismund** — founding, officers, Sword Brethren, doctrines, heraldry, rites, relic register, *The Righteous Crusader*, and live campaign chronicle.
 - **Future volumes** — Thousand Sons, Death Guard, Imperial Guard, Chaos Knights, Raptors and Blood Angels.
 
 The wiki is intentionally a **living record**. Approved decisions are distinguished from provisional ship layouts and names still undecided. Game results aren't written until games happen.
@@ -29,7 +29,7 @@ In **Settings → Pages**, set the deployment source to **GitHub Actions**. The 
 
 - New decisions override contradictory older drafts.
 - Earlier 60 permanent + 100 rotating strength was a **future planning idea**, not the founding roster.
-- The founding order has **ten Sword Brethren** and two initially attached Crusader Squads.
+- The founding order brings together surviving Armageddon companions, transferred veterans and two initially attached Crusader Squads; the total veteran muster is open.
 - The Marshal's regional Ork victory was **pre-commission**.
 - The Sons of Sigismund have **zero recorded post-founding battles** until one is played.
 

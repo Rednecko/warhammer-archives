@@ -15,7 +15,7 @@ The **Marshal's Household** includes the inner guard, sacred and spiritual offic
   <div class="org-connector"></div>
   <div class="org-tier"><div class="org-node org-command"><span class="org-eyebrow">COMMAND RETINUE AND SPECIALIST OFFICES</span><strong>Marshal's Household</strong><small>Chaplain · Emperor's Champion · six founding inner guards · specialist duties as actually established</small><a class="org-node-link" href="../marshals-household/">Open Household roster →</a></div></div>
   <div class="org-connector"></div>
-  <div class="org-tier"><div class="org-node"><span class="org-eyebrow">HOUSEHOLD VETERANS · ASSIGNED WHERE NEEDED</span><strong>Sword Brethren</strong><small>Household membership retained on field assignment · ten total at the founding, including six personal guards</small></div></div>
+  <div class="org-tier"><div class="org-node"><span class="org-eyebrow">HOUSEHOLD VETERANS · ASSIGNED WHERE NEEDED</span><strong>Sword Brethren</strong><small>Household membership retained on field assignment · founding total open; personal guards are a separate appointment</small></div></div>
   <div class="org-connector"></div>
   <div class="org-operational org-four-squads">
     <div class="org-node"><span class="org-eyebrow">I · FOUNDED</span><strong>First Crusading Squad</strong><small>Original attached Crusader Squad; historically two Sword Brethren served alongside it</small><a class="org-node-link" href="../crusading-squads/first/">Roster →</a></div>
@@ -41,7 +41,7 @@ The **Chaplain** exercises spiritual authority; the **Emperor's Champion** holds
 
 ## 2.3.3 Household and field assignments
 
-**Marshal's Household.** The central command group and guardian retinue contains the Marshal, his deputy Castellan, the founding Chaplain and Emperor's Champion, the inner guard and Sword Brethren. Its veteran cadre contains **the ten founding Sword Brethren**, distributed historically as six personal guards, two serving beside the First founding squad, one designated duelist and one reserve. The Castellan's **rank slot** is agreed for the hierarchy; this does not insert an unnamed eleventh Sword Brother or retroactively amend the founding roster.
+**Marshal's Household.** The central command group and guardian retinue contains the Marshal, his deputy Castellan, the founding Chaplain and Emperor's Champion, the inner guard and Sword Brethren. Its veteran cadre includes surviving Armageddon companions and newly appointed or transferred Sword Brethren. Six guard positions, two veterans serving alongside the First Squad, a duelist and a later-squad reserve are separately recorded earlier appointments for review; they no longer define a closed founding group. The Castellan's **rank slot** is agreed for the hierarchy; it does not retroactively establish his individual founding appointment.
 
 **Four Crusading Squads, two originally mustered.** The intended eventual structure has four modest 20-Marine fighting formations. Each squad is envisioned as **one Sword Brother and 19 other Marines**, split between Initiates and Neophytes in proportions still to be determined. The two original Crusader Squads are the starting point for Squads I and II; Squads III and IV are future expansion, not recorded founding assignments. The First Squad's **original two-veteran assignment remains a historical fact** even though the eventual uniform model is one veteran per squad.
 

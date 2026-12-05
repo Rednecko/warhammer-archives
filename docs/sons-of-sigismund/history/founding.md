@@ -100,10 +100,10 @@ The first muster brings together the Marshal's surviving companions from the Arm
 | Founding Marshal | 1 | Former Sword Brother elevated by Helbrecht |
 | Emperor's Champion | 1 | Individual identity and investiture history open |
 | Founding Chaplain | 1 | Individual identity open |
-| Permanent Sword Brethren | **10** | Most are Armageddon comrades; others newly assigned |
+| Sword Brethren | **Open** | Surviving Armageddon companions and newly assigned veterans; individual histories determine the roster |
 | Attached Crusader Squads | **2 squads** | Initiates and Neophytes not yet permanently sworn |
 
-The original **ten Sword Brethren** include **six** in the Marshal's personal honor guard, **two** assigned to serve alongside a Crusader Squad, **one** designated household duelist (not a second Emperor's Champion), and **one** held in reserve for a later squad. The six honor guards include both previous comrades and new appointees. Their names remain undecided; their **individual biographies** can be tracked in the [Sword Brethren character register](../characters/sword-brethren.md).
+The founding veterans are not a fixed, named group of ten. The origins narrative will highlight particular Sword Brethren whose deeds and relationships matter, including the warrior associated with the recovered standard. Other brothers will enter the household through Helbrecht's appointments and transfers. Six personal guard positions, the First Squad's two-veteran assignment, the duelist and a later-squad reserve remain earlier individual organizational decisions to review on their own merits, not a closed founding roster. Their names and the final veteran strength remain open; see the [Sword Brethren character register](../characters/sword-brethren.md).
 
 Exact Initiate and Neophyte squad sizes are open, as are the first specialists' assignments. The household may later accept volunteers and transfers through the **Oath of Allegiance**. Older proposed strengths of twenty founding Sword Brethren or sixty permanently sworn warriors **do not describe this muster**.
 

@@ -44,7 +44,7 @@ The **Sons of Sigismund** are a **crusading household of the [Black Templars](ht
 
 Their warriors fight at the front alongside their Marshal. Their distinctive purpose is to preserve not only the sacred possessions of great warriors, but also the standards, testimony and names of ordinary Imperial defenders. Their home is the strike cruiser *The Righteous Crusader*, refitted as a mobile fortress-monastery and reliquary.
 
-The household is young. Ten Sword Brethren and two attached Crusader Squads belong to the founding account; four twenty-warrior squads are the longer-term goal. No post-founding tabletop battles are yet recorded.
+The household is young. Surviving Armageddon companions, transferred veterans and two attached Crusader Squads belong to the founding account; four twenty-warrior squads are the longer-term goal. No post-founding tabletop battles are yet recorded.
 
 <a id="explore-the-archive"></a>
 
@@ -76,7 +76,7 @@ Grimdark black armor, neutral gray volume highlights, white pauldrons and hard-w
 
 ## 2. Crusade Muster & Command {#crusade-muster-and-command}
 
-The Marshal commands a compact household rather than a Chapter-sized force. A Castellan is the agreed deputy office; its bearer and appointment date remain open. The original ten Sword Brethren include six honor guards, two veterans originally assigned alongside the First Squad, a household duelist and one reserve. They remain members of the Marshal's Household even when assigned to the fighting squads.
+The Marshal commands a compact household rather than a Chapter-sized force. A Castellan is the agreed deputy office; its bearer and appointment date remain open. Sword Brethren include companions of the Marshal and other veterans assigned at the commission; their total founding strength is open. They remain members of the Marshal's Household even when assigned to the fighting squads.
 
 The First and Second Crusading Squads are the founding attachments. The Third and Fourth are planned future formations. The intended establishment is one Household Sword Brother and nineteen Initiates or Neophytes in each twenty-warrior squad, with specialists shared across the household.
 

@@ -17,7 +17,7 @@
 A small, fleet-based **Black Templars** household, newly commissioned by High Marshal Helbrecht. Led by a sword-bearing Marshal who fights beside his brothers, the order protects the Imperium's history while carrying its relics into war.
 
 <div class="archive-metrics">
-  <div class="archive-metric"><strong>10</strong><span>Founding Sword Brethren</span></div>
+  <div class="archive-metric"><strong>Open</strong><span>Founding veteran muster</span></div>
   <div class="archive-metric"><strong>02</strong><span>Initial attached squads</span></div>
   <div class="archive-metric"><strong>00</strong><span>Recorded post-founding battles</span></div>
 </div>

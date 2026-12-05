@@ -10,7 +10,9 @@
 | **Previous rank** | Veteran Black Templars Sword Brother |
 | **Current office** | Founding Marshal, Sons of Sigismund |
 | **Primary fighting role** | Frontline sword-bearing commander |
-| **Signature artifact** | Founding relic sword |
+| **Signature artifact** | Founding relic sword; name and provenance open |
+| **Model reference** | Caped commander on rubble, sword striking an Ork, bionic arm holding a pistol; exact pistol type open |
+| **Bionic arm** | Injury during the Armageddon campaign is a proposed origin; circumstances and timing pending |
 | **Disposition** | Severe traditionalist, reserved until a decisive moment |
 | **Leadership** | Personal, close-knit, repeatedly fighting beside the same brothers |
 

@@ -16,7 +16,7 @@ Its formal name, age, former bearers, exact type and acquisition circumstances r
 
 An **ancient battle standard**, recovered during the same campaign. It became the visible sign around which the initial defenders rallied and later served as a symbol of the wider movement. It is intended to survive into the present-day household, borne by a **Crusader Ancient** in the miniature collection.
 
-Its title, history, heraldic imagery, exact bearer and documented lineage have not been settled.
+Its title, history, exact bearer and documented lineage have not been settled. The chosen miniature's rigid metallic eagle standard bears skeletal relic imagery and keys; yellow is planned for its veteran bearer. The identity of the remains and purpose of the keys are not yet established.
 
 <div class="archive-quote">To preserve a relic is to remember a life. To carry it into battle is to make that memory a promise.</div>
 

@@ -22,7 +22,8 @@ The wiki is a living narrative. Status labels prevent old drafts, proposed figur
 - The order's flagship is the strike cruiser ***The Righteous Crusader***, functioning as mobile fortress-monastery and reliquary.
 - **Ship classification remains Adeptus Astartes strike cruiser (cruiser class)**: the hull was assigned and refitted, not built new; exterior shape, exact variant, dimensions, engines and weaponry remain open.
 - **The bulk of the hull-maintenance and engine-room mortal crew** live on one principal Mortal Crew Deck beneath the hangar; **specialized command/VIP staff, flight/Thunderhawk/Tech-priest support, and a rear-hangar PDF-style security contingent have separate smaller quarters near their workplaces**. Utility corridors and engineering compartments remain distributed. This refines—not eliminates—the original central crew deck idea.
-- **Ten** founding Sword Brethren: six honor guards, two Crusader Squad veterans, one household duelist and one held in reserve for a later squad.
+- Founding veterans include surviving Armageddon companions and other brothers appointed or transferred at the commission. Highlight individual characters in the origins narrative rather than a fixed group of ten; the total founding veteran strength is open. Earlier six guard positions, two First Squad veterans, duelist and reserve are separate organizational details for review, not a closed roster.
+- Miniature references (December 5): the Marshal has a bionic pistol-bearing arm, a sword and cape; the intended standard-bearer has an eagle-and-bones reliquary standard, keys and veteran yellow. Names, exact weapon type, injury circumstances, relic provenance and the bearer’s history remain open.
 - Original founding command includes a **Marshal, Emperor's Champion and Chaplain**; two attached Crusader Squads are **not yet permanently sworn**.
 - Permanent membership comes from an **Oath of Allegiance**, distinguished from the **Trial of Swords** and relic-specific custodianship vows.
 - Sword Brethren gain an **optional, permanent yellow-heraldry privilege** through their earned standing.
@@ -64,6 +65,7 @@ The wiki is a living narrative. Status labels prevent old drafts, proposed figur
 
 - **Approximately 60 permanently sworn plus 100 rotating warriors** as the founding strength;
 - **Twenty permanent Sword Brethren** in the founding cadre;
+- A fixed **ten** founding Sword Brethren conceived as one closed group; individual companions and later appointments now take precedence;
 - The original founder **petitioning Helbrecht** rather than being summoned and offered a commission;
 - The founding Ork campaign occurring in an unrelated unnamed system;
 - The founding Warboss being an already named official character;

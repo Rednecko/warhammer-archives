@@ -2,7 +2,7 @@
 
 <div class="archive-page-label">Historical filing · Now held under Chapter Origins</div>
 
-The complete historical muster of the Sons of Sigismund—including **who was appointed at founding, the ten original Sword Brethren's assignments, and the two initially attached Crusader Squads**—has been consolidated into the last part of **Chapter Origins**.
+The complete historical muster of the Sons of Sigismund—including **who was appointed at founding, the developing veteran appointments, and the two initially attached Crusader Squads**—has been consolidated into the last part of **Chapter Origins**.
 
 <a class="archive-cta" href="../../history/founding/#the-cruiser-and-first-muster">Read the founding muster in Chapter Origins</a>
 

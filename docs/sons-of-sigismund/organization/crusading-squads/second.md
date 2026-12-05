@@ -19,7 +19,7 @@ The **Second Crusading Squad** is the **second attached Black Templars Crusader 
 
 The squad's warriors are **initially attached, not yet permanently sworn**. We have not assigned it a dedicated Castellan, senior Sword Brother, support specialists or transport. The Marshal may allocate help temporarily according to the operation.
 
-One of the original ten Sword Brethren is **reserved for a later Crusader Squad**. That does **not** automatically make him the Second Crusading Squad's leader. The separately designated household duelist also remains unassigned here.
+An earlier appointment set aside one Sword Brother for a later Crusader Squad; that appointment remains subject to individual roster review. That does **not** automatically make him the Second Crusading Squad's leader. The separately designated household duelist also remains unassigned here.
 
 ## Individual squad roster — names, ranks & notes
 

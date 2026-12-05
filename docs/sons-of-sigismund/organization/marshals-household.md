@@ -16,7 +16,7 @@ The **Marshal's Household** is the small command and personal retinue at the cen
 | **Founding Chaplain** | 1 | *To be named* | Spiritual authority and rites; possible future High Chaplain profile remains under review |
 | **Personal Sword Brethren honor guard** | **6** | *All six unnamed* | Permanent original cadre; a mix of earlier companions and later appointments |
 
-The honor guard forms **six of the original ten Sword Brethren**, not six additional warriors. Their personal stories belong in [Sword Brethren character dossiers](../characters/sword-brethren.md), while their **historical appointment** belongs in [Chapter Origins](../history/founding.md#the-cruiser-and-first-muster).
+The six honor guard positions are a separate organizational decision; they are not a subset of a fixed ten-man founding roster. Their personal stories belong in [Sword Brethren character dossiers](../characters/sword-brethren.md), while their **historical appointment** belongs in [Chapter Origins](../history/founding.md#the-cruiser-and-first-muster).
 
 ## 2.1.2 Personal honor guard assignments
 
@@ -33,7 +33,7 @@ These are **roster placeholders, not ranks or official heraldic identifiers**. A
 
 ## 2.1.3 Household-aligned duties
 
-The household also benefits from the services of the **designated Sword Brother duelist**, who is one of the *remaining* original ten, **not a seventh honor guard and not a second Emperor's Champion**. His command reporting and daily assignment are still open.
+The household also benefits from the services of the **designated Sword Brother duelist**, whose individual history and appointment remain to be developed, **not a seventh honor guard and not a second Emperor's Champion**. His command reporting and daily assignment are still open.
 
 The founding **battle standard** is intended for a **Crusader Ancient** in the miniature collection; the specific bearer, his place on the active roster, and any assignment to the Household or a Crusading Squad are **not yet established**.
 

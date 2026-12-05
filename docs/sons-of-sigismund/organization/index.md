@@ -6,7 +6,7 @@ The Sons of Sigismund are a **small Black Templars crusading household** led by 
 
 The **intended long-term establishment is four Crusading Squads of 20 Space Marines each**: **one Sword Brother plus 19 Initiates and Neophytes per squad**. This is a future organizational target, **not an existing 80-Marine muster**. The proportion of Initiates to Neophytes and each squad's personal name are still open. No squad automatically receives its own Castellan, Apothecary, Techmarine or standing vehicle detachment.
 
-**At the founding, only two Black Templars Crusader Squads were attached** to the new order. The First and Second Crusading Squads represent those same two formations; the Third and Fourth are reserved positions for later expansion. The founding ten Sword Brethren are not multiplied to populate this target structure.
+**At the founding, only two Black Templars Crusader Squads were attached** to the new order. The First and Second Crusading Squads represent those same two formations; the Third and Fourth are reserved positions for later expansion. Household Sword Brethren are not counted twice to populate this target structure.
 
 ## The muster at a glance {#organization-at-a-glance}
 
@@ -17,7 +17,7 @@ The **intended long-term establishment is four Crusading Squads of 20 Space Mari
   <div class="org-connector"></div>
   <div class="org-tier"><div class="org-node org-command"><span class="org-eyebrow">CENTRAL COMMAND & RETINUE</span><strong>Marshal's Household</strong><small>Chaplain · Emperor's Champion · inner guard · other specialist offices as confirmed</small><a class="org-node-link" href="marshals-household/">Household register →</a></div></div>
   <div class="org-connector"></div>
-  <div class="org-tier"><div class="org-node"><span class="org-eyebrow">HOUSEHOLD VETERAN CADRE</span><strong>Sword Brethren</strong><small>Six founding honor guards, two originally accompanying the First Squad, a duelist and a reserve: ten founding brethren total. Field assignments do not change Household membership.</small></div></div>
+  <div class="org-tier"><div class="org-node"><span class="org-eyebrow">HOUSEHOLD VETERAN CADRE</span><strong>Sword Brethren</strong><small>Armageddon companions and newly assigned veterans; final founding strength open. Field assignments do not change Household membership.</small></div></div>
   <div class="org-connector"></div>
   <div class="org-operational org-four-squads">
     <div class="org-node"><span class="org-eyebrow">FORMATION I · FOUNDED</span><strong>First Crusading Squad</strong><small>Original attached squad · founding: two Sword Brethren alongside · long-term target: one per 20</small><a class="org-node-link" href="crusading-squads/first/">Roster →</a></div>
@@ -45,7 +45,7 @@ For **armor and rank markings, personal symbols and miniature painting**, use [1
 
 **This is the household's main muster and command register.** Follow the connecting lines from the Marshal and Castellan to the central Household and the four intended Crusading Squads. Each node links to a **roster**, and the roster will contain **a warrior's name, rank, assigned squad or office, short notes, model/photo and personal biography** as those details are approved. There is no independent top-level “Notable Individuals” section.
 
-The diagram shows two distinct stages: **two squads existed as founding attachments**, while **four squads of twenty** are the long-term target. The six personal guards and other founding Sword Brethren belong to the original ten; the same people must never be counted again when serving alongside a squad. A blank name field is intentionally blank.
+The diagram shows two distinct stages: **two squads existed as founding attachments**, while **four squads of twenty** are the long-term target. Personal guards and other Sword Brethren belong to the Household; the same people must never be counted again when serving alongside a squad. A blank name field is intentionally blank.
 
 ## Personnel and biography directory
 

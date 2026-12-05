@@ -19,7 +19,7 @@ The Sons of Sigismund are organized around **four small Crusading Squads as thei
 
 The **Marshal** leads the brotherhood, supported by his **Castellan** as second-in-command. The **Sword Brethren are part of the Marshal's Household** even when assigned to a Crusading Squad as senior mentor, adviser or battlefield leader. The long-term chart shows **one such brother per squad**, not four new veteran units under a separate command.
 
-The **six founding personal honor guards** remain members of the Household, alongside the other original Sword Brethren. Historically, **two** of the ten original Sword Brethren served alongside the First attached Crusader Squad, **one** was the designated duelist and **one** was held in reserve. These historical postings are **not silently rewritten** to fit the future one-per-squad plan.
+The personal honor guard and other Sword Brethren remain members of the Household. Earlier appointments included six guard positions, two veterans alongside the First attached Crusader Squad, a designated duelist and a later-squad reserve. These individual postings remain available for review; they no longer define a fixed founding group or total veteran strength.
 
 | Question | Agreed organizational direction |
 |---|---|
