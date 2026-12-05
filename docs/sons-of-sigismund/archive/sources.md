@@ -43,7 +43,7 @@ We use **outside references for parent-faction context and article architecture*
 |---|---|---|
 | **Formal motto and complete heraldic chart** | **Original Household decision pending** | Approve wording and photograph finished rank examples; no published source can make that decision for us |
 | **Exact founding date and Armageddon sector** | **Not fixed in our approved story** | Select the timeframe, then cross-check with official Armageddon chronology |
-| **Specific character names, backgrounds and roster** | **No approved names or complete muster** | Populate [Organization & Personnel](../organization/index.md) when chosen |
+| **Specific character names, backgrounds and roster** | **Aldric Thorne and Oswin Hale named; remaining biographies and full muster open** | Populate [Organization & Personnel](../organization/index.md) when chosen |
 | **Exact ship hull pattern and armament** | **Strike cruiser classification confirmed; external details open** | Research suitable official cruiser descriptions before specifying variant, weapons or size |
 | **Shipboard customs in the new long-form book** | **Original speculative writing, not setting fact** | Work through the [Shipboard Life review ledger](../daily-life/vignettes-and-review-ledger.md) |
 | **Painting and uniform details** | **Black/white/neutral gray scheme established; exact recipes and marks not final** | Test and document real miniatures in the [hobby guide](../identity/paint-and-build.md) |

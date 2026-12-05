@@ -23,7 +23,7 @@ For the next lore pass, begin with [Founding & Origins](../sons-of-sigismund/his
 | **About / Identity and small facts** | [Identity & Field Guide](../sons-of-sigismund/identity/index.md) | Motto, greetings, temperament details, symbols, rank decorations, dress, chosen customs |
 | **Traditions and rites** | [Traditions quick guide in Identity](../sons-of-sigismund/identity/index.md#traditions-sacred-practices-the-household-at-a-glance), [formal rite record](../sons-of-sigismund/traditions/index.md), [Shipboard Life](../sons-of-sigismund/daily-life/index.md) | Exact trial format, allegiance-oath wording, custodianship rite, funeral details |
 | **Allied relationships** | [Identity / Imperial Relations](../sons-of-sigismund/identity/imperial-relations.md) | Named alliances and formal arrangements |
-| **Character identities and unit rosters** | [Crusade Muster & Command](../sons-of-sigismund/organization/index.md) | The Marshal's name, personnel, Sword Brethren, Initiates, Neophytes, assignments |
+| **Character identities and unit rosters** | [Crusade Muster & Command](../sons-of-sigismund/organization/index.md) | Other Sword Brethren, Initiates, Neophytes, assignments; Thorne and Hale named |
 | **Ship exterior, classification and future pictures** | [Flagship's main page](../sons-of-sigismund/fleet/righteous-crusader.md) | Exact hull shape, armament, exterior renderings, cross-section and dimensions |
 | **Everyone living and working aboard** | [Shipboard Life book](../sons-of-sigismund/daily-life/index.md) | Which proposed everyday scenes and customs become approved lore |
 | **Miniature and hobby photos** | Relevant [Painting](../sons-of-sigismund/identity/paint-and-build.md), [Organization](../sons-of-sigismund/organization/index.md), [Fleet](../sons-of-sigismund/fleet/righteous-crusader.md) and [Battle records](../sons-of-sigismund/campaigns/index.md) | Photos and original diagrams as they're made; **no detached gallery** |
@@ -35,7 +35,7 @@ For all new topics, label **Established**, **Working**, **Open / Placeholder**, 
 
 | Wiki subject | What we have already | Biggest remaining gap |
 |---|---|---|
-| [**1. Chapter Origins**](../sons-of-sigismund/history/founding.md) | Founder was a veteran Sword Brother; Armageddon relics, Imperial rally and Warboss duel; Helbrecht's private summons and commission; first muster | Founder name and upbringing; early mentors; exact Armageddon campaign, region, chronology and relic provenance |
+| [**1. Chapter Origins**](../sons-of-sigismund/history/founding.md) | Founder was a veteran Sword Brother; Armageddon relics, Imperial rally and Warboss duel; Helbrecht's private summons and commission; first muster | Thorne's upbringing, early mentors, local battle sites around Hive Infernus, chronology and relic provenance |
 | [**2.1 Command and ranks**](../sons-of-sigismund/organization/chain-of-command.md) | Marshal → Castellan; Chaplain and Champion's specialist offices; Household Sword Brethren; four-squad future chart | Identity of Castellan and actual appointment; precise delegation rules and what a Sword Brother commands in a squad |
 | [**2.2 Marshal's Household**](../sons-of-sigismund/organization/marshals-household.md) | Earlier six guard positions and other individual appointments retained for review; no fixed founding veteran total; personal and specialist offices distinguished | Names, relationships and duties of the guards, founding officers, duelist and reserve |
 | [**2.3 Crusading Squads**](../sons-of-sigismund/organization/crusading-squads/index.md) | **Four planned 20-Marine squads** (one Sword Brother + 19 Initiates and Neophytes each); **two founding attachments**, two future | Actual names, commanders, Initiate/Neophyte split, active membership and equipment; transition from the First Squad's two founding veterans |
@@ -46,7 +46,7 @@ For all new topics, label **Established**, **Working**, **Open / Placeholder**, 
 | [**3. Combat doctrine**](../sons-of-sigismund/doctrine/index.md) | Relic recovery and defense; coordinated small-scale fighting; Marshal leads personally | Repeatable battle methods, deployment approach, specialist support, relic extraction and evacuation procedures |
 | [**4. Beliefs and traditions**](../sons-of-sigismund/traditions/index.md) | Trial of Swords and approved Litany of the Blade; distinction among oaths | Daily prayers, trial ceremony specifics, discipline and redemption, relationship with ordinary humans |
 | [**5. Character dossiers**](../sons-of-sigismund/characters/command-household.md) | Founding Marshal's temperament and key relationships outlined | Names, personalities, rivalries, sponsors and meaningful biographies of all principal characters |
-| [**6. Relics and reliquary**](../sons-of-sigismund/relics/index.md) | Founding sword and standard; sacred custodianship as a defining mission | Relic names, discoverers/bearers, provenance, cataloguing rites and custody chain |
+| [**6. Relics and reliquary**](../sons-of-sigismund/relics/index.md) | Founding sword and standard; sacred custodianship as a defining mission | Absolution and the Last Testament named; provenance, former bearers, cataloguing rites and custody chain |
 | [**7. Fleet and fortress-monastery**](../sons-of-sigismund/fleet/righteous-crusader.md) | *The Righteous Crusader* assigned as an existing strike cruiser; extensive **provisional** internal layout | Actual shipmaster, crew and launch complement, finalized capacity and daily operations |
 | **8. Allies and external relations** | Armageddon cooperation with Imperial mortal forces, continued Black Templars affiliation | Specific ties with Imperial Guard, Ecclesiarchy, Mechanicus, Inquisition and any chosen named allies |
 | [**9. Campaigns and battle records**](../sons-of-sigismund/campaigns/index.md) | Separates pre-commission lore from recorded post-founding battles | **First tabletop battle has not occurred**; later results, outcomes and casualties must be recorded, never invented |
@@ -80,7 +80,7 @@ The **organization chart is sufficiently designed**. We should now answer the qu
 
 **Painting:** convert the agreed grimdark black look into a testable painting recipe, then photograph representative Neophyte, Initiate, Sword Brother and Household character miniatures. **Actual photo plates** will be more useful than repeated prose.
 
-**Relics:** name the founding sword and standard, establish their provenance and historical bearers, and record who safeguards them aboard *The Righteous Crusader*.
+**Relics:** develop the histories and former bearers of Absolution and the Last Testament, and record who safeguards them aboard *The Righteous Crusader*.
 
 ## Fourth priority — Operational depth and outside relationships
 

@@ -14,7 +14,7 @@ Armageddon is the first theater associated with the Sons of Sigismund. Its impor
 |---|---|
 | **Campaign title** | Armageddon |
 | **Campaign record ID** | SS-C001 |
-| **War zone** | Armageddon theater; precise region open |
+| **War zone** | Armageddon theater; historical prologue around Hive Infernus; future tabletop battle sites open |
 | **Players / armies** | Not recorded for post-founding games |
 | **Rules edition / mission pack** | To be filled from actual games |
 | **Start and end dates** | Not established |
@@ -27,9 +27,9 @@ Armageddon is the first theater associated with the Sons of Sigismund. Its impor
 
 ## I. Historical prologue — before the founding
 
-The future Marshal was a **Black Templars Sword Brother**, not yet the leader of the Sons of Sigismund. During fighting in the Armageddon theater he recovered an ancient sword and standard, inspired Imperial defenders, publicly defeated an original regional Ork Warboss, and helped enable a sustained **regional Imperial victory**.
+Aldric Thorne was a **Black Templars Sword Brother**, not yet the leader of the Sons of Sigismund. During fighting around Hive Infernus he recovered the sword Absolution and the standard the Last Testament, inspired Imperial defenders, publicly defeated an original regional Ork Warboss, and helped enable a sustained **regional Imperial victory**.
 
-That is established **founding backstory**, not a match in this campaign's scored ledger. Its exact place, dates and individual engagements remain to be developed, and no tabletop points, player opponents or win records may be inferred from the narrative.
+That is established **founding backstory**, not a match in this campaign's scored ledger. Its precise local battle sites, dates and individual engagements remain to be developed, and no tabletop points, player opponents or win records may be inferred from the narrative.
 
 [Read the full founding history →](../history/founding.md)
 

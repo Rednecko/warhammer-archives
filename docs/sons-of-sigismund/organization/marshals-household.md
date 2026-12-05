@@ -10,7 +10,7 @@ The **Marshal's Household** is the small command and personal retinue at the cen
 
 | Appointment | Established presence | Name / bearer | Notes |
 |---|---|---|---|
-| **Marshal** | 1 | *To be named* | Founded the household after his pre-commission Armageddon campaign; carries the recovered sword |
+| **Marshal** | 1 | [Aldric Thorne](../characters/founding-marshal.md) | Founded the household after the Hive Infernus campaign; carries Absolution |
 | **Castellan** | **Role agreed; bearer open** | *Not yet named* | Second-in-command in the planned hierarchy; not retroactively added to founding muster |
 | **Emperor's Champion** | 1 | *To be named* | Special sacred combat calling; not an ordinary deputy or the designated household duelist |
 | **Founding Chaplain** | 1 | *To be named* | Spiritual authority and rites; possible future High Chaplain profile remains under review |
@@ -35,7 +35,7 @@ These are **roster placeholders, not ranks or official heraldic identifiers**. A
 
 The household also benefits from the services of the **designated Sword Brother duelist**, whose individual history and appointment remain to be developed, **not a seventh honor guard and not a second Emperor's Champion**. His command reporting and daily assignment are still open.
 
-The founding **battle standard** is intended for a **Crusader Ancient** in the miniature collection; the specific bearer, his place on the active roster, and any assignment to the Household or a Crusading Squad are **not yet established**.
+The founding battle standard, **the Last Testament**, is carried by [Brother-Ancient Oswin Hale](../characters/sword-brethren.md), one of approximately five original companions who remain with Thorne. His exact roster assignment remains open.
 
 **Techmarines, Apothecaries, forge staff, relic archivists, shipmaster and serfs** support the order and its flagship, but none should be counted as an additional founding officer without a deliberate decision. The **Castellan** is the agreed second-in-command position in the household hierarchy, but his name, individual identity and historical appointment remain undecided. The **four eventual Crusading Squads** each have a target of one Household Sword Brother serving among a total of 20 Marines. This is an assignment of existing Household veterans, not independent membership in four separate veteran formations.
 

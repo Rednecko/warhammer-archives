@@ -22,8 +22,9 @@ The wiki is a living narrative. Status labels prevent old drafts, proposed figur
 - The order's flagship is the strike cruiser ***The Righteous Crusader***, functioning as mobile fortress-monastery and reliquary.
 - **Ship classification remains Adeptus Astartes strike cruiser (cruiser class)**: the hull was assigned and refitted, not built new; exterior shape, exact variant, dimensions, engines and weaponry remain open.
 - **The bulk of the hull-maintenance and engine-room mortal crew** live on one principal Mortal Crew Deck beneath the hangar; **specialized command/VIP staff, flight/Thunderhawk/Tech-priest support, and a rear-hangar PDF-style security contingent have separate smaller quarters near their workplaces**. Utility corridors and engineering compartments remain distributed. This refines—not eliminates—the original central crew deck idea.
+- Founding Marshal **Aldric Thorne**, formerly Sword Brother; **Brother-Ancient Oswin Hale**, standard-bearer; relic sword **Absolution**; sacred standard **the Last Testament**; defining campaign in the territories around **Hive Infernus**, Armageddon Secundus. Approximately five original Sword Brethren companions, including Hale, remain with Thorne at the founding; others return to their previous Black Templars forces.
 - Founding veterans include surviving Armageddon companions and other brothers appointed or transferred at the commission. Highlight individual characters in the origins narrative rather than a fixed group of ten; the total founding veteran strength is open. Earlier six guard positions, two First Squad veterans, duelist and reserve are separate organizational details for review, not a closed roster.
-- Miniature references (December 5): the Marshal has a bionic pistol-bearing arm, a sword and cape; the intended standard-bearer has an eagle-and-bones reliquary standard, keys and veteran yellow. Names, exact weapon type, injury circumstances, relic provenance and the bearer’s history remain open.
+- Miniature references (December 5): the Marshal has a bionic pistol-bearing arm, a sword and cape; the intended standard-bearer has an eagle-and-bones reliquary standard, keys and veteran yellow. Exact weapon type, injury circumstances, relic provenance and the bearer’s history remain open.
 - Original founding command includes a **Marshal, Emperor's Champion and Chaplain**; two attached Crusader Squads are **not yet permanently sworn**.
 - Permanent membership comes from an **Oath of Allegiance**, distinguished from the **Trial of Swords** and relic-specific custodianship vows.
 - Sword Brethren gain an **optional, permanent yellow-heraldry privilege** through their earned standing.
@@ -75,9 +76,9 @@ The wiki is a living narrative. Status labels prevent old drafts, proposed figur
 
 | Area | Pending decisions |
 |---|---|
-| Founder | Name, final biography, how he responds to failure |
+| Founder | Final biography, bionic arm injury, how he responds to failure |
 | Command | Champion, Chaplain, Castellan and Sword Brethren names; how the First Squad's historical two-veteran attachment evolves into the eventual one-per-squad model |
-| Founding | Date, Armageddon sector, regional Warboss and relic provenance |
+| Founding | Date, exact local battle sites around Hive Infernus, regional Warboss and relic provenance |
 | Heraldry | Formal motto, warcry, final full insignia chart |
 | Membership | Precise allegiance and relic-oath wording |
 | Fleet | Literal deck dimensions, named Shipmaster and Navigator, bridge officers and guard posts, final visual plan, ship complement and operating procedures |

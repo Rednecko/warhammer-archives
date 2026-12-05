@@ -1,16 +1,16 @@
-# 2.1.1 Founding Marshal — Biography
+# 2.1.1 Marshal Aldric Thorne — Biography
 
 <div class="archive-page-label">Persona · Commander of the household</div>
 
-<span class="archive-status">Character direction established</span> <span class="archive-status open">Name & final biography pending</span>
+<span class="archive-status">Character direction established</span> <span class="archive-status open">Final biography pending</span>
 
 | Attribute | Working profile |
 |---|---|
-| **Name** | Not yet chosen |
+| **Name** | Aldric Thorne |
 | **Previous rank** | Veteran Black Templars Sword Brother |
 | **Current office** | Founding Marshal, Sons of Sigismund |
 | **Primary fighting role** | Frontline sword-bearing commander |
-| **Signature artifact** | Founding relic sword; name and provenance open |
+| **Signature artifact** | **Absolution**; provenance open |
 | **Model reference** | Caped commander on rubble, sword striking an Ork, bionic arm holding a pistol; exact pistol type open |
 | **Bionic arm** | Injury during the Armageddon campaign is a proposed origin; circumstances and timing pending |
 | **Disposition** | Severe traditionalist, reserved until a decisive moment |
@@ -28,13 +28,13 @@ This does not make him a copy of Sigismund. His distinguishing quality is the wa
 
 In ordinary life he is measured, disciplined and sparing with words. But when the line falters and an exceptional appeal is required, his speech can become **explosive, commanding and deeply compelling**. This is not constant theatricality; it matters because those moments are rare.
 
-His pre-commission campaign on Armageddon demonstrates how his example and the efforts of his Initiates and allied defenders can change the course of a local war without taking credit away from those who fight it.
+His pre-commission campaign around Hive Infernus on Armageddon demonstrates how his example and the efforts of his Initiates and allied defenders can change the course of a local war without taking credit away from those who fight it.
 
 ## The brother before the title
 
 He is not a distant commander overseeing a thousand scattered Astartes. The early Sons of Sigismund are tightly concentrated and often commit to several small, related engagements in a limited theater. He repeatedly fights alongside the same core of Sword Brethren, Initiates and attached crusaders.
 
-His six personal honor guards combine longtime companions and veterans appointed at the new commission. The relationship between them is central to the household's character, although individual biographies have not yet been written.
+Approximately five of his original Sword Brethren companions, including Oswin Hale, remain with him at the founding; the others return to their former Black Templars forces. His personal honor guard positions and later appointments remain separate roster decisions. The relationship between them is central to the household's character, although individual biographies have not yet been written.
 
 ## A humility Helbrecht recognized
 

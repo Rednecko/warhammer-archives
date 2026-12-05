@@ -7,7 +7,7 @@
 
 <a id="the-sons-of-sigismund"></a>
 
-The **Sons of Sigismund** are a **crusading household of the [Black Templars](https://wh40k.lexicanum.com/wiki/Black_Templars)**, founded by a veteran Sword Brother elevated to Marshal by High Marshal Helbrecht after his service on Armageddon. They prosecute the Eternal Crusade and are charged with recovering, authenticating and safeguarding the relics, records and memories of Imperial sacrifice. They remain part of their parent Chapter, not a separate successor Chapter.
+The **Sons of Sigismund** are a **crusading household of the [Black Templars](https://wh40k.lexicanum.com/wiki/Black_Templars)**, founded by **Aldric Thorne**, a veteran Sword Brother elevated to Marshal by High Marshal Helbrecht after his service on Armageddon. They prosecute the Eternal Crusade and are charged with recovering, authenticating and safeguarding the relics, records and memories of Imperial sacrifice. They remain part of their parent Chapter, not a separate successor Chapter.
 
 <aside class="codex-infobox" aria-label="Sons of Sigismund quick facts">
   <div class="codex-infobox__heading">Sons of Sigismund</div>
@@ -21,7 +21,7 @@ The **Sons of Sigismund** are a **crusading household of the [Black Templars](ht
     <div><dt>Lineage</dt><dd><a href="https://wh40k.lexicanum.com/wiki/Imperial_Fists">Imperial Fists</a> · Rogal Dorn</dd></div>
     <div><dt>Classification</dt><dd>Crusading household, not a separate Chapter</dd></div>
     <div><dt>Commission</dt><dd><a href="history/founding/">Helbrecht's commission following Armageddon</a></dd></div>
-    <div><dt>Marshal</dt><dd><a href="characters/founding-marshal/">Name pending</a></dd></div>
+    <div><dt>Marshal</dt><dd><a href="characters/founding-marshal/">Aldric Thorne</a></dd></div>
     <div><dt>Castellan</dt><dd><a href="organization/chain-of-command/">Position established; bearer pending</a></dd></div>
     <div><dt>Homeworld</dt><dd>None · fleet-based</dd></div>
     <div><dt>Flagship</dt><dd><a href="fleet/righteous-crusader/"><em>The Righteous Crusader</em> · strike cruiser</a></dd></div>
@@ -52,7 +52,7 @@ The household is young. Surviving Armageddon companions, transferred veterans an
 
 ### Founding and history
 
-The future Marshal recovered a sword and ancient standard on Armageddon and helped rally Imperial defenders. His eventual defeat of a regional Ork Warboss enabled a wider Imperial counteroffensive. Helbrecht subsequently summoned and commissioned him to lead the new household. The precise date, sector, relic provenance and the Marshal's name remain undecided.
+Aldric Thorne recovered the sword **Absolution** and the ancient standard **the Last Testament** during fighting around Hive Infernus on Armageddon and helped rally Imperial defenders. His eventual defeat of a regional Ork Warboss enabled a wider Imperial counteroffensive. Helbrecht subsequently summoned and commissioned him to lead the new household. The precise date, local battle sites and relic provenance remain undecided.
 
 *Main article: [Founding & Origins](history/founding.md).*
 
@@ -76,7 +76,7 @@ Grimdark black armor, neutral gray volume highlights, white pauldrons and hard-w
 
 ## 2. Crusade Muster & Command {#crusade-muster-and-command}
 
-The Marshal commands a compact household rather than a Chapter-sized force. A Castellan is the agreed deputy office; its bearer and appointment date remain open. Sword Brethren include companions of the Marshal and other veterans assigned at the commission; their total founding strength is open. They remain members of the Marshal's Household even when assigned to the fighting squads.
+The Marshal commands a compact household rather than a Chapter-sized force. A Castellan is the agreed deputy office; its bearer and appointment date remain open. Approximately five of Thorne's original Sword Brethren companions remain with him at the commission, including Brother-Ancient Oswin Hale; the others return to their former Black Templars forces. Additional veteran appointments and total founding strength remain open. They remain members of the Marshal's Household even when assigned to the fighting squads.
 
 The First and Second Crusading Squads are the founding attachments. The Third and Fourth are planned future formations. The intended establishment is one Household Sword Brother and nineteen Initiates or Neophytes in each twenty-warrior squad, with specialists shared across the household.
 
@@ -98,7 +98,7 @@ The ship's architectural dossiers and its long-form everyday-life narrative are 
 
 ## 4. Sacred Relics & Reliquary {#sacred-relics-and-reliquary}
 
-The household's founding relics are the recovered sword carried by the Marshal and the ancient battle standard that rallied the defenders of Armageddon. Their names and exact histories remain open. Their value is historical and devotional; extraordinary powers have not been established. A separate Oath of Custodianship has been proposed for entrusted artifacts.
+The household's founding relics are **Absolution**, carried by Marshal Aldric Thorne, and **the Last Testament**, the ancient battle standard borne by Brother-Ancient Oswin Hale. Their exact histories remain open. Their value is historical and devotional; extraordinary powers have not been established. A separate Oath of Custodianship has been proposed for entrusted artifacts.
 
 *Main articles: [Relic Catalogue](relics/index.md) · [Custodianship & Records](relics/custodianship.md).*
 

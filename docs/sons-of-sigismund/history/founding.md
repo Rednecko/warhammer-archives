@@ -2,9 +2,9 @@
 
 <div class="archive-page-label">Sons of Sigismund · From Sword Brother to founding Marshal</div>
 
-<span class="archive-status">Founding scaffold established</span> <span class="archive-status open">Names, personal origins and dates pending</span>
+<span class="archive-status">Founding scaffold established</span> <span class="archive-status open">Personal origins, relic provenance and dates pending</span>
 
-The Sons of Sigismund were not created through a numbered Founding of Space Marine Chapters. They are a **newly commissioned crusading household within the Black Templars**, created by High Marshal Helbrecht after the extraordinary conduct of a veteran Sword Brother during the defense of Armageddon.
+The Sons of Sigismund were not created through a numbered Founding of Space Marine Chapters. They are a **newly commissioned crusading household within the Black Templars**, created by High Marshal Helbrecht after the extraordinary conduct of veteran Sword Brother **Aldric Thorne** during the fighting around Hive Infernus on Armageddon.
 
 **This article ends before the order's first post-founding deployment.** The Marshal's earlier battles belong to his personal history; the Sons of Sigismund have not yet fought a recorded battle under their new name.
 
@@ -27,7 +27,7 @@ The Sons of Sigismund were not created through a numbered Founding of Space Mari
 
 ## 1.1 The Sword Brother — Before Armageddon {#the-sword-brother-before-armageddon}
 
-Long before the Sons of Sigismund existed, their future Marshal served the **Black Templars** as a veteran **Sword Brother**. By the time of the Armageddon campaign, he was a distinguished warrior of long service: a master swordsman, capable strategist, respected mentor and experienced frontline leader.
+Long before the Sons of Sigismund existed, **Aldric Thorne** served the **Black Templars** as a veteran **Sword Brother**. By the time of the Armageddon campaign, he was a distinguished warrior of long service: a master swordsman, capable strategist, respected mentor and experienced frontline leader.
 
 His personality is profoundly shaped by **Sigismund's example**. He is a severe traditionalist whose faith, discipline, sworn duty and martial standards are evident in both life and battle. His command does not depend upon distance or ceremony. He prefers to share hardship with the warriors under him, and he will later retain that habit as Marshal of a small, close-knit household.
 
@@ -35,19 +35,19 @@ Ordinarily reserved and measured in speech, he possesses an unusual ability to s
 
 **His actual upbringing still needs to be written.** His birth or recruitment world, early mentors, first crusading force, career as an Initiate, promotion into the Sword Brethren and the personal experiences that formed these convictions remain **open**. These are subjects for future development, not events to invent retroactively.
 
-The founding Sword Brother may already have several Initiates and Neophytes under his mentorship during the campaigns before his commission. The identities of the companions who first came with him to Armageddon have not been fixed.
+The founding Sword Brother may already have several Initiates and Neophytes under his mentorship during the campaigns before his commission. Several Sword Brethren fought alongside Thorne throughout the Armageddon campaign, including **Oswin Hale**, the future standard-bearer. The identities of the other companions remain open.
 
 ## 1.2 The Defining Armageddon Campaign {#the-defining-armageddon-campaign}
 
 ### 1.2.1 The weakening of the Imperial line {#the-weakening-of-the-imperial-line}
 
-The future Marshal fights on **Armageddon** while human defenses face a severe Ork offensive. Imperial trench networks, fortifications and local commanders are losing ground, and in some places the defenders' resolve is failing. The campaign is fought by many Imperial formations, not by a lone Astartes.
+Thorne fights in the industrial territories surrounding **Hive Infernus on Armageddon Secundus** while human defenses face a severe Ork offensive. Imperial trench networks, fortifications and local commanders are losing ground, and in some places the defenders' resolve is failing. The campaign is fought by many Imperial formations, not by a lone Astartes.
 
 ### 1.2.2 The sword and the standard {#the-sword-and-the-standard}
 
-At a desperate stage, the Sword Brother recovers **two historically significant relics**: an ancient battle standard and a relic sword. Their formal names, provenance and specific recovery circumstances remain open. Their importance is chiefly **historical and symbolic**; no extraordinary supernatural properties have been asserted.
+At a desperate stage, the Sword Brother recovers **two historically significant relics**: the ancient battle standard **the Last Testament** and the relic sword **Absolution**. Their provenance and specific recovery circumstances remain open. Their importance is chiefly **historical and symbolic**; no extraordinary supernatural properties have been asserted.
 
-He raises the standard and delivers a fierce exhortation that rallies an endangered Imperial position. **That is the beginning of the campaign's change, not an instantaneous victory.**
+He rallies the defenders around the standard and delivers a fierce exhortation that rallies an endangered Imperial position. **That is the beginning of the campaign's change, not an instantaneous victory.**
 
 ### 1.2.3 A message carried by many {#a-message-carried-by-many}
 
@@ -93,14 +93,14 @@ The recovered **sword and standard** become the first relics entrusted to the ne
 
 An existing Black Templars strike cruiser, ***The Righteous Crusader***, is assigned and refitted **in or near the Armageddon theater**. Its purpose is to serve as the household's **mobile fortress-monastery, fighting ship and reliquary**, with protected archives, artifact examination facilities, quarters and the logistics required for independent missions or support to other Black Templars forces. Its complete interior architecture belongs in the [separate flagship section](../fleet/righteous-crusader.md), not this origins history.
 
-The first muster brings together the Marshal's surviving companions from the Armageddon campaign and selected Black Templars transferred to his command. The formal **founding register** belongs here, at the moment the household is constituted—not in the later description of its rank structure.
+Approximately five of Thorne's original Sword Brethren companions, including Oswin Hale, remain with him at the commission. The other companions return to their previous Black Templars forces. The first muster also includes veterans appointed or transferred to his command; its total strength remains open. The formal **founding register** belongs here, at the moment the household is constituted—not in the later description of its rank structure.
 
 | Founding appointment or formation | Strength | Historical status at the commission |
 | --- | ---: | --- |
-| Founding Marshal | 1 | Former Sword Brother elevated by Helbrecht |
+| Founding Marshal | 1 | Aldric Thorne, former Sword Brother elevated by Helbrecht |
 | Emperor's Champion | 1 | Individual identity and investiture history open |
 | Founding Chaplain | 1 | Individual identity open |
-| Sword Brethren | **Open** | Surviving Armageddon companions and newly assigned veterans; individual histories determine the roster |
+| Sword Brethren | **Open** | Approximately five former companions remain, including Hale; additional appointed or transferred veterans are separate |
 | Attached Crusader Squads | **2 squads** | Initiates and Neophytes not yet permanently sworn |
 
 The founding veterans are not a fixed, named group of ten. The origins narrative will highlight particular Sword Brethren whose deeds and relationships matter, including the warrior associated with the recovered standard. Other brothers will enter the household through Helbrecht's appointments and transfers. Six personal guard positions, the First Squad's two-veteran assignment, the duelist and a later-squad reserve remain earlier individual organizational decisions to review on their own merits, not a closed founding roster. Their names and the final veteran strength remain open; see the [Sword Brethren character register](../characters/sword-brethren.md).
