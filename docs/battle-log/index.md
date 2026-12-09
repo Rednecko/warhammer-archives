@@ -27,9 +27,9 @@ The archive supports competitive games, casual matches, Crusade campaign games a
 ## How the records fit together
 
 <div class="archive-grid two">
-  <a class="archive-card" href="armageddon/"><span class="card-index">9.2 · Campaign dossier</span><span class="card-title">Armageddon</span><span class="card-copy">Only current campaign; pre-founding historical narrative kept separate from any future scored games.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="../workshop/battle-template/"><span class="card-index">9.3 · Tabletop tool</span><span class="card-title">Copy a battle record</span><span class="card-copy">Scorecard, battle-round breakdown, opponent and mission details, photos, factual recap and optional lore.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="../workshop/campaign-template/"><span class="card-index">9.4 · Reusable structure</span><span class="card-title">Copy a campaign dossier</span><span class="card-copy">Campaign overview, linked battle index, standings, progress tracking and narrative continuity.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="armageddon/"><span class="card-index">Campaign dossier</span><span class="card-title">Armageddon</span><span class="card-copy">Only current campaign; pre-founding historical narrative kept separate from any future scored games.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="../workshop/battle-template/"><span class="card-index">Tabletop tool</span><span class="card-title">Copy a battle record</span><span class="card-copy">Scorecard, battle-round breakdown, opponent and mission details, photos, factual recap and optional lore.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="../workshop/campaign-template/"><span class="card-index">Reusable structure</span><span class="card-title">Copy a campaign dossier</span><span class="card-copy">Campaign overview, linked battle index, standings, progress tracking and narrative continuity.</span><span class="card-arrow">↗</span></a>
   <a class="archive-card" href="../workshop/continuity/"><span class="card-index">Continuity</span><span class="card-title">Established versus proposed</span><span class="card-copy">Keep real played results apart from the founding Marshal's earlier fictional history.</span><span class="card-arrow">↗</span></a>
 </div>
 
@@ -48,6 +48,6 @@ Once a game is documented, add **one new row**, linking to that game’s individ
 - **No retrospective victories.** The founding Sword Brother's Armageddon campaign is established backstory, **not** a Sons of Sigismund tabletop result or earned score.
 - **No automatic deaths or relics.** Destroyed units on the tabletop do not force permanent lore casualties, promotions, relic acquisitions, or ship damage. Campaign-system consequences count as game facts only when actually assigned under the rules played.
 - **Separate fictional continuity.** Only approved narrative consequences join official household lore; optional dramatic passages remain labeled **narrative interpretation**.
-- **Reusable beyond this household.** Another player may copy the [campaign](../workshop/campaign-template.md) and [battle](../workshop/battle-template.md) templates, change names and IDs, and maintain the same factual-versus-fluff distinction for any Chapter or army.
+- **Reusable beyond this Crusade.** Another player may copy the [campaign](../workshop/campaign-template.md) and [battle](../workshop/battle-template.md) templates, change names and IDs, and maintain the same factual-versus-fluff distinction for any Chapter or army.
 
 [Armageddon campaign →](armageddon.md) · [Battle template →](../workshop/battle-template.md) · [Campaign template →](../workshop/campaign-template.md) · [Founding history →](../sons-of-sigismund/history/founding.md)

@@ -11,7 +11,7 @@ Copy the following into an article and change only the data, links and image. Th
 ```html
 <aside class="codex-infobox" aria-label="[ARMY NAME] quick facts">
   <div class="codex-infobox__heading">[ARMY NAME]</div>
-  <div class="codex-infobox__subheading">[Space Marine Chapter / crusading household / other]</div>
+  <div class="codex-infobox__subheading">[Space Marine Chapter / Crusade / other]</div>
   <div class="codex-infobox__emblem">
     <img src="[RELATIVE PATH TO APPROVED EMBLEM]"
          alt="[accurate description of emblem]">
@@ -44,7 +44,7 @@ Copy the following into an article and change only the data, links and image. Th
 ## Rules for accurate and reusable panels
 
 - **Only put established facts in the panel.** If a Marshal, motto, warcry, founding date, strength or exact insignia is undecided, write **Name pending**, **Not established**, or **Strength not finalized**.
-- **Choose correct organization labels.** The Sons of Sigismund are a **Black Templars crusading household** under Helbrecht, **not** an independent successor Chapter. Other armies may omit irrelevant fields or add army-specific ones.
+- **Choose correct organization labels.** The Sons of Sigismund are a **Black Templars Crusade** under Helbrecht, **not** an independent successor Chapter. Other armies may omit irrelevant fields or add army-specific ones.
 - **Use a real article link** for the commander, flagship, heraldry, doctrine, campaign and roster. A placeholder label can link to an existing unfinished dossier, but not to an invented article URL.
 - **Use only approved images.** The site's current stylized sigil is *editorial decoration*, **not** yet the finalized Sons of Sigismund Chapter badge. Replace the image path when an approved insignia exists.
 - **Separate lore from real tabletop results.** Do not let founding story victories inflate the scored battle archive or an unplayed force's campaign honors.

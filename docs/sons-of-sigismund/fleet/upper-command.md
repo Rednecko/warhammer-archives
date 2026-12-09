@@ -1,6 +1,6 @@
 # Upper Command & Bridge
 
-The **bridge complex** is the highest command region in our walkthrough, set **high and forward in the armored command superstructure** of *The Righteous Crusader*, above or forward of the Sanctum of Sigismund. Its upper command dais can be **throne-like and imposing**, but this is still a functioning voidship bridge, not a ceremonial room detached from operations. Here, under the authority of the Marshal, the human **Shipmaster**, his bridge officers, servitors and specialist crew keep a vast warship moving, receiving intelligence, communicating, and coordinating its weapons and flight operations.
+The **bridge complex** is the highest command region in our walkthrough, set **high and forward in the armored command superstructure** of the *Righteous Crusader*, above or forward of the Sanctum of Sigismund. Its upper command dais can be **throne-like and imposing**, but this is still a functioning voidship bridge, not a ceremonial room detached from operations. Here, under the authority of the Marshal, the human **Shipmaster**, his bridge officers, servitors and specialist crew keep a vast warship moving, receiving intelligence, communicating, and coordinating its weapons and flight operations.
 
 The working plan does not claim that all bridge functions fit on one literal floor. This article follows the **upper command region** as a coherent destination. The precise bridge geometry, deck designation, officer names and complete personnel are **unconfirmed**.
 
@@ -38,13 +38,13 @@ The **Grand Strategium is not the bridge**. The Strategium is where Astartes com
 
 ## A command emergency — walkthrough {#3115-a-command-emergency-walkthrough}
 
-The watch receives reports and maintains immediate control of the ship. The Marshal, already working in the **Grand Strategium**, reviews the hololithic picture and may descend toward the Reclusiam to address the brotherhood, pass through the guarded arch into the Inner Sanctum, or take the **dedicated lift upward** into the bridge command complex. Meanwhile the Shipmaster's ordinary crew continues to enter by their own approaches; the cruiser never depends on the assembled Space Marines to perform basic navigation.
+The watch receives reports and maintains immediate control of the ship. The Marshal, already working in the **Grand Strategium**, reviews the hololithic picture and may descend toward the Reclusiam to address the Crusade, pass through the guarded arch into the Inner Sanctum, or take the **dedicated lift upward** into the bridge command complex. Meanwhile the Shipmaster's ordinary crew continues to enter by their own approaches; the cruiser never depends on the assembled Space Marines to perform basic navigation.
 
 ## Command-side mortal support and guard accommodation {#3116-command-side-mortal-support-and-guard-accommodation}
 
 Besides the main bridge stations, the controlled **port and starboard command/VIP approach corridors** support **small duty rooms or secured living quarters** for officers, command administrators, guests' attendants, assigned bridge security and VIP protection staff. These are the people who must work near the **Shipmaster's bridge or diplomatic guest wings**, not the hangar maintenance complement and not the deep engineering ratings.
 
-**Security personnel are a working category, not an automatically established Adeptus Arbites force.** The final title, formal authority, unit count and relationship to the larger hangar-deck PDF-style security contingent remain to be decided.
+**Security personnel are a working category, not an automatically established Adeptus Arbites force.** The final title, formal authority, unit count and relationship to the larger hangar-deck shipboard security contingent remain to be decided.
 
 **Connections:** Command-side duty accommodation ↔ secured VIP-wing circulation and normal bridge approaches. The separate Astartes command lift from the Grand Strategium is **not** their unrestricted route, and these rooms **do not** open into the Inner Sanctum.
 
@@ -53,8 +53,5 @@ Besides the main bridge stations, the controlled **port and starboard command/VI
 **Personnel still to name:** the Shipmaster, the Navigator, the senior mortal bridge officers and any permanent command guard assignments. No character name has been filled in just to occupy a post.
 
 **Floor-plan and illustration notes:** raised Marshal's command dais/seat, Shipmaster's station, orbit-facing panoramic armored viewport, large but functional combat holodisplay, banks of crew consoles, small on-duty guard positions, separate port/starboard guest-command approaches, and guarded direct Astartes lift down to the Strategium. These are **working visual choices**, not precise engineering measurements or newly commissioned personnel.
-
-!!! note "Still open"
-    The bridge's final dimensions and geometry, literal deck number, named crew, watch organization, Navigator-suite plan, direct lift landing, exact window arrangement, weapons stations and crew numbers are not yet ratified. The **25–40** figure above is a draft planning estimate.
 
 [Return to ship overview →](righteous-crusader.md) · [Continue downward: Sanctum of Sigismund →](sanctum.md) · [Movement and security →](operational-routes.md)

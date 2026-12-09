@@ -1,6 +1,6 @@
-# Fourth Crusading Squad
+# Third Crusading Squad
 
-The **Fourth Crusading Squad** is a **reserved place in the Sons of Sigismund's long-term four-squad structure**. It was **not** among the two attached Black Templars Crusader Squads present at the founding. Neither personnel nor battles have been invented for it.
+The **Third Crusading Squad** is a **reserved place in the Sons of Sigismund's long-term four-squad structure**. It was **not** among the two attached Black Templars Crusader Squads present at the founding. Neither personnel nor battles have been invented for it.
 
 ## Intended 20-Marine roster
 
@@ -28,4 +28,4 @@ This is the **future home for the actual people in this squad**, not just the sq
 
 The personal squad name, individual brother names, exact Initiate-to-Neophyte proportions, battlefield duties and future campaign history will be recorded only as they are established. There is **no founding roster and no post-founding battle history** for this squad.
 
-[All Crusading Squads →](index.md) · [Third Crusading Squad →](third.md) · [Organization Chart →](../chain-of-command.md)
+[All Crusading Squads →](../sons-of-sigismund/organization/crusading-squads/index.md) · [Fourth Crusading Squad →](fourth-squad-plan.md) · [Organization Chart →](../sons-of-sigismund/organization/crusading-squads/../chain-of-command.md)

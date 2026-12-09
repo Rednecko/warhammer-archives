@@ -1,6 +1,6 @@
 # Founding & Origins
 
-The **Sons of Sigismund** are a crusading household of the Black Templars, established by High Marshal Helbrecht following the deeds of [Aldric Thorne](../characters/founding-marshal.md) on Armageddon. Their charge is to prosecute the Eternal Crusade, safeguard the relics and histories of Imperial sacrifice, and carry the memory of the faithful into battle.
+The Templar Reclamation is a Black Templars Crusade established by High Marshal Helbrecht following the deeds of [Aldric Thorne](../characters/founding-marshal.md) on Armageddon. Its warriors call themselves the Sons of Sigismund. Their charge is to carry the Eternal Crusade wherever Helbrecht sends them and reclaim holy relics to raise on the battlefield.
 
 Their history begins long before Thorne received his commission as Marshal.
 
@@ -50,13 +50,13 @@ Among the dead, Thorne discovered the remains of a Chaplain and recovered an anc
 
 The weapon was Absolution, once borne by the Chaplain during the suppression of an Imperial rebellion. His crozius had represented his spiritual authority; his sword had delivered judgment upon those who betrayed their oaths to the Emperor.
 
-Absolution was returned to the Chapter, where its authenticity was established. Custody of the weapon passed to Voss, who carried it through years of subsequent service.
+Absolution was returned to the Chapter, where it was examined and entrusted to Voss, who carried it through years of subsequent service.
 
 ### The sword and its new bearer
 
-When Thorne earned elevation to the Sword Brethren, Voss entrusted Absolution to his former apprentice. The blade was not simply a reward for martial achievement. It represented the responsibility of preserving the traditions of the Chapter and carrying them forward through deeds worthy of remembrance.
+When Thorne earned elevation to the Sword Brethren, Voss entrusted Absolution to his former apprentice. The blade was not simply a reward for martial achievement. It represented the responsibility of upholding the Emperor’s judgment through deeds worthy of Sigismund.
 
-Thorne bore the sword as a custodian rather than an owner. Its recovery had taught him that the histories of the fallen could be lost, and that their preservation was itself a service to the Emperor.
+Thorne bore the sword as a sacred burden. Its recovery had taught him that a relic was worth more in a faithful warrior’s hand than buried beneath the ruins of a forgotten fortress.
 
 By the time the Black Templars committed their forces to Armageddon, Thorne had become an accomplished swordsman, a capable strategist and a mentor to younger warriors.
 
@@ -72,7 +72,7 @@ The Ork offensive had overwhelmed successive Imperial positions. Exhausted Guard
 
 Thorne fought at the forefront, accompanied by Hale, Mercer, Locke and other brothers. Arthur Voss, by then a Sword Brother in his own right, led another contingent of Initiates, Neophytes and fellow veterans elsewhere in the campaign.
 
-During the fighting, Thorne lost an arm. He continued fighting one-handed with Absolution until a battlefield medicae reached his position. Breaking away from the fighting for only five to ten minutes, he received an emergency bionic replacement and immediately returned to the battle.
+During the fighting, Thorne lost an arm. He continued fighting one-handed with Absolution until a battlefield medicae reached his position. Within minutes he was back in the line, a crude augmetic in place of the lost arm.
 
 The Imperial defenders had witnessed an Astartes suffer a devastating injury and return to stand beside them. Yet courage alone could not reverse the deterioration of the entire front.
 
@@ -80,13 +80,13 @@ The Imperial defenders had witnessed an Astartes suffer a devastating injury and
 
 In a sanctuary near Infernus lay the skeletal remains of a Black Templars Sword Brother who had died centuries earlier defending the region alongside Imperial Guardsmen. His sacrifice had bought time for civilians to escape, and his bones had been preserved within a sacred sarcophagus.
 
-Recognizing that the defenders needed a tangible reminder of what their predecessors had endured, Thorne returned to the sanctuary. He retrieved the remains and personally mounted them upon a metallic Aquila standard.
+Recognizing that the defenders needed a tangible reminder of what their predecessors had endured, Thorne returned to the sanctuary. He retrieved the remains and personally mounted them upon a metallic Aquila standard. While Thorne lifted the fallen Sword Brother’s bones from the sarcophagus, Roland Mercer took what had been laid with them: the ancient warrior’s tabard, worn down to a ragged strip, and the small rood that still hung at its collar. No priest objected. There was no one left in the sanctuary to object.
 
 He carried the newly assembled relic back into battle and raised it before the Imperial soldiers. With a force of conviction rarely heard from the normally reserved Sword Brother, he called upon the defenders to remember those who had given their lives upon this same ground.
 
 The fallen warrior would stand in defense of Infernus once more.
 
-The standard became known as the Last Testament. Thorne subsequently entrusted it to Oswin Hale, whose duty was to carry it into the fighting and preserve it for those who would come after them.
+The standard became known as the Last Testament. Thorne subsequently entrusted it to Oswin Hale, whose duty was to carry it into the fighting and raise it before the faithful. Mercer carried the tabard and rood into battle; together they would be named Covenant.
 
 ### A message carried by many {#a-message-carried-by-many}
 
@@ -116,9 +116,9 @@ Armageddon remained at war.
 
 Victory had come at a price. Among the fallen was Edmund Locke, who succumbed to wounds sustained during the counteroffensive. His loss was felt by the brothers who had fought beside him long before their arrival on Armageddon.
 
-The survivors gathered their dead and remembered the Imperial soldiers whose names might otherwise have vanished into the records of a distant war.
+The survivors gathered their dead and honored the brothers who had fallen.
 
-The events of Infernus had given Thorne a deeper understanding of the lesson he had learned through Absolution: the duty owed to the dead did not end when their battles were over.
+The events of Infernus had given Thorne a deeper understanding of the lesson he had learned through Absolution: a holy relic could stiffen the resolve of an entire Imperial line.
 
 ### The commission {#the-founding-writ-and-public-commission}
 
@@ -128,33 +128,32 @@ Reports of the campaign reached High Marshal Helbrecht. When called before him, 
 
 Recognizing the Sword Brother's qualities as a commander, mentor and warrior, Helbrecht offered him a Marshal's commission. Thorne had not sought it.
 
-At the subsequent ceremony, the Sons of Sigismund were established as a crusading household within the Black Templars. Their charge was to continue the Eternal Crusade while recovering and authenticating endangered relics, safeguarding sacred records and sites, and carrying the memory of the faithful into battle.
+At the subsequent ceremony, Helbrecht established the Templar Reclamation, charged with carrying the Eternal Crusade wherever he directed and reclaiming sacred relics from the enemies of the Emperor and those unworthy to hold them.
 
-Absolution and the Last Testament became the first relics entrusted to the new household.
+Three founding relics were formally Bound at the commission: [Absolution](../relics/absolution.md) to Thorne, [the Last Testament](../relics/last-testament.md) to Brother-Ancient Oswin Hale, and [Covenant](../relics/covenant.md) to Roland Mercer. The Infernus relics had come straight from battle; the formal intake practice was established afterwards.
 
 ### The first muster {#the-cruiser-and-first-muster}
 
 Oswin Hale and Roland Mercer remained beside Thorne at the founding. Other surviving companions returned to their former Black Templars formations or remained bound to separate crusading duties.
 
-The initial assembled force consisted of the Marshal, the two Sword Brethren, a Chapter Champion renowned for his swordsmanship, approximately ten Initiates and eight Neophytes. The Initiates and Neophytes were attached to the household, not yet permanently sworn. Further veterans and officers remained to be mustered; the precise distribution of the attached crusaders between formations was not yet recorded.
+The initial assembled force consisted of the Marshal, the two Sword Brethren, Garran Veyr, a Sword Brother renowned for his swordsmanship and appointed the first Blade-Elect, approximately ten Initiates and eight Neophytes. The Initiates and Neophytes were attached to the Crusade, not yet permanently sworn. The two Crusading Squads formed the initial fighting core.
 
-Hale retained custody of the Last Testament and became the household's Ancient.
+Hale became Brother-Ancient.
 
-### The Righteous Crusader {#the-righteous-crusader}
+### Righteous Crusader {#the-righteous-crusader}
 
-To serve the new household, an existing Adeptus Astartes strike cruiser, the Righteous Crusader, was assigned and refitted.
+To serve the new Crusade, an existing Adeptus Astartes strike cruiser was assigned and refitted. At its refit the hull was renamed the *Righteous Crusader*, in homage to Helbrecht’s flagship, the *Eternal Crusader*.
 
-Its halls would provide a home for the brotherhood, places of worship and remembrance, facilities for training and preparation, and secure repositories for the relics and histories they were charged to preserve.
+Its halls would provide a home for the Crusade, places of worship and remembrance, facilities for training and preparation, and a vault where sacred relics could await their next sworn bearer.
 
-It was to be more than a vessel of war. It would carry the household's traditions from one battlefield to the next and provide a place where the deeds of the faithful could be preserved long after their deaths.
+It was to be more than a vessel of war. It would carry the Crusade’s warriors and sacred relics from one battlefield to the next.
 
 <a id="before-the-first-deployment"></a>
 
 With their commission granted, their brothers assembled and their vessel prepared, the Sons of Sigismund stood ready to begin their own crusade.
 
-*Further reading: [The Marshal's Household](../organization/marshals-household.md) · [Crusade Muster & Command](../organization/index.md) · [The Righteous Crusader](../fleet/righteous-crusader.md).*
+*Further reading: [The Marshal's Household](../organization/marshals-household.md) · [Crusade Muster & Command](../organization/index.md) · [Righteous Crusader](../fleet/righteous-crusader.md).*
 
-!!! note "Editorial and historical boundary"
-    The four-chapter origins, Dunmere, Arthur Voss, Roland Mercer, Edmund Locke, Locke's death and Thorne's revised battlefield injury account form the approved starting history. The initial assembled muster is approximately 22 warriors; additional appointments and squad assignments remain open. The original Chaplain, the fallen warrior of the sanctuary, exact dates and local engagements remain unnamed or undecided. The Infernus victory preceded the household's commission; no post-founding battle has been recorded. See the [continuity register](../../workshop/continuity.md).
+
 
 *Setting references: [Black Templars](https://wh40k.lexicanum.com/wiki/Black_Templars) · [Neophytes](https://wh40k.lexicanum.com/wiki/Neophyte_(Black_Templars)). This household and its personal histories are original fan lore.*

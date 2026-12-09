@@ -1,6 +1,6 @@
 # Brotherhood Deck
 
-Descending below the sanctified command chambers, the order reaches its **inhabited heart**. This level is not another cathedral, but a lived-in complex of barracks, personal armories, shared meals, veteran residences, practical drills and access to the launch decks. It is where the Sons of Sigismund return from campaigns, maintain weapons, mentor Neophytes and study their own history. The principal **central corridor** serves the four mirrored Brotherhood complexes, two veteran wings and, at the far end, the **Great Brotherhood Hall**.
+Descending below the sanctified command chambers, the Crusade reaches its **inhabited heart**. This level is not another cathedral, but a lived-in complex of barracks, personal armories, shared meals, veteran residences, practical drills and access to the launch decks. It is where the Sons of Sigismund return from campaigns, maintain weapons, mentor Neophytes and study their own history. The principal **central corridor** serves the four mirrored Brotherhood complexes, two veteran wings and, at the far end, the **Great Brotherhood Hall**.
 
 This is one of the cruiser’s **widest planned regions**. At its outer flanks lie separate allied accommodation wings and aircraft servicing spaces. The great hangar also cuts vertically through the ship: two Thunderhawk positions, the Drop Pod embarkation galleries and the upper observation/control galleries sit at **Brotherhood Deck elevation**, while much of the deployment ground is **one working level lower**.
 

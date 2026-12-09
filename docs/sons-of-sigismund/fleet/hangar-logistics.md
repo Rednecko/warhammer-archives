@@ -68,7 +68,7 @@ Across the main industrial route is the **Techmarine's forge**, a substantial ve
 
 ## Relic reception, quarantine and examination {#3149-relic-reception-quarantine-and-examination}
 
-**Directly beside the forge**, with a separate secured approach from the cargo-reception side, is the relic-processing complex. A recovered item is **logged, isolated, authenticated and examined** before it may enter the order's collections. It comprises receiving/registration, examination rooms, quarantine areas, temporary secure storage and record-keeping. Dangerous or suspect artifacts remain contained.
+**Directly beside the forge**, with a separate secured approach from the cargo-reception side, is the relic-processing complex. A recovered item is **isolated and examined by the Chaplain and Techmarine** before it may enter the Crusade's collections. It comprises receiving/registration, examination rooms, quarantine areas, temporary secure storage and record-keeping. Dangerous or suspect artifacts remain contained.
 
 A **Chaplain** oversees spiritual purity and sacred significance; a **Techmarine or qualified specialist** evaluates mechanisms, materials and suspicious technology. A Chaplaincy/ecclesiastical liaison workroom is a working proposal beside these facilities, not a confirmed permanent staff complement.
 
@@ -94,19 +94,14 @@ Hangar-duty engineers, aircraft mechanics, servitor attendants, artificers and d
 
 ### Military police, guards and arriving personnel
 
-A small **shipboard defense / PDF-style security or military-police complement** operates checkpoints on the **main hangar, cargo and allied arrivals**, escorts authorized VIPs, receives or supervises newly arrived Guard and support personnel, and maintains good order within the ship's visiting military areas. They have **their own barracks, guardroom, briefing and arms facilities** in this same precinct, distinct from the aircraft workers' duty spaces. Arrival, inspection, staging, and transit for incoming Guardsmen may connect to the broad hangar without making the precinct a permanent Allied Regiment barracks.
+A small **shipboard defense / security or military-police complement** operates checkpoints on the **main hangar, cargo and allied arrivals**, escorts authorized VIPs, receives or supervises newly arrived Guard and support personnel, and maintains good order within the ship's visiting military areas. They have **their own barracks, guardroom, briefing and arms facilities** in this same precinct, distinct from the aircraft workers' duty spaces. Arrival, inspection, staging, and transit for incoming Guardsmen may connect to the broad hangar without making the precinct a permanent Allied Regiment barracks.
 
 **Connections:** Rear hangar security rooms ↔ guarded hangar peripheral corridors ↔ arrival checkpoints / visiting Guardsmen staging ↔ authorized VIP and allied lifts. No unrestricted route to the Marshal's Inner Sanctum or Space Marine barracks.
-
-The name **“PDF” remains descriptive** until we decide whether this is an actual Planetary Defence Force detachment, Chapter serf armsmen, ship's security, or a mixed organization. Likewise **“military police” describes their job**, not a claim of a specific Imperial Arbites posting or authority to command outside Guard formations. Exact personnel numbers, jurisdiction and dress protocols remain open.
 
 **Scale:** This is a **small minority** of mortal personnel. The bulk of engineering, life support, engine-room, core servitor maintenance and lower-deck security still belong on the **Mortal Crew Deck beneath the hangar**. The upper command/VIP guard and Shipmaster's staff quarter separately near the bridge.
 
 ## A deployment and relic-recovery walkthrough {#31413-a-deployment-and-relic-recovery-walkthrough}
 
 Before deployment, the marines assemble in their quarters above, draw wargear and move through the **Brotherhood launch galleries** toward Drop Pods or Thunderhawks. At the lower level, heavy equipment teams load vehicles, ammunition and cargo along the reinforced roadway. After a raid, casualties are diverted immediately to the proper Astartes or mortal medical route; cargo and artifacts proceed to the protected reception chain. Relics are not pronounced sacred by simply arriving aboard—the receiving and examination process comes first.
-
-!!! note "Design capacities, not the current fleet inventory"
-    The **four Thunderhawk positions, twelve Drop Pods (six ready/six reserve), six Valkyrie-capable pads, large training arenas, and 30–40-patient medical surge target** describe working planned capacity. They do not establish that all these vehicles, pads, or medical posts exist as a staffed and fully stocked founding order of battle.
 
 [Up: Brotherhood Deck ↑](brotherhood.md) · [Down: Mortal Crew and Services ↓](mortal-crew.md) · [Operational routes](operational-routes.md)

@@ -2,7 +2,7 @@
 
 **Campaign status:** Placeholder ready to receive real tabletop battle reports. **Campaign ID:** `SS-C001` (wiki filing convention; no battle result implied).
 
-Armageddon is the first theater associated with the Sons of Sigismund. Its importance begins **before** the household's commission and continues into the order's intended service in the war. The campaign archive deliberately separates those phases.
+Armageddon is the first theater associated with the Sons of Sigismund. Its importance begins **before** the Crusade's commission and continues into the Crusade's intended service in the war. The campaign archive deliberately separates those phases.
 
 ## Campaign at a glance
 
@@ -31,7 +31,7 @@ That is established **founding backstory**, not a match in this campaign's score
 
 ## II. After the commission — Sons of Sigismund campaign
 
-Following Helbrecht's commission, the new household has been entrusted with ***The Righteous Crusader*** and is intended to continue the Imperial war effort, including the safeguarding of relics and testimony.
+Following Helbrecht's commission, the new Crusade has been entrusted with the *Righteous Crusader* and is intended to continue the Imperial war effort, including the reclamation of sacred relics.
 
 **No tabletop games have yet been entered under the Sons of Sigismund name.** Enemy factions, scenarios, successes, losses and any campaign rewards will be established by future games, not forecast as narrative facts.
 

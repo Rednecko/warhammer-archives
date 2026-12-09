@@ -69,6 +69,8 @@ plugins:
       sons-of-sigismund/daily-life/marshal-and-command.md: sons-of-sigismund/daily-life/operations.md
       sons-of-sigismund/daily-life/medicine-and-return.md: sons-of-sigismund/daily-life/operations.md
       sons-of-sigismund/daily-life/relics-and-archives.md: sons-of-sigismund/relics/index.md
+      sons-of-sigismund/organization/crusading-squads/third.md: workshop/third-squad-plan.md
+      sons-of-sigismund/organization/crusading-squads/fourth.md: workshop/fourth-squad-plan.md
 - macros:
     j2_comment_start_string: '{##'
     j2_comment_end_string: '##}'

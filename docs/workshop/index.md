@@ -25,3 +25,7 @@ Editorial references and development material.
 - [Training And Readiness](ship-life/training-and-readiness.md)
 - [Sources](sources.md)
 - [Sword Brethren Reference](sword-brethren-reference.md)
+
+- [Previous continuity record](continuity-previous.md)
+- [Third Squad plan](third-squad-plan.md)
+- [Fourth Squad plan](fourth-squad-plan.md)

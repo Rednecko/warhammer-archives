@@ -4,9 +4,9 @@ Each force will eventually have its own history, cast of characters, relic regis
 
 <div class="archive-grid two">
   <a class="archive-card" href="../sons-of-sigismund/">
-    <span class="card-index">01 · Active dossier</span>
+    <span class="card-index">Active dossier</span>
     <span class="card-title">Sons of Sigismund</span>
-    <span class="card-copy">Black Templars · Fleet-based relic guardians · The Righteous Crusader</span><span class="card-arrow">↗</span>
+    <span class="card-copy">Black Templars · Fleet-based Crusade · Righteous Crusader</span><span class="card-arrow">↗</span>
   </a>
   <div class="archive-card is-muted"><span class="card-index">Planned volume</span><span class="card-title">The Esoteric Cabal</span><span class="card-copy">Thousand Sons · Army dossier and battle chronicle yet to be added here.</span></div>
   <div class="archive-card is-muted"><span class="card-index">Planned volume</span><span class="card-title">Heralds of Decay</span><span class="card-copy">Death Guard · Army dossier and battle chronicle yet to be added here.</span></div>

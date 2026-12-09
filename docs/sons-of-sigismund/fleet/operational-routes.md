@@ -1,6 +1,6 @@
 # Ship Movement, Access & Routes
 
-The ship's story works only if her rooms can be reached sensibly. *The Righteous Crusader* has one system for ordinary Astartes life, another for shipboard mortal crew, special pathways for commanders and dignitaries, and physically suitable freight, casualty, flight and relic-handling routes. Security is **layered**, but that does not mean the ship is inconvenient for its own warriors.
+The ship's story works only if her rooms can be reached sensibly. the *Righteous Crusader* has one system for ordinary Astartes life, another for shipboard mortal crew, special pathways for commanders and dignitaries, and physically suitable freight, casualty, flight and relic-handling routes. Security is **layered**, but that does not mean the ship is inconvenient for its own warriors.
 
 The following passages are drawn from the original ship design. They are **walkthroughs of the intended access system**, not a stamped blueprint or a newly established daily watch timetable.
 
@@ -34,7 +34,7 @@ There is **no public hangar-to-High-Vault shortcut**. The precise shielded freig
 
 ## A wounded Space Marine and a wounded Guardsman {#3174-a-wounded-space-marine-and-a-wounded-guardsman}
 
-An injured **Astartes** is received via the Astartes casualty route to the dedicated **Apothecarion**, where triage, surgery, recovery and protected gene-seed services are planned. An injured **Imperial Guardsman** brought by Valkyrie or other allied transport travels down the allied **dedicated ramp/lift and casualty corridor** into the **Mortal Medicae Wing** instead. This separation is practical medical organization, not a claim that mortal sacrifice matters less to the order.
+An injured **Astartes** is received via the Astartes casualty route to the dedicated **Apothecarion**, where triage, surgery, recovery and protected gene-seed services are planned. An injured **Imperial Guardsman** brought by Valkyrie or other allied transport travels down the allied **dedicated ramp/lift and casualty corridor** into the **Mortal Medicae Wing** instead. This separation is practical medical organization, not a claim that mortal sacrifice matters less to the Crusade.
 
 **Astartes:** Hangar casualty reception → Astartes Apothecarion.
 
@@ -50,7 +50,7 @@ An Imperial officer arriving aboard proceeds through a **controlled VIP/liaison 
 
 ## The Marshal in an emergency {#3176-the-marshal-in-an-emergency}
 
-The Marshal may assemble his officers in the Strategium **behind the Grand Reclusiam**, study the hololith and send orders. He can then pass forward through the **paired guarded doors** into the chapel to address the brotherhood, rearward through the **guarded arch** to his private Inner Sanctum, or **upward through the dedicated command lift** to the bridge. The Shipmaster's mortal crew maintains vessel operations along its own access network meanwhile.
+The Marshal may assemble his officers in the Strategium **behind the Grand Reclusiam**, study the hololith and send orders. He can then pass forward through the **paired guarded doors** into the chapel to address the Crusade, rearward through the **guarded arch** to his private Inner Sanctum, or **upward through the dedicated command lift** to the bridge. The Shipmaster's mortal crew maintains vessel operations along its own access network meanwhile.
 
 **Route choices:** Strategium → Reclusiam / Inner Sanctum / private command lift to bridge.
 

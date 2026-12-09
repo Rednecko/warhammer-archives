@@ -1,6 +1,6 @@
 # Engineering & Drives
 
-Below and aft of the inhabited districts lie the **major engineering and drive compartments** that power *The Righteous Crusader*. The ship's great machinery is not expected to fit into one tidy room directly below the Chapel, nor does it need a ceremonial floor-by-floor treatment. **The engines, principal reactor and associated major plant occupy the deeper, sternward hull**, and minor engineering workspaces, cable galleries, access stairs and service corridors are **distributed through the ship wherever necessary**.
+Below and aft of the inhabited districts lie the **major engineering and drive compartments** that power the *Righteous Crusader*. The ship's great machinery is not expected to fit into one tidy room directly below the Chapel, nor does it need a ceremonial floor-by-floor treatment. **The engines, principal reactor and associated major plant occupy the deeper, sternward hull**, and minor engineering workspaces, cable galleries, access stairs and service corridors are **distributed through the ship wherever necessary**.
 
 The daily working population ordinarily returns to the **one principal Mortal Crew Deck**, although local watch stations, emergency duty posts and small technical areas remain near the machinery they serve. This arrangement supersedes an earlier, looser description of multiple distinct mortal crew living decks. It does **not** remove the physical depth of the engine and systems compartments.
 

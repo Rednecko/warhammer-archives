@@ -1,72 +1,28 @@
 # Specialists & Crusade Support
 
-The Sons of Sigismund are a **small crusading household within the Black Templars**, not a collection of self-sufficient companies. Their intended **four Crusading Squads of twenty Space Marines** draw on **shared household and shipboard resources**, under the Marshal and his Castellan. A warrior serving alongside a squad does **not** automatically become a permanently attached member of that squad.
-
-This page is a **responsibilities and assignment register**. It does not create unapproved Marines, vehicles, officers or ship-crew numbers. Historic founding strength and the original allocation of Sword Brethren are recorded in [Founding & Origins](../history/founding.md#the-cruiser-and-first-muster).
-
-<a id="271-who-holds-authority"></a>
-
-## Who holds authority? {#251-who-holds-authority}
-
-| Function | Primary authority or relationship | Established detail |
-|---|---|---|
-| **Household command** | Marshal, assisted by Castellan | Castellan is the agreed deputy **rank/office**; individual bearer and date of appointment open |
-| **Spiritual affairs** | Chaplaincy | Chaplain awaits muster; planned spiritual authority |
-| **Sacred champion's duties** | Emperor's Champion | One Chapter Champion assembled; not a general-purpose deputy |
-| **Veteran mentorship** | Sword Brethren of the Marshal's Household | Two assembled at founding; Hale and Mercer may serve beside squads without leaving the Household |
-| **Voidship operations** | Shipmaster and regular ship's command, under the Marshal's wider authority | The precise Shipmaster and crew organization remain open |
-
-**A rank is not the same thing as an office or assignment.** The Sword Brother in a Crusading Squad is simultaneously a veteran within the Marshal's Household and a leader or mentor on field duty. Neither the Chaplain nor the Emperor's Champion is silently made a Castellan.
-
-<a id="272-specialists-and-services"></a>
+The Crusading Squads draw on shared support aboard the *Righteous Crusader*.
 
 ## Specialists and services {#252-specialists-and-services}
 
-| Service | Purpose in this household | Current personnel status |
-|---|---|---|
-| **Apothecarion** | Treatment of Space Marines and stewardship of gene-seed, including the wounded and fallen | Facilities in ship planning; **named Apothecary and complement unconfirmed** |
-| **Forge and Techmarine service** | Repairs to weapons, armor, vehicles, and technical examination of recovered objects | Forge facilities planned; **specific Techmarines and appointments open** |
-| **Reliquary custodians** | Intake, identification, documentation, quarantine where appropriate, preservation and transfer of recovered artifacts | The duty is **established**; bearer, archival office titles and staffing open |
-| **Chaplaincy and remembrance** | Religious rites, remembrance of sacrifice, oaths and spiritual examination of relic custody | Chaplain awaits muster; staffing open |
-| **Standard bearer / Crusade Ancient** | Ceremonial and battlefield care of the founding battle standard | Oswin Hale bears the Last Testament; squad assignment open |
-| **Mortal bridge and ship crew** | Navigation, communications, engineering, maintenance, supply and watchkeeping aboard *The Righteous Crusader* | Necessary ship functions; **shipmaster and crew numbers unconfirmed** |
-| **Armories and transport pool** | Store and issue weapons, ammunition, supplies, land vehicles and assault craft as available | Ship functions planned; **no finalized vehicle-by-vehicle order of battle** |
-
-A proposed **High Chaplain in Terminator armor** is an *individual character concept*, not evidence that multiple new Chaplains joined at founding. Likewise, a planned apothecarion or forge does **not** mean a named Apothecary or Techmarine was present in the original ceremony.
-
-<a id="273-allocation-to-the-crusading-squads"></a>
-
-## Allocation to the Crusading Squads {#253-allocation-to-the-crusading-squads}
-
-At full intended strength, the field organization is **four squads of twenty**—each with **one Household Sword Brother plus nineteen Initiates and Neophytes**. The actual balance of Initiates and Neophytes is still undecided. The first two squads were originally attached from the Black Templars; the Third and Fourth are **future formations**.
-
-A mission may place a Chaplain, Champion, Apothecary, Techmarine, transport or several Household veterans alongside a particular squad. This is a **temporary or purpose-specific assignment**, unless the roster explicitly says otherwise.
-
-The two assembled Sword Brethren, Hale and Mercer, have no fixed squad assignments yet. Further guard, duelist and reserve positions await muster.
-
-<a id="274-equipment-and-supply-record"></a>
-
-## Equipment and supply record {#254-equipment-and-supply-record}
-
-The real equipment inventory will be developed as models and specific lore are approved. This is a tracking framework, **not an assertion that the resources already exist**.
-
-| Equipment or resource | What remains to be entered |
+| Service | Purpose |
 |---|---|
-| Individual wargear | Named bearers, weapon patterns, approved marks and relic histories |
-| Ground vehicles | Model/type, name if any, assigned crew, custody and whether temporarily allocated |
-| Dreadnoughts | Occupant and history **only when specifically approved** |
-| Assault and landing craft | Actual craft complement versus provisional ship hangar capacity |
-| Relics | Name, provenance, custodian, examination record and recorded deployment |
-| Supplies | Where carried, who issues them and how resupply is handled |
+| Apothecarion | Astartes medicine and gene-seed stewardship |
+| Techmarine | Armor, weapon and vehicle maintenance; relic examination |
+| Chaplain | Spiritual guidance, Communion and relic rites |
+| Brother-Ancient | Carries the sacred standard into battle |
+| Shipmaster and crew | Navigation, engineering, supply and watchkeeping |
+| Armories and transport pool | Weapons, ammunition and deployment |
 
-An entry in the [flagship's deck guide](../fleet/deck-guide.md) describing **possible capacity** is not automatically an entry in this unit's active military inventory.
+The Chaplain and Techmarine jointly inspect recovered relics prior to vault intake. Specialists may accompany a squad on operations as needed.
 
+[Order of Battle](index.md) · [Righteous Crusader](../fleet/righteous-crusader.md)
+
+<a id="271-who-holds-authority"></a>
+<a id="251-who-holds-authority"></a>
+<a id="272-specialists-and-services"></a>
+<a id="273-allocation-to-the-crusading-squads"></a>
+<a id="253-allocation-to-the-crusading-squads"></a>
+<a id="274-equipment-and-supply-record"></a>
+<a id="254-equipment-and-supply-record"></a>
 <a id="275-decisions-still-needed"></a>
-
-## Decisions still needed {#255-decisions-still-needed}
-
-The following are **open**, not obstacles to presenting the structure: the Castellan's identity and date of appointment; first named Apothecary and Techmarine (if appointed); the Ancient's exact assignments; how relic examination is shared by Chaplaincy, forge and archivists; mortal shipmaster and serf relationships; the vehicle register; and whether temporary support is organized through set battlefield protocols.
-
-The core principle stays simple: **one command household, four eventual small Crusading Squads, and specialists assigned according to mission—not four mini-companies with duplicate staffs.**
-
-[Overall chart →](chain-of-command.md) · [Marshal's Household →](marshals-household.md) · [Crusading Squads →](crusading-squads/index.md) · [Fleet dossier →](../fleet/righteous-crusader.md)
+<a id="255-decisions-still-needed"></a>

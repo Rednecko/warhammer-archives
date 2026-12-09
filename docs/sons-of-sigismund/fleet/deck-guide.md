@@ -1,10 +1,10 @@
 # Deck Register & Diagrams
 
-This is the **compact architectural register** for *The Righteous Crusader*. The original 19-page working ship archive has now been expanded into **separate room-by-room wiki pages** for each major deck region. Use those articles for the detailed walkway and room connections; this page prevents duplicating the full prose while preserving the counts, the conceptual drawing and important continuity rules.
+This is the **compact architectural register** for the *Righteous Crusader*. The original 19-page working ship archive has now been expanded into **separate room-by-room wiki pages** for each major deck region. Use those articles for the detailed walkway and room connections; this page prevents duplicating the full prose while preserving the counts, the conceptual drawing and important continuity rules.
 
 The **three principal Space Marine levels** are the **Sanctum**, **Brotherhood Deck** and **Grand Hangar/Logistics**. Above or forward lies an upper bridge complex; crew services and engineering continue on multiple deeper levels. The labels here are functional **regions**, not certified literal deck numbers.
 
-![Conceptual deck-zone diagram of The Righteous Crusader](../../assets/images/crusader-deck-schematic.svg)
+![Conceptual deck-zone diagram of Righteous Crusader](../../assets/images/crusader-deck-schematic.svg)
 
 *Existing conceptual zone sketch. It does not depict all six major regions, final room geometry or a surveyed Imperial strike cruiser.*
 

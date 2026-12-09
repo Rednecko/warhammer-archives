@@ -1,6 +1,6 @@
-# Heraldry — moved to Chapter Organization
+# Heraldry — moved to Order of Battle
 
-The complete **heraldry, crosses, rank distinctions and Sword Brethren's optional right of yellow** are now kept under **Chapter Organization**, alongside the armor and painting scheme.
+The complete **heraldry, crosses, rank distinctions and Sword Brethren's optional right of yellow** are now kept under **Order of Battle**, alongside the armor and painting scheme.
 
 <a class="archive-cta" href="../../organization/heraldry/">Read the Heraldry and Honors reference</a>
 

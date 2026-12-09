@@ -1,52 +1,35 @@
 # The Reliquary
 
-In the Sons of Sigismund, promotion to the Sword Brethren also brings a sacred duty: **to remember, study and safeguard the relics entrusted to the household**.
+A holy relic belongs on the battlefield in the hands of a sworn bearer. The Templar Reclamation reclaims sacred blades, banner fragments, bones, devotional objects and even stones from holy worlds. The vault is a waiting room, not a resting place.
 
-This is distinct from the Oath of Allegiance that makes a Black Templar permanently sworn to the order.
+## Intake
 
-## Becoming a custodian
+Recovered relics are brought aboard the *Righteous Crusader*, inspected by the Chaplain and Techmarine, then placed in the vault. The Chaplain oversees spiritual fitness; the Techmarine examines physical condition and safety.
 
-A newly recognized Sword Brother may be introduced to the reliquary, instructed in the history of a fitting artifact and entrusted with responsibility for its protection. The Chaplaincy oversees its spiritual obligations; technical specialists support conservation, testing and safe storage.
+## The Communion
 
-A warrior may carry more than one relic. Each new burden carries its own instruction and vow. **The working title is Oath of Custodianship; the final text has not been adopted.**
+Most bearers are Sword Brethren; only rarely is an Initiate entrusted with a relic. A warrior ordinarily passes the Trial of Swords, becomes a Sword Brother and enters the Marshal's Household. The Chaplain guides him in daily meditations until he and a relic commune.
 
-## The record that follows an artifact
+Household Sword Brethren still seeking or contemplating a relic are informally called the Unbound.
 
-A proper register may include:
+## The Binding
 
-| Field | Purpose |
+In a small ceremony with the Marshal, the relic is literally chained to its sworn bearer, recalling Sigismund's tradition of chaining his blade to his wrist. A relic has one bearer until death; a Sword Brother may bear several. The relationship is personal and permanent.
+
+## The Unbinding
+
+When a bearer falls, his brothers bring his body and relic home together. Over his body the chain is cut and vows are spoken. The relic returns to the vault until another brother is judged worthy. A brother interred in a Dreadnought retains his relic; only true death brings the Unbinding.
+
+## Founding relics
+
+| Relic | Bearer |
 |---|---|
-| Stable register identifier | Never reuse an ID for a different artifact |
-| Object name and description | Distinguish a weapon, standard, badge, bone pendant, text or other object |
-| Provenance | Where it was recovered; who owned it; what is *verified* rather than assumed |
-| Condition and hazards | Conservation state; purity and technical examination as needed |
-| Custodian and oath | Current bearer and history of prior custodians |
-| Campaign record | Only recorded battle appearances, damage, recovery or losses |
-| Current location | On campaign, in archives, under study, or in secured vault storage |
+| [Absolution](absolution.md) | Marshal Aldric Thorne |
+| [Last Testament](last-testament.md) | Brother-Ancient Oswin Hale |
+| [Covenant](covenant.md) | Sword Brother Roland Mercer |
 
-## Relic journey aboard ship
+The three were formally Bound at the founding. The Infernus relics came directly from the field before the regular intake doctrine was established.
 
-1. **Recovery and controlled reception** in the hangar/logistics complex.
-2. **Quarantine, authentication and examination** beside the forge and archive support spaces.
-3. **Spiritual and historical assessment** by the Chaplaincy and scribes.
-4. **Controlled placement** in a collection, archive or the High Relic Vault—or renewed deployment under a sworn custodian.
+<a id="the-founding-sword"></a><a id="the-founding-standard"></a>
 
-This is the agreed *workflow concept*, not a final security manual.
-
-## Remembering a fallen bearer
-
-The Hall of Vigil serves as a place for lying in state and remembrance. A deceased brother's relics can be recovered, inspected, returned to the household and later entrusted to a new bearer. His name and his stewardship should remain part of the record.
-
-## First confirmed founding objects
-
-The [founding sword and standard](index.md) are the first agreed named-by-role artifacts. Their **formal names and provenance are still open**.
-
-A four-object model-based register in an older working dossier (cross, torn banner, censer, bone pendant) is preserved in source notes as provisional material, **not** confirmed founding relics or an approved named custodian.
-
-[Explore the flagship's relic spaces →](../fleet/deck-guide.md)
-
-## Relics
-
-- <a id="the-founding-sword"></a>[Absolution](absolution.md)
-- <a id="the-founding-standard"></a>[Last Testament](last-testament.md)
-- [Covenant](covenant.md)
+[Founding & Origins](../history/founding.md) · [Sanctum of Sigismund](../fleet/sanctum.md)
