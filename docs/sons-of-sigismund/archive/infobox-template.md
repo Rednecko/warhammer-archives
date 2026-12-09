@@ -1,7 +1,5 @@
 # Reusable Codex Infobox Template
 
-<div class="archive-page-label">Wiki editing tool · Chapter, crusading household and army side-panels</div>
-
 The **Codex Infobox** is a compact, right-aligned reference panel with an emblem, quick facts and links, based on the familiar factboxes in [Lexicanum’s Black Templars article](https://wh40k.lexicanum.com/wiki/Black_Templars) and [Warhammer 40K Wiki's Black Templars entry](https://warhammer40k.fandom.com/wiki/Black_Templars). It uses the site's own dark-and-gold styling rather than importing their copyrighted text or artwork.
 
 The live example appears on the [Sons of Sigismund overview](../index.md). On desktop it floats to the **right** of the introductory article; on mobile it becomes a **full-width panel** above the text.
@@ -57,4 +55,4 @@ Copy the following into an article and change only the data, links and image. Th
 
 The same reusable `codex-infobox` styling can support a **character card** (name, rank, allegiance, wargear, status, related battles), **ship card** (name, class, captain, affiliation, armament status, links) and **campaign card** (theater, participants, games, actual W–L–D record, status). Those variants remain **future templates**, not automatically populated dossiers.
 
-[Back to Sons of Sigismund →](../index.md) · [Continuity register →](../archive/canon-status.md)
+[Back to Sons of Sigismund →](../index.md) · [Continuity register →](../../workshop/continuity.md)

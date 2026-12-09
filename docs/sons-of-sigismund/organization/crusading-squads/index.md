@@ -1,8 +1,4 @@
-# 2.2 Crusading Squads
-
-<div class="archive-page-label">Sons of Sigismund · Four eventual 20-Marine fighting formations</div>
-
-<span class="archive-status">Eighteen attached Initiates and Neophytes recorded</span> <span class="archive-status open">Third and Fourth formations planned</span>
+# Crusading Squads
 
 The Sons of Sigismund are organized around **four small Crusading Squads as their long-term goal**, each of **20 Space Marines total**: **one assigned Sword Brother** and **19 Initiates and Neophytes combined**. The exact Initiate/Neophyte mix remains undecided. No squad is a full fighting company, and there is no requirement for separate company headquarters or permanent support detachments.
 

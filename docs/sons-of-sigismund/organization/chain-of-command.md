@@ -1,12 +1,10 @@
-# 2.3 Chain of Command & Ranks
-
-<div class="archive-page-label">Sons of Sigismund · Marshal, Castellan, Household veterans and four compact Crusading Squads</div>
+# Chain of Command & Ranks
 
 The Sons of Sigismund are a **small Black Templars crusading household**, not a full Space Marine Chapter. Their **Marshal** commands the order and a **Castellan** serves as second-in-command. High Marshal Helbrecht is their superior within the parent Black Templars, **not an additional box within this household's own command chart**.
 
 The **Marshal's Household** includes the inner guard, sacred and spiritual offices, and the **Sword Brethren veteran cadre**. Sword Brethren remain members of the Household even when assigned to advise or lead one of the fighting formations. The long-term plan calls for **four Crusading Squads of 20 Marines each: one Sword Brother and 19 Initiates/Neophytes per squad**. Only two Crusader Squads are historically recorded at the founding; the other two are planned, not yet mustered.
 
-## 2.3.1 Overall organization chart
+## Overall organization chart {#231-overall-organization-chart}
 
 <div class="org-hierarchy">
   <div class="org-tier"><div class="org-node org-command"><span class="org-eyebrow">HOUSEHOLD COMMAND</span><strong>Marshal</strong><small>Full authority over the Sons of Sigismund</small></div></div>
@@ -26,7 +24,7 @@ The **Marshal's Household** includes the inner guard, sacred and spiritual offic
   <div class="org-chart-foot"><strong>Assignment lines, not separate chains of permanent veteran membership:</strong> The Sword Brethren serve within the Marshal's Household and can lead or aid the squads. This diagram includes two established formations and two planned ones; it does not claim all four have been recruited.</div>
 </div>
 
-## 2.3.2 Rank and authority
+## Rank and authority {#232-rank-and-authority}
 
 | Rank, status or office | Responsibility | Position here |
 |---|---|---|
@@ -39,7 +37,7 @@ The **Marshal's Household** includes the inner guard, sacred and spiritual offic
 
 The **Chaplain** exercises spiritual authority; the **Chapter Champion** is the household's exceptional swordsman (working title). They belong in the Household's specialist offices, rather than displacing the Castellan from the ordinary command chain. Specialist offices are **not necessarily successive military ranks**.
 
-## 2.3.3 Household and field assignments
+## Household and field assignments {#233-household-and-field-assignments}
 
 **Marshal's Household.** The initial assembled command comprises the Marshal, Chapter Champion, Oswin Hale and Roland Mercer. Further guard, Chaplain and specialist appointments await muster. The planned Castellan and personal guards are not additional warriors at founding. The Castellan's **rank slot** is agreed for the hierarchy; it does not retroactively establish his individual founding appointment.
 
@@ -47,7 +45,7 @@ The **Chaplain** exercises spiritual authority; the **Chapter Champion** is the 
 
 **Shared specialists and equipment.** Techmarines, Apothecaries, a possible Crusader Ancient, mortal ship crew and transport assets are accounted for only when actual appointments exist. Each fighting squad is not a miniature company with its own permanent headquarters, officers, forge service or vehicle pool. Its Sword Brother is a Household veteran on squad duty.
 
-## 2.3.4 Strength and development
+## Strength and development {#234-strength-and-development}
 
 | Formation | Founding status | Long-term target | Veterans currently recorded |
 |---|---|---|---|

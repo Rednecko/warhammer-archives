@@ -1,0 +1,27 @@
+# Workshop
+
+Editorial references and development material.
+
+- [Backlog](backlog.md)
+- [Battle Template](battle-template.md)
+- [Campaign Template](campaign-template.md)
+- [Command Household Reference](command-household-reference.md)
+- [Continuity](continuity.md)
+- [Field Guide Draft](field-guide-draft.md)
+- [Imperial Relations Draft](imperial-relations-draft.md)
+- [Overview Reference](overview-reference.md)
+- [Research](research.md)
+- [Scenes](scenes.md)
+- [Blades And Trials](ship-life/blades-and-trials.md)
+- [Brothers And Neophytes](ship-life/brothers-and-neophytes.md)
+- [Hangar And Deployment](ship-life/hangar-and-deployment.md)
+- [Marshal And Command](ship-life/marshal-and-command.md)
+- [Medicine And Return](ship-life/medicine-and-return.md)
+- [Mortal Crew And Security](ship-life/mortal-crew-and-security.md)
+- [Prayer And Remembrance](ship-life/prayer-and-remembrance.md)
+- [Quiet Hours And Stories](ship-life/quiet-hours-and-stories.md)
+- [Relics And Archives](ship-life/relics-and-archives.md)
+- [The Ship Awakes](ship-life/the-ship-awakes.md)
+- [Training And Readiness](ship-life/training-and-readiness.md)
+- [Sources](sources.md)
+- [Sword Brethren Reference](sword-brethren-reference.md)

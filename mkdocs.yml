@@ -1,12 +1,12 @@
 site_name: Williams Warhammer Lore
-site_description: "An unofficial living archive of Warhammer 40,000 armies, characters, relics, ships and tabletop campaigns."
+site_description: An unofficial living archive of Warhammer 40,000 armies, characters,
+  relics, ships and tabletop campaigns.
 site_url: https://rednecko.github.io/warhammer-archives/
 repo_url: https://github.com/Rednecko/warhammer-archives
 repo_name: Rednecko/warhammer-archives
-edit_uri: ""
-copyright: "Unofficial Warhammer 40,000 fan archive · Not affiliated with Games Workshop"
+edit_uri: ''
+copyright: Unofficial Warhammer 40,000 fan archive · Not affiliated with Games Workshop
 docs_dir: docs
-
 theme:
   name: material
   language: en
@@ -20,113 +20,98 @@ theme:
     text: Inter
     code: Roboto Mono
   features:
-    - navigation.tabs
-    - navigation.tabs.sticky
-    - navigation.indexes
-    - navigation.top
-    - navigation.footer
-    - navigation.tracking
-    - toc.follow
-    - search.suggest
-    - search.highlight
-    - content.code.copy
-
+  - navigation.tabs
+  - navigation.tabs.sticky
+  - navigation.indexes
+  - navigation.top
+  - navigation.footer
+  - navigation.tracking
+  - toc.follow
+  - search.suggest
+  - search.highlight
+  - content.code.copy
 extra_css:
-  - assets/stylesheets/extra.css
-  - assets/stylesheets/sigismund.css
-
+- assets/stylesheets/extra.css
+- assets/stylesheets/sigismund.css
 extra_javascript:
-  - assets/javascripts/sigismund.js
-
+- assets/javascripts/sigismund.js
 plugins:
-  - search
-
+- search
+- redirects:
+    redirect_maps:
+      sons-of-sigismund/archive/sources.md: workshop/sources.md
+      sons-of-sigismund/archive/canon-status.md: workshop/continuity.md
+      sons-of-sigismund/campaigns/battle-log-template.md: workshop/battle-template.md
+      sons-of-sigismund/campaigns/campaign-template.md: workshop/campaign-template.md
+      sons-of-sigismund/daily-life/vignettes-and-review-ledger.md: workshop/scenes.md
+      research/index.md: workshop/research.md
+      research/next-topics.md: workshop/backlog.md
+      sons-of-sigismund/campaigns/armageddon.md: battle-log/armageddon.md
+      sons-of-sigismund/campaigns/index.md: battle-log/index.md
+      sons-of-sigismund/identity/fighting-style.md: sons-of-sigismund/doctrine/index.md
+      sons-of-sigismund/identity/heraldry-and-ranks.md: sons-of-sigismund/organization/heraldry.md
+      sons-of-sigismund/identity/paint-and-build.md: sons-of-sigismund/organization/armor-schemes.md
+      sons-of-sigismund/identity/tabletop.md: sons-of-sigismund/organization/armor-schemes.md
+      sons-of-sigismund/identity/ethos-and-symbols.md: sons-of-sigismund/traditions/index.md
+      sons-of-sigismund/identity/index.md: sons-of-sigismund/index.md
+      sons-of-sigismund/identity/imperial-relations.md: sons-of-sigismund/index.md
+      sons-of-sigismund/characters/sword-brethren.md: sons-of-sigismund/characters/index.md
+      sons-of-sigismund/characters/command-household.md: sons-of-sigismund/characters/index.md
+      sons-of-sigismund/relics/custodianship.md: sons-of-sigismund/relics/index.md
+      sons-of-sigismund/daily-life/the-ship-awakes.md: sons-of-sigismund/daily-life/brotherhood.md
+      sons-of-sigismund/daily-life/brothers-and-neophytes.md: sons-of-sigismund/daily-life/brotherhood.md
+      sons-of-sigismund/daily-life/quiet-hours-and-stories.md: sons-of-sigismund/daily-life/brotherhood.md
+      sons-of-sigismund/daily-life/blades-and-trials.md: sons-of-sigismund/daily-life/faith.md
+      sons-of-sigismund/daily-life/prayer-and-remembrance.md: sons-of-sigismund/daily-life/faith.md
+      sons-of-sigismund/daily-life/training-and-readiness.md: sons-of-sigismund/daily-life/faith.md
+      sons-of-sigismund/daily-life/hangar-and-deployment.md: sons-of-sigismund/daily-life/operations.md
+      sons-of-sigismund/daily-life/mortal-crew-and-security.md: sons-of-sigismund/daily-life/operations.md
+      sons-of-sigismund/daily-life/marshal-and-command.md: sons-of-sigismund/daily-life/operations.md
+      sons-of-sigismund/daily-life/medicine-and-return.md: sons-of-sigismund/daily-life/operations.md
+      sons-of-sigismund/daily-life/relics-and-archives.md: sons-of-sigismund/relics/index.md
+- macros:
+    j2_comment_start_string: '{##'
+    j2_comment_end_string: '##}'
 markdown_extensions:
-  - admonition
-  - attr_list
-  - tables
-  - md_in_html
-  - toc:
-      permalink: true
-  - pymdownx.details
-  - pymdownx.superfences
-  - pymdownx.tabbed:
-      alternate_style: true
-
+- admonition
+- attr_list
+- tables
+- md_in_html
+- toc:
+    permalink: true
+- pymdownx.details
+- pymdownx.superfences
+- pymdownx.tabbed:
+    alternate_style: true
 nav:
-  - The Archive: index.md
-  - Sons of Sigismund:
-      - "Overview": sons-of-sigismund/index.md
-      - "1. Origins & Creed":
-          - "Identity & Field Guide": sons-of-sigismund/identity/index.md
-          - "1.1 Founding & Origins": sons-of-sigismund/history/founding.md
-          - "1.2 Creed, Symbols & Rites":
-              - "Ethos, Motto & Symbols": sons-of-sigismund/identity/ethos-and-symbols.md
-              - "Rites, Oaths & Trial of Swords": sons-of-sigismund/traditions/index.md
-          - "1.3 Fighting Style & Doctrine":
-              - "1.3.1 How They Fight": sons-of-sigismund/identity/fighting-style.md
-              - "1.3.2 Detailed Combat Doctrine": sons-of-sigismund/doctrine/index.md
-          - "1.4 Armor, Heraldry & Rank Markings":
-              - "Heraldry & Rank Guide": sons-of-sigismund/identity/heraldry-and-ranks.md
-              - "Detailed Heraldry & Honors": sons-of-sigismund/organization/heraldry.md
-          - "1.5 Tabletop Style": sons-of-sigismund/identity/tabletop.md
-          - "1.6 Build & Paint":
-              - "Painting Quick Guide": sons-of-sigismund/identity/paint-and-build.md
-              - "Working Paint Recipes": sons-of-sigismund/organization/armor-schemes.md
-          - "1.7 Allies & Imperial Relations": sons-of-sigismund/identity/imperial-relations.md
-          - "1.8 Sources & Editorial Status":
-              - "Source References": sons-of-sigismund/archive/sources.md
-              - "Canon & Open Questions": sons-of-sigismund/archive/canon-status.md
-      - "2. Crusade Muster & Command":
-          - "Muster & Command Overview": sons-of-sigismund/organization/index.md
-          - "2.1 Marshal's Household":
-              - "Household Roster": sons-of-sigismund/organization/marshals-household.md
-              - "Founding Marshal — Biography": sons-of-sigismund/characters/founding-marshal.md
-              - "Command Personalities": sons-of-sigismund/characters/command-household.md
-              - "Sword Brethren & Veterans": sons-of-sigismund/characters/sword-brethren.md
-          - "2.2 Crusading Squads":
-              - "Squad Roster Directory": sons-of-sigismund/organization/crusading-squads/index.md
-              - "2.2.1 First Squad": sons-of-sigismund/organization/crusading-squads/first.md
-              - "2.2.2 Second Squad": sons-of-sigismund/organization/crusading-squads/second.md
-              - "2.2.3 Third Squad — Planned": sons-of-sigismund/organization/crusading-squads/third.md
-              - "2.2.4 Fourth Squad — Planned": sons-of-sigismund/organization/crusading-squads/fourth.md
-          - "2.3 Chain of Command & Ranks": sons-of-sigismund/organization/chain-of-command.md
-          - "2.4 Recruitment & Advancement": sons-of-sigismund/organization/membership.md
-          - "2.5 Specialists & Crusade Support": sons-of-sigismund/organization/shared-support.md
-      - "3. The Ship & Shipboard Life":
-          - "The Righteous Crusader — Ship Overview": sons-of-sigismund/fleet/righteous-crusader.md
-          - "3.1 Decks & Compartments":
-              - "Upper Command & Bridge": sons-of-sigismund/fleet/upper-command.md
-              - "Sanctum of Sigismund": sons-of-sigismund/fleet/sanctum.md
-              - "Brotherhood Deck": sons-of-sigismund/fleet/brotherhood.md
-              - "Hangar & Logistics": sons-of-sigismund/fleet/hangar-logistics.md
-              - "Mortal Crew Deck": sons-of-sigismund/fleet/mortal-crew.md
-              - "Engineering & Drives": sons-of-sigismund/fleet/engineering.md
-              - "Movement, Access & Routes": sons-of-sigismund/fleet/operational-routes.md
-              - "Deck Register & Diagrams": sons-of-sigismund/fleet/deck-guide.md
-          - "3.2 Shipboard Life":
-              - "Shipboard Life Overview": sons-of-sigismund/daily-life/index.md
-              - "Watches & Daily Cycles": sons-of-sigismund/daily-life/the-ship-awakes.md
-              - "Brotherhood & Apprenticeship": sons-of-sigismund/daily-life/brothers-and-neophytes.md
-              - "Hall of Blades & Sword Trials": sons-of-sigismund/daily-life/blades-and-trials.md
-              - "Worship & Remembrance": sons-of-sigismund/daily-life/prayer-and-remembrance.md
-              - "Life of a Relic": sons-of-sigismund/daily-life/relics-and-archives.md
-              - "Training & Readiness": sons-of-sigismund/daily-life/training-and-readiness.md
-              - "Flight Deck & Deployment": sons-of-sigismund/daily-life/hangar-and-deployment.md
-              - "Mortal Crew & Security": sons-of-sigismund/daily-life/mortal-crew-and-security.md
-              - "Marshal, Shipmaster & Council": sons-of-sigismund/daily-life/marshal-and-command.md
-              - "Medicine & Homecoming": sons-of-sigismund/daily-life/medicine-and-return.md
-              - "Quiet Hours & Stories": sons-of-sigismund/daily-life/quiet-hours-and-stories.md
-              - "Scenes & Editorial Review": sons-of-sigismund/daily-life/vignettes-and-review-ledger.md
-      - "4. Sacred Relics & Reliquary":
-          - "Relic Catalogue": sons-of-sigismund/relics/index.md
-          - "4.1 Custodianship & Records": sons-of-sigismund/relics/custodianship.md
-      - "5. Crusade Chronicles":
-          - "Campaigns & Battle Records": sons-of-sigismund/campaigns/index.md
-          - "5.1 Armageddon": sons-of-sigismund/campaigns/armageddon.md
-          - "5.2 Battle Record Template": sons-of-sigismund/campaigns/battle-log-template.md
-          - "5.3 Campaign Template": sons-of-sigismund/campaigns/campaign-template.md
+- Home: index.md
+- Armies:
   - Armies: armies/index.md
-  - Lore Workshop:
-      - Research library: research/index.md
-      - Next subjects: research/next-topics.md
+  - Sons of Sigismund:
+    - Overview: sons-of-sigismund/index.md
+    - Founding & Origins: sons-of-sigismund/history/founding.md
+    - Creed & Traditions: sons-of-sigismund/traditions/index.md
+    - Heraldry & Honours: sons-of-sigismund/organization/heraldry.md
+    - Painting Guide: sons-of-sigismund/organization/armor-schemes.md
+    - Order of Battle: sons-of-sigismund/organization/index.md
+    - Characters: sons-of-sigismund/characters/index.md
+    - Crusading Squads: sons-of-sigismund/organization/crusading-squads/index.md
+    - The Reliquary: sons-of-sigismund/relics/index.md
+    - Righteous Crusader: sons-of-sigismund/fleet/righteous-crusader.md
+    - Shipboard Life: sons-of-sigismund/daily-life/index.md
+- Battle Log:
+  - Battle Log: battle-log/index.md
+  - Armageddon: battle-log/armageddon.md
+- Workshop:
+  - Workshop: workshop/index.md
+  - Continuity Register: workshop/continuity.md
+  - Sources: workshop/sources.md
+  - Research Library: workshop/research.md
+  - Backlog: workshop/backlog.md
+  - Battle Record Template: workshop/battle-template.md
+  - Campaign Template: workshop/campaign-template.md
+  - Scenes & Editorial Review: workshop/scenes.md
+validation:
+  links:
+    anchors: warn
+    not_found: warn

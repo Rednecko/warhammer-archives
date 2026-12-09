@@ -1,8 +1,4 @@
-# 2.2.4 Fourth Crusading Squad
-
-<div class="archive-page-label">Sons of Sigismund · Future Crusading Squad formation</div>
-
-<span class="archive-status open">Planned formation — not yet mustered</span>
+# Fourth Crusading Squad
 
 The **Fourth Crusading Squad** is a **reserved place in the Sons of Sigismund's long-term four-squad structure**. It was **not** among the two attached Black Templars Crusader Squads present at the founding. Neither personnel nor battles have been invented for it.
 

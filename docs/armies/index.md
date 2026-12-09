@@ -1,8 +1,6 @@
-# Army archive
+# Armies
 
-<div class="archive-page-label">Collection index · Growing archive</div>
-
-Each force will eventually have its own history, cast of characters, relic register, miniature gallery and battle chronicle. **Only material actually established for an army belongs in its published lore.**
+Each force will eventually have its own history, cast of characters, relic register, miniature gallery and battle chronicle.
 
 <div class="archive-grid two">
   <a class="archive-card" href="../sons-of-sigismund/">
@@ -15,8 +13,5 @@ Each force will eventually have its own history, cast of characters, relic regis
   <div class="archive-card is-muted"><span class="card-index">Planned volume</span><span class="card-title">173rd Armored Rangers</span><span class="card-copy">Imperial Guard · Regimental history and campaign record in development.</span></div>
   <div class="archive-card is-muted"><span class="card-index">Planned volume</span><span class="card-title">Chaos Knights</span><span class="card-copy">Household identity, machines and battles not yet migrated to this wiki.</span></div>
   <div class="archive-card is-muted"><span class="card-index">Planned volume</span><span class="card-title">Task Force DEADFALL</span><span class="card-copy">Raptors · Early-stage project; future dossier.</span></div>
-  <div class="archive-card is-muted"><span class="card-index">Planned volume</span><span class="card-title">Blood Angels</span><span class="card-copy">Future collection entry; no invented campaign history.</span></div>
+  <div class="archive-card is-muted"><span class="card-index">Planned volume</span><span class="card-title">Blood Angels</span><span class="card-copy">Future collection entry.</span></div>
 </div>
-
-!!! note "A living collection"
-    An entry appearing in this index does not mean its lore has been finalized or its battles recorded. Each volume grows alongside the actual miniatures and games.

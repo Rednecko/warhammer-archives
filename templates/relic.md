@@ -1,3 +1,7 @@
+# Name
+
+{{ infobox([['Bearer', ''], ['Origin', ''], ['Form', '']]) }}
+
 # [Relic name]
 
 > **Editorial status:** OPEN / WORKING / ESTABLISHED / RECORDED

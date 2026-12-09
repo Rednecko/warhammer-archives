@@ -1,3 +1,7 @@
+# Name
+
+{{ infobox([['Allegiance', ''], ['Commander', ''], ['Home', '']]) }}
+
 # [Army or force name]
 
 > **Editorial status:** WORKING

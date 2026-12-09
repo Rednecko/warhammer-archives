@@ -1,48 +1,52 @@
-# 4. Sacred Relics & Reliquary
+# The Reliquary
 
-<div class="archive-page-label">Sacred objects · The first two relics</div>
+In the Sons of Sigismund, promotion to the Sword Brethren also brings a sacred duty: **to remember, study and safeguard the relics entrusted to the household**.
 
-<span class="archive-status">Founding artifacts established</span> <span class="archive-status open">Earlier bearers, dates and selected details open</span>
+This is distinct from the Oath of Allegiance that makes a Black Templar permanently sworn to the order.
 
-In the Sons of Sigismund, relics are not simply armaments of prestige. They are tangible fragments of Imperial memory and the sacrifices of the faithful. The order exists partly because its founding Marshal showed, on Armageddon, what such memory could achieve when carried into battle.
+## Becoming a custodian
 
-## The founding sword — Absolution {#the-founding-sword}
+A newly recognized Sword Brother may be introduced to the reliquary, instructed in the history of a fitting artifact and entrusted with responsibility for its protection. The Chaplaincy oversees its spiritual obligations; technical specialists support conservation, testing and safe storage.
 
-**Absolution** is an ancient master-crafted power sword, carried by Aldric Thorne long before his campaign around Hive Infernus. Its reputation is rooted in judgment, fidelity to sworn oaths and the punishment of heresy, rather than supernatural properties.
+A warrior may carry more than one relic. Each new burden carries its own instruction and vow. **The working title is Oath of Custodianship; the final text has not been adopted.**
 
-### The Chaplain's instrument of judgment
+## The record that follows an artifact
 
-Centuries earlier, the blade belonged to a Black Templars Chaplain who fought in the suppression of an Imperial rebellion. His crozius represented his spiritual authority; Absolution was the instrument of judgment he carried against traitors and oathbreakers. To those who knowingly forsook the Emperor, he offered a final judgment through death. The Chaplain eventually disappeared with his crusading force, and the blade was presumed lost.
+A proper register may include:
 
-### Recovery and inheritance
+| Field | Purpose |
+|---|---|
+| Stable register identifier | Never reuse an ID for a different artifact |
+| Object name and description | Distinguish a weapon, standard, badge, bone pendant, text or other object |
+| Provenance | Where it was recovered; who owned it; what is *verified* rather than assumed |
+| Condition and hazards | Conservation state; purity and technical examination as needed |
+| Custodian and oath | Current bearer and history of prior custodians |
+| Campaign record | Only recorded battle appearances, damage, recovery or losses |
+| Current location | On campaign, in archives, under study, or in secured vault storage |
 
-During an earlier crusade, Thorne accompanied his mentor into the ruins of an abandoned Imperial fortress. There he discovered the Chaplain's remains and recovered Absolution. The weapon was returned to the Chapter, authenticated and entrusted to his mentor, who carried it for years. Upon Thorne's elevation to Sword Brother, his mentor presented him with the blade in recognition of his skill, discipline and devotion.
+## Relic journey aboard ship
 
-A proposed saying associated with the inheritance captures its character:
+1. **Recovery and controlled reception** in the hangar/logistics complex.
+2. **Quarantine, authentication and examination** beside the forge and archive support spaces.
+3. **Spiritual and historical assessment** by the Chaplaincy and scribes.
+4. **Controlled placement** in a collection, archive or the High Relic Vault—or renewed deployment under a sworn custodian.
 
-> To the faithful, offer protection. To the repentant, offer penance. To the heretic, offer Absolution.
+This is the agreed *workflow concept*, not a final security manual.
 
-Thorne regards the sword as an inherited responsibility, not a trophy. He wielded it during the Infernus campaign and in his public duel against the regional Ork Warboss. It became one of the household's first entrusted relics at the commission.
+## Remembering a fallen bearer
 
-The Chaplain's name, mentor's name, original rebellion, fortress, exact dates and the wording of the inheritance saying remain open. [Read Thorne's early history](../history/founding.md#the-crusades-before-armageddon).
+The Hall of Vigil serves as a place for lying in state and remembrance. A deceased brother's relics can be recovered, inspected, returned to the household and later entrusted to a new bearer. His name and his stewardship should remain part of the record.
 
-## The founding standard — The Last Testament {#the-founding-standard}
+## First confirmed founding objects
 
-**The Last Testament** is a reliquary standard assembled by Aldric Thorne during the fighting around Hive Infernus. Its skeletal remains are those of an earlier Black Templars Sword Brother who died defending a sanctuary alongside Imperial Guardsmen while civilians were evacuated. They had been preserved and displayed in a sarcophagus for centuries; they were not originally mounted upon a banner.
+The [founding sword and standard](index.md) are the first agreed named-by-role artifacts. Their **formal names and provenance are still open**.
 
-Recognizing the desperate need to restore the defenders' resolve, Thorne retrieves the remains, mounts them himself on a metallic Imperial Aquila standard and carries it back into battle. His rallying exhortation gives the newly assembled standard its historical significance. He eventually entrusts it to **Brother-Ancient Oswin Hale**, who continues to bear it as a living reminder of the sacrifice of both Astartes and mortals.
+A four-object model-based register in an older working dossier (cross, torn banner, censer, bone pendant) is preserved in source notes as provisional material, **not** confirmed founding relics or an approved named custodian.
 
-The original Sword Brother's name, exact sanctuary, chronology, date of the standard's naming and purpose of Hale's keys remain open. Yellow is planned for Hale's veteran heraldry.
+[Explore the flagship's relic spaces →](../fleet/deck-guide.md)
 
-<div class="archive-quote">To preserve a relic is to remember a life. To carry it into battle is to make that memory a promise.</div>
+## Relics
 
-## More than two artifacts
-
-Sword Brethren may be entrusted with crosses, devotional relics, censers, ancestral arms, fragments of banners and other items as the collection and lore grow. Each needs an individual verified history before being presented as an established object.
-
-<a class="archive-cta ghost" href="custodianship/">Explore custodianship & records</a>
-
-!!! note "Source distinction"
-    Earlier model-based working drafts listed several devotional objects and a **provisional** named bearer. Those are not yet confirmed as the founding sword or standard, nor do they constitute an approved relic catalogue.
-
-[Founding campaign →](../history/founding.md) · [The Righteous Crusader →](../fleet/righteous-crusader.md)
+- <a id="the-founding-sword"></a>[Absolution](absolution.md)
+- <a id="the-founding-standard"></a>[Last Testament](last-testament.md)
+- [Covenant](covenant.md)

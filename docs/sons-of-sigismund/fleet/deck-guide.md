@@ -1,8 +1,4 @@
-# 3.1.8 Deck Register & Diagrams
-
-<div class="archive-page-label">The Righteous Crusader · Summary reference for future floor plans</div>
-
-<span class="archive-status">Historic working archive retained</span> <span class="archive-status open">Geometry, scale and room sizes not final</span>
+# Deck Register & Diagrams
 
 This is the **compact architectural register** for *The Righteous Crusader*. The original 19-page working ship archive has now been expanded into **separate room-by-room wiki pages** for each major deck region. Use those articles for the detailed walkway and room connections; this page prevents duplicating the full prose while preserving the counts, the conceptual drawing and important continuity rules.
 

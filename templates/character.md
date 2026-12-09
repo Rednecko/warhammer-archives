@@ -1,3 +1,7 @@
+# Name
+
+{{ infobox([['Rank', ''], ['Office', ''], ['Relic', ''], ['Squad', ''], ['Homeworld', '']]) }}
+
 # [Character name]
 
 > **Editorial status:** OPEN / WORKING / ESTABLISHED / RECORDED

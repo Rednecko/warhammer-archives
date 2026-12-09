@@ -1,6 +1,4 @@
-# 2.2.1 First Crusading Squad
-
-<div class="archive-page-label">Sons of Sigismund · Crusading Squad roster I</div>
+# First Crusading Squad
 
 This formation is part of the founding attachment framework. Across the initial assembled force there are approximately ten Initiates and eight Neophytes, none yet permanently sworn to the household. Their division between the First and Second formations is not established.
 

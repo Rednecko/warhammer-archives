@@ -1,1 +1,4 @@
 mkdocs-material>=9,<10
+
+mkdocs-redirects>=1.2,<2
+mkdocs-macros-plugin>=1,<2

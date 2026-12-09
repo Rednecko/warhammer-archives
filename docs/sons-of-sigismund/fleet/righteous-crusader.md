@@ -1,8 +1,6 @@
-# 3. The Righteous Crusader — Ship & Fortress-Monastery
+# Righteous Crusader
 
-<div class="archive-page-label">Sons of Sigismund · Existing Black Templars strike cruiser · Main ship dossier</div>
-
-<span class="archive-status">Vessel and role established</span> <span class="archive-status open">Deck geometry and vessel inventory are working plans</span>
+{{ infobox([['Vessel', 'Righteous Crusader'], ['Type', 'Adeptus Astartes strike cruiser'], ['Affiliation', 'Black Templars'], ['Role', 'Mobile fortress-monastery'], ['Acquisition', 'Assigned and refitted']], photo=True) }}
 
 ***The Righteous Crusader*** is an **existing Black Templars strike cruiser** entrusted to the Sons of Sigismund by authority of High Marshal Helbrecht after the future Marshal's pre-commission Armageddon campaign. **[Read the founding of the Sons of Sigismund and the commission of their flagship →](../history/founding.md)** It was **assigned and refitted**, not built from scratch by the small new household. For the Sons, the vessel is **warship, monastery, living quarters, headquarters, training ground, archive, reliquary and the means of taking their crusade from one threatened world to the next**. It is not simply the box that carries their miniatures into battle: its architecture is intended to express everything their Marshal believes about faith, memory, duty and brotherhood.
 
@@ -141,4 +139,15 @@ The **principal Mortal Crew Deck** concentrates the engineering, engine-servicin
 
 The founding refit is planned in or near **Armageddon**, adding or adapting a mobile fortress-monastery and protected reliquary to an existing strike cruiser. **The exact dockyard, work duration, hull measurements, literal deck numbering, ship silhouette, total permanent crew, exact weapons, aircraft assignment, final vehicle inventory and all precise geometry remain open.** This wiki is a detailed **walkthrough and room inventory** intended to support eventual art, deck-by-deck maps and ship schematics—not a claim that a final blueprint already exists.
 
-[The founding commission →](../history/founding.md) · [Relic custodianship →](../relics/custodianship.md) · [Chapter Organization →](../organization/index.md)
+[The founding commission →](../history/founding.md) · [Relic custodianship →](../relics/index.md) · [Chapter Organization →](../organization/index.md)
+
+## Deck directory
+
+- [Upper Command & Bridge](upper-command.md)
+- [Sanctum of Sigismund](sanctum.md)
+- [Brotherhood Deck](brotherhood.md)
+- [Hangar & Logistics](hangar-logistics.md)
+- [Mortal Crew Deck](mortal-crew.md)
+- [Engineering & Drives](engineering.md)
+- [Movement, Access & Routes](operational-routes.md)
+- [Deck Register & Diagrams](deck-guide.md)

@@ -287,3 +287,10 @@ body { background:
   .md-typeset .codex-infobox__facts>div { grid-template-columns:35% minmax(0,1fr); }
   .md-typeset .codex-infobox__emblem img { width:min(8rem,52%); }
 }
+.archive-hero h1 { font-size:clamp(1.35rem,2.5vw,2.1rem); overflow-wrap:normal; word-break:normal; }
+.model-photo { min-height:7rem; display:grid; place-items:center; color:var(--md-default-fg-color--light); font-size:.7rem; }
+body[data-army] { --md-typeset-a-color:var(--army-link); --md-accent-fg-color:var(--army-accent); }
+body[data-army="sigismund"] { --army-link:#e69a99; --army-accent:#db7379; }
+body[data-army="thousand-sons"] { --army-link:#8bc4ee; --army-accent:#509acb; }
+body[data-army="death-guard"] { --army-link:#b4c691; --army-accent:#99b36e; }
+body[data-army="blood-angels"] { --army-link:#ff9999; --army-accent:#e75454; }

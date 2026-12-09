@@ -1,4 +1,4 @@
-# 1.1 Founding & Origins
+# Founding & Origins
 
 The **Sons of Sigismund** are a crusading household of the Black Templars, established by High Marshal Helbrecht following the deeds of [Aldric Thorne](../characters/founding-marshal.md) on Armageddon. Their charge is to prosecute the Eternal Crusade, safeguard the relics and histories of Imperial sacrifice, and carry the memory of the faithful into battle.
 
@@ -60,7 +60,7 @@ Thorne bore the sword as a custodian rather than an owner. Its recovery had taug
 
 By the time the Black Templars committed their forces to Armageddon, Thorne had become an accomplished swordsman, a capable strategist and a mentor to younger warriors.
 
-*Further reading: [Absolution](../relics/index.md#the-founding-sword) · [Sword Brethren — personal dossiers](../characters/sword-brethren.md).*
+*Further reading: [Absolution](../relics/index.md#the-founding-sword) · [Sword Brethren — personal dossiers](../characters/index.md).*
 
 ## Chapter III — The Fires of Infernus {#the-defining-armageddon-campaign}
 
@@ -108,7 +108,7 @@ The destruction of the Ork leader did not end the war. It disrupted the local en
 
 Armageddon remained at war.
 
-*Further reading: [The Last Testament](../relics/index.md#the-founding-standard) · [Armageddon campaign register](../campaigns/armageddon.md).*
+*Further reading: [The Last Testament](../relics/index.md#the-founding-standard) · [Armageddon campaign register](../../battle-log/armageddon.md).*
 
 ## Chapter IV — The Sons of Sigismund {#the-summons-and-the-writ-of-crusade}
 
@@ -155,6 +155,6 @@ With their commission granted, their brothers assembled and their vessel prepare
 *Further reading: [The Marshal's Household](../organization/marshals-household.md) · [Crusade Muster & Command](../organization/index.md) · [The Righteous Crusader](../fleet/righteous-crusader.md).*
 
 !!! note "Editorial and historical boundary"
-    The four-chapter origins, Dunmere, Arthur Voss, Roland Mercer, Edmund Locke, Locke's death and Thorne's revised battlefield injury account form the approved starting history. The initial assembled muster is approximately 22 warriors; additional appointments and squad assignments remain open. The original Chaplain, the fallen warrior of the sanctuary, exact dates and local engagements remain unnamed or undecided. The Infernus victory preceded the household's commission; no post-founding battle has been recorded. See the [continuity register](../archive/canon-status.md).
+    The four-chapter origins, Dunmere, Arthur Voss, Roland Mercer, Edmund Locke, Locke's death and Thorne's revised battlefield injury account form the approved starting history. The initial assembled muster is approximately 22 warriors; additional appointments and squad assignments remain open. The original Chaplain, the fallen warrior of the sanctuary, exact dates and local engagements remain unnamed or undecided. The Infernus victory preceded the household's commission; no post-founding battle has been recorded. See the [continuity register](../../workshop/continuity.md).
 
 *Setting references: [Black Templars](https://wh40k.lexicanum.com/wiki/Black_Templars) · [Neophytes](https://wh40k.lexicanum.com/wiki/Neophyte_(Black_Templars)). This household and its personal histories are original fan lore.*

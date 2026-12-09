@@ -1,21 +1,6 @@
-# 2.1.1 Marshal Aldric Thorne — Biography
+# Aldric Thorne
 
-<div class="archive-page-label">Persona · Commander of the household</div>
-
-<span class="archive-status">Character direction established</span> <span class="archive-status open">Final biography pending</span>
-
-| Attribute | Working profile |
-|---|---|
-| **Name** | Aldric Thorne |
-| **Previous rank** | Veteran Black Templars Sword Brother |
-| **Current office** | Founding Marshal, Sons of Sigismund |
-| **Primary fighting role** | Frontline sword-bearing commander |
-| **Signature artifact** | [Absolution](../relics/index.md#the-founding-sword), recovered and later inherited from his mentor before Armageddon |
-| **Birthworld** | Dunmere |
-| **Model reference** | Caped commander on rubble, sword striking an Ork, bionic arm holding a pistol; exact pistol type open |
-| **Bionic arm** | Lost an arm during the Infernus campaign; fought one-handed until a medicae fitted an emergency bionic replacement during a five-to-ten-minute break in the battle |
-| **Disposition** | Severe traditionalist, reserved until a decisive moment |
-| **Leadership** | Personal, close-knit, repeatedly fighting beside the same brothers |
+{{ infobox([['Rank', 'Marshal'], ['Office', 'Founding Marshal'], ['Relic', 'Absolution'], ['Homeworld', 'Dunmere'], ['Squad', 'Marshal’s Household']], photo=True) }}
 
 <div class="archive-quote">His authority rests not in his distance from the battlefield, but in his refusal to ask a brother to face what he will not face himself.</div>
 
@@ -55,4 +40,4 @@ The order thus begins with a man who has earned authority but **does not demand 
 
 How he responds when a brother genuinely fails him remains undecided. He might insist on severe penance, or demand a difficult path of teaching, testing and earned redemption. Neither approach is yet final and should not be written into historical events.
 
-[The founding campaign →](../history/founding.md) · [Command household →](command-household.md)
+[The founding campaign →](../history/founding.md) · [Command household →](index.md)

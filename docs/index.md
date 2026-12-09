@@ -16,11 +16,6 @@
 
 A small, fleet-based **Black Templars** household, newly commissioned by High Marshal Helbrecht. Led by a sword-bearing Marshal who fights beside his brothers, the order protects the Imperium's history while carrying its relics into war.
 
-<div class="archive-metrics">
-  <div class="archive-metric"><strong>22</strong><span>Approx. assembled founding force</span></div>
-  <div class="archive-metric"><strong>02</strong><span>Initial attached squads</span></div>
-  <div class="archive-metric"><strong>00</strong><span>Recorded post-founding battles</span></div>
-</div>
 
 <div class="archive-grid">
   <a class="archive-card" href="sons-of-sigismund/history/founding/"><span class="card-index">I · History</span><span class="card-title">A standard raised on Armageddon</span><span class="card-copy">The Sword Brother's last campaign before Helbrecht entrusted him with a household of his own.</span><span class="card-arrow">↗</span></a>
@@ -28,7 +23,7 @@ A small, fleet-based **Black Templars** household, newly commissioned by High Ma
   <a class="archive-card" href="sons-of-sigismund/fleet/righteous-crusader/"><span class="card-index">III · Flagship</span><span class="card-title">The Righteous Crusader</span><span class="card-copy">A strike cruiser, fortress-monastery and armored reliquary still being mapped.</span><span class="card-arrow">↗</span></a>
   <a class="archive-card" href="sons-of-sigismund/traditions/"><span class="card-index">IV · Traditions</span><span class="card-title">The Trial of Swords</span><span class="card-copy">Mentorship, earned yellow heraldry, sacred vows and the Litany of the Blade.</span><span class="card-arrow">↗</span></a>
   <a class="archive-card" href="sons-of-sigismund/relics/"><span class="card-index">V · Reliquary</span><span class="card-title">Sword and Standard</span><span class="card-copy">The two founding relics and the household's duty to protect the memory of the faithful.</span><span class="card-arrow">↗</span></a>
-  <a class="archive-card" href="sons-of-sigismund/campaigns/"><span class="card-index">VI · Chronicle</span><span class="card-title">The wars yet to be written</span><span class="card-copy">A campaign record that grows only as real tabletop engagements take place.</span><span class="card-arrow">↗</span></a>
+  <a class="archive-card" href="battle-log/"><span class="card-index">VI · Chronicle</span><span class="card-title">The wars yet to be written</span><span class="card-copy">A campaign record that grows only as real tabletop engagements take place.</span><span class="card-arrow">↗</span></a>
 </div>
 
 <div class="archive-eyebrow">02 / The wider collection</div>
@@ -39,6 +34,6 @@ The archive is designed to grow beyond the Sons of Sigismund. Future volumes can
 
 <a class="archive-cta ghost" href="armies/">Explore the army index</a>
 
-<div class="archive-strip"><strong>A living record, not an invented one.</strong> Approved lore is identified as established, design work remains provisional, and campaign results enter the record only after games are played or events are expressly approved.</div>
+
 
 <div class="archive-footer-note">Unofficial fan-made archive. Not affiliated with or endorsed by Games Workshop. Warhammer and related names belong to their respective owners.</div>
