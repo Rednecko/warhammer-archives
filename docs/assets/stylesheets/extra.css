@@ -294,3 +294,28 @@ body[data-army="sigismund"] { --army-link:#e69a99; --army-accent:#db7379; }
 body[data-army="thousand-sons"] { --army-link:#8bc4ee; --army-accent:#509acb; }
 body[data-army="death-guard"] { --army-link:#b4c691; --army-accent:#99b36e; }
 body[data-army="blood-angels"] { --army-link:#ff9999; --army-accent:#e75454; }
+
+/* Wiki-style army article contents, scoped to a marked army article. */
+.army-contents { font-size:.73rem; line-height:1.4; }
+.army-contents-title { font-size:.86rem; font-weight:700; color:var(--md-default-fg-color); margin:0 0 .6rem; }
+.army-contents ol { list-style:none; counter-reset:wiki-section; margin:0; padding:0; }
+.army-contents li { counter-increment:wiki-section; margin:0; }
+.army-contents li > a { display:flex; gap:.35rem; padding:.22rem .1rem; color:var(--md-default-fg-color--light); overflow-wrap:anywhere; }
+.army-contents li > a::before { content:counters(wiki-section,'.'); color:var(--md-typeset-a-color); white-space:nowrap; font-variant-numeric:tabular-nums; }
+.army-contents li > ol { padding-left:.65rem; }
+.army-contents li > a:hover, .army-contents a[aria-current="location"] { color:var(--md-typeset-a-color); text-decoration:underline; }
+.army-contents-mobile { display:none; }
+.army-article-marker { display:none; }
+@media screen and (min-width:76.25em) {
+  .army-article-layout .md-sidebar--primary .md-nav--primary { display:none; }
+  .army-article-layout .md-sidebar--secondary { display:none; }
+  .army-article-layout .md-sidebar--primary { width:13rem; }
+  .army-article-layout .md-content { min-width:0; }
+}
+@media screen and (max-width:76.24em) {
+  .army-article-layout .md-sidebar--primary .army-contents { display:none; }
+  .army-contents-mobile { display:block; border:1px solid var(--md-default-fg-color--lightest); padding:.7rem; margin:0 0 1rem; }
+}
+.army-contents-mobile summary { cursor:pointer; font-weight:700; }
+.army-contents-mobile .army-contents-title { display:none; }
+.army-contents-mobile .army-contents { margin-top:.6rem; }

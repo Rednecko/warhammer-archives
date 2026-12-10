@@ -1,4 +1,6 @@
-# Overview
+# Sons of Sigismund
+
+<div class="army-article-marker" aria-hidden="true"></div>
 
 {{ infobox([['Formal name','Templar Reclamation'],['Common name','Sons of Sigismund'],['Allegiance','Black Templars'],['Lineage','Imperial Fists · Rogal Dorn'],['Marshal','Aldric Thorne'],['Flagship','Righteous Crusader'],['Colours','Black · bone white · crimson']], photo=False) }}
 
@@ -10,25 +12,100 @@ Roughly sixty percent of their relics are claimed during active Crusade operatio
 
 > By oath we take it. By blade we keep it. By faith we raise it.
 
-## At a glance
-
-| Section | Description |
-|---|---|
-| [Founding & Origins](history/founding.md) | Thorne's service, Armageddon and the commission |
-| [Creed & Traditions](traditions/index.md) | Oaths, litany and Trial of Swords |
-| [Heraldry & Honours](organization/heraldry.md) | Colours and earned markings |
-| [Painting Guide](organization/armor-schemes.md) | Miniatures and painting |
-| [Order of Battle](organization/index.md) | Command, warriors and formations |
-| [The Reliquary](relics/index.md) | Sacred relics and their bearers |
-| [Righteous Crusader](fleet/righteous-crusader.md) | Flagship and decks |
-| [Shipboard Life](daily-life/index.md) | Life aboard |
-| [Battle Log](../battle-log/index.md) | Campaigns and battle records |
-
 <a id="the-sons-of-sigismund"></a>
 <a id="explore-the-archive"></a>
 <a id="origins-and-creed"></a>
+
+{{ article_section('history/founding.md', title='Crusade History') }}
+
 <a id="crusade-muster-and-command"></a>
-<a id="ship-and-shipboard-life"></a>
+
+{{ article_section('organization/index.md') }}
+
+{{ article_section('organization/marshals-household.md', level=3) }}
+
+{{ article_section('organization/chain-of-command.md', level=3) }}
+
+{{ article_section('organization/crusading-squads/index.md', level=3) }}
+
+{{ article_section('organization/shared-support.md', level=3) }}
+
+{{ article_section('organization/membership.md', title='Recruitment & Advancement') }}
+
+{{ article_section('doctrine/index.md') }}
+
+{{ article_section('traditions/index.md') }}
+
+## Notable Warriors
+
+{{ article_section('characters/founding-marshal.md', level=3) }}
+
+[Read the full biography](characters/founding-marshal.md).
+
+{{ article_section('characters/garran-veyr.md', level=3) }}
+
+{{ article_section('characters/oswin-hale.md', level=3) }}
+
+{{ article_section('characters/roland-mercer.md', level=3) }}
+
+{{ article_section('characters/arthur-voss.md', level=3) }}
+
+{{ article_section('characters/edmund-locke.md', level=3) }}
+
 <a id="sacred-relics-and-reliquary"></a>
+
+{{ article_section('relics/index.md', title='Sacred Relics') }}
+
+{{ article_section('relics/absolution.md', level=3) }}
+
+{{ article_section('relics/last-testament.md', level=3) }}
+
+{{ article_section('relics/covenant.md', level=3) }}
+
+<a id="ship-and-shipboard-life"></a>
+
+## Crusade Fleet
+
+### Righteous Crusader {#flagship}
+
+The *Righteous Crusader* is an inherited Black Templars strike cruiser, refitted and renamed in homage to Helbrecht's flagship. It serves as a mobile fortress-monastery, warship and reliquary.
+
+[Full ship dossier and deck walkthrough](fleet/righteous-crusader.md).
+
+### Decks & Compartments
+
+- [Upper Command & Bridge](fleet/upper-command.md)
+- [Sanctum of Sigismund](fleet/sanctum.md)
+- [Brotherhood Deck](fleet/brotherhood.md)
+- [Grand Hangar & Logistics](fleet/hangar-logistics.md)
+- [Mortal Crew Deck](fleet/mortal-crew.md)
+- [Engineering & Drives](fleet/engineering.md)
+- [Deck Register & Diagrams](fleet/deck-guide.md)
+- [Movement, Access & Routes](fleet/operational-routes.md)
+
+### Shipboard Life
+
+{{ article_section('daily-life/brotherhood.md', level=4) }}
+
+{{ article_section('daily-life/faith.md', level=4) }}
+
+{{ article_section('daily-life/operations.md', level=4) }}
+
+## Appearance & Heraldry
+
+{{ article_section('organization/heraldry.md', level=3) }}
+
+{{ article_section('organization/armor-schemes.md', level=3) }}
+
 <a id="crusade-chronicles"></a>
+
+## Campaigns & Battles
+
+- [Armageddon](../battle-log/armageddon.md)
+- [Battle Log](../battle-log/index.md)
+
 <a id="sources-and-editorial-status"></a>
+
+## Sources
+
+- [Source references](../workshop/sources.md)

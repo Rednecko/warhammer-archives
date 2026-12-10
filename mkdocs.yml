@@ -89,18 +89,7 @@ nav:
 - Home: index.md
 - Armies:
   - Armies: armies/index.md
-  - Sons of Sigismund:
-    - Overview: sons-of-sigismund/index.md
-    - Founding & Origins: sons-of-sigismund/history/founding.md
-    - Creed & Traditions: sons-of-sigismund/traditions/index.md
-    - Heraldry & Honours: sons-of-sigismund/organization/heraldry.md
-    - Painting Guide: sons-of-sigismund/organization/armor-schemes.md
-    - Order of Battle: sons-of-sigismund/organization/index.md
-    - Characters: sons-of-sigismund/characters/index.md
-    - Crusading Squads: sons-of-sigismund/organization/crusading-squads/index.md
-    - The Reliquary: sons-of-sigismund/relics/index.md
-    - Righteous Crusader: sons-of-sigismund/fleet/righteous-crusader.md
-    - Shipboard Life: sons-of-sigismund/daily-life/index.md
+  - Sons of Sigismund: sons-of-sigismund/index.md
 - Battle Log:
   - Battle Log: battle-log/index.md
   - Armageddon: battle-log/armageddon.md
