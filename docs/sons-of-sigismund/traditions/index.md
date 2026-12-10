@@ -18,11 +18,11 @@ The ranks roar in answer:
 
 ## Trial of Swords
 
-A sponsoring Sword Brother mentors an Initiate over years or decades in arms, faith and duty. The candidate must prove himself through formal duels with his mentor and other Sword Brethren in the Hall of Blades aboard the *Righteous Crusader*. Successful candidates earn the rank of Sword Brother and the lifelong, optional privilege of yellow heraldry in honor of Sigismund.
+A sponsoring Templar Brother mentors an Initiate over years or decades in arms, faith and duty. The candidate must prove himself through formal duels with his mentor and other Templar Brethren in the Hall of Blades aboard the *Righteous Crusader*. Successful candidates earn the rank of Templar Brother and the lifelong, optional privilege of yellow heraldry in honor of Sigismund.
 
 ## Blade-Elect
 
-The Blade-Elect is a rotational title of the Marshal's Household, bestowed on a Sword Brother who has proven his skill in the Hall of Blades. He faces enemy champions and bears his own relics. The appointment grants no independent command rank; when another brother assumes the office, the former Blade-Elect resumes his ordinary Sword Brethren duties.
+The Blade-Elect is a rotational title of the Marshal's Household, bestowed on a Templar Brother who has proven his skill in the Hall of Blades. He faces enemy champions and bears his own relics. The appointment grants no independent command rank; when another brother assumes the office, the former Blade-Elect resumes his ordinary Templar Brethren duties.
 
 ## The Litany of the Blade
 

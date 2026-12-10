@@ -8,13 +8,13 @@ Recovered relics are brought aboard the *Righteous Crusader*, inspected by the C
 
 ## The Communion
 
-Most bearers are Sword Brethren; only rarely is an Initiate entrusted with a relic. A warrior ordinarily passes the Trial of Swords, becomes a Sword Brother and enters the Marshal's Household. The Chaplain guides him in daily meditations until he and a relic commune.
+Most bearers are Templar Brethren; only rarely is an Initiate entrusted with a relic. A warrior ordinarily passes the Trial of Swords, becomes a Templar Brother and enters the Marshal's Household. The Chaplain guides him in daily meditations until he and a relic commune.
 
-Household Sword Brethren still seeking or contemplating a relic are informally called the Unbound.
+Household Templar Brethren still seeking or contemplating a relic are informally called the Unbound.
 
 ## The Binding
 
-In a small ceremony with the Marshal, the relic is literally chained to its sworn bearer, recalling Sigismund's tradition of chaining his blade to his wrist. A relic has one bearer until death; a Sword Brother may bear several. The relationship is personal and permanent.
+In a small ceremony with the Marshal, the relic is literally chained to its sworn bearer, recalling Sigismund's tradition of chaining his blade to his wrist. A relic has one bearer until death; a Templar Brother may bear several. The relationship is personal and permanent.
 
 ## The Unbinding
 
@@ -26,7 +26,7 @@ When a bearer falls, his brothers bring his body and relic home together. Over h
 |---|---|
 | [Absolution](absolution.md) | Marshal Aldric Thorne |
 | [Last Testament](last-testament.md) | Brother-Ancient Oswin Hale |
-| [Covenant](covenant.md) | Sword Brother Roland Mercer |
+| [Covenant](covenant.md) | Templar Brother Roland Mercer |
 
 The three were formally Bound at the founding. The Infernus relics came directly from the field before the regular intake doctrine was established.
 

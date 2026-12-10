@@ -10,7 +10,7 @@
 
 - Templar Reclamation is a Black Templars Crusade; Sons of Sigismund is its self-name, Shrine-Takers an outsider epithet.
 - Helbrecht commissioned Thorne after Armageddon; the three founding relics are Absolution, Last Testament and Covenant.
-- The Blade-Elect is rotational among Sword Brethren proven in the Hall of Blades; Garran Veyr is the first.
+- The Blade-Elect is rotational among Templar Brethren proven in the Hall of Blades; Garran Veyr is the first.
 - The Trial of Swords, optional yellow honor, Litany of the Blade (last line only at induction), Oath of Allegiance and Hall of Vigil remain established.
 - The Communion, Binding and Unbinding are the relic rites. The Chaplain and Techmarine inspect incoming relics; the vault houses them between bearers. A Dreadnought retains his relic until true death.
 - Founding history is fiction prior to the tabletop campaign; no scored post-founding battles have been recorded. The four chapters, six ship regions and stepped Grand Hangar are retained.
@@ -31,3 +31,5 @@
 - [Scenes & Editorial Review](scenes.md)
 - [Backlog](backlog.md)
 - [Field Guide Editorial Reference](field-guide-draft.md)
+
+- Current Sons of Sigismund veteran rank: **Templar Brethren** (singular **Templar Brother**). Retain Sword Brethren for historical Black Templars references and official tabletop terminology. Older workshop drafts may use the former title.

@@ -6,4 +6,4 @@ The complete historical muster of the Sons of Sigismund—including **who was ap
 
 This former page is retained as a link for older bookmarks. It is **not** a second personnel roster or an organizational rank chart.
 
-To understand **who commands whom**, see [Ranks, Offices and Chain of Command](chain-of-command.md). For the individual brothers' biographies as they are written, see the [Sword Brethren dossiers](../characters/index.md).
+To understand **who commands whom**, see [Ranks, Offices and Chain of Command](chain-of-command.md). For the individual brothers' biographies as they are written, see the [Templar Brethren dossiers](../characters/index.md).

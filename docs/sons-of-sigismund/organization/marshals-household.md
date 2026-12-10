@@ -1,15 +1,15 @@
 # The Marshal's Household
 
-The Household is the Marshal's command retinue and veteran cadre within the Templar Reclamation. Its offices comprise the Marshal, Castellan, Blade-Elect, Chaplain and Household Sword Brethren. The Castellan serves as deputy; the Chaplain guides spiritual affairs. Sword Brethren retain Household membership on field assignment.
+The Household is the Marshal's command retinue and veteran cadre within the Templar Reclamation. Its offices comprise the Marshal, Castellan, Blade-Elect, Chaplain and Household Templar Brethren. The Castellan serves as deputy; the Chaplain guides spiritual affairs. Templar Brethren retain Household membership on field assignment.
 
 ## Household command register {#211-household-command-register}
 
 | Warrior | Rank and office | Relic |
 |---|---|---|
 | [Aldric Thorne](../characters/founding-marshal.md) | Marshal | [Absolution](../relics/absolution.md) |
-| [Garran Veyr](../characters/garran-veyr.md) | Sword Brother; Blade-Elect | |
-| [Oswin Hale](../characters/oswin-hale.md) | Sword Brother; Brother-Ancient | [Last Testament](../relics/last-testament.md) |
-| [Roland Mercer](../characters/roland-mercer.md) | Sword Brother | [Covenant](../relics/covenant.md) |
+| [Garran Veyr](../characters/garran-veyr.md) | Templar Brother; Blade-Elect | |
+| [Oswin Hale](../characters/oswin-hale.md) | Templar Brother; Brother-Ancient | [Last Testament](../relics/last-testament.md) |
+| [Roland Mercer](../characters/roland-mercer.md) | Templar Brother | [Covenant](../relics/covenant.md) |
 
 The Blade-Elect is a rotating appointment won through proven skill in the Hall of Blades. A former Blade-Elect retains his rank, honors and personal relics.
 

@@ -16,7 +16,7 @@ The Oath of Allegiance establishes permanent membership in the Crusade.
 
 ## Advancement through the ranks {#244-advancement-through-the-ranks}
 
-The Trial of Swords elevates worthy Initiates to Sword Brethren. They earn the lifelong, optional privilege of yellow heraldry. Household Sword Brethren may be guided through the Communion and Binding by the Chaplain and Marshal.
+The Trial of Swords elevates worthy Initiates to Templar Brethren. They earn the lifelong, optional privilege of yellow heraldry. Household Templar Brethren may be guided through the Communion and Binding by the Chaplain and Marshal.
 
 [Creed & Traditions](../traditions/index.md) · [The Reliquary](../relics/index.md) · [Order of Battle](index.md)
 

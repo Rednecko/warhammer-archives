@@ -22,7 +22,7 @@ The Reclusiam hosts mass, oaths, addresses before major operations, formal remem
 
 ## Port side — Hall of Blades {#3123-port-side-hall-of-blades}
 
-Through the left/port sacred side entrance is the **Hall of Blades**: a consecrated dueling chamber for formal martial examination, instruction and the **Trial of Swords**. A prospective Sword Brother faces his mentor and other veterans here under ritual supervision. The space is intimate enough that the formality and judgment of the duel are unmistakable.
+Through the left/port sacred side entrance is the **Hall of Blades**: a consecrated dueling chamber for formal martial examination, instruction and the **Trial of Swords**. A prospective Templar Brother faces his mentor and other veterans here under ritual supervision. The space is intimate enough that the formality and judgment of the duel are unmistakable.
 
 **Connections:** Direct sacred-side access from the **Grand Reclusiam**, under controlled admission. It is **not connected as an ordinary walk-through** to the everyday squad sparring rooms, and it is not one of the two enormous training arenas farther below. Any service or emergency passage is not yet mapped.
 
@@ -47,7 +47,7 @@ A central Gothic arch beyond the Strategium's hololith marks a second, stricter 
 
 ### Port residential and archive passage
 
-The **Marshal's chambers and study**, his **household guard station**, the **Castellan's proposed quarters**, and the **Grand Archives/Data Repository** occupy this side. The **six personal Sword Brethren bodyguards**, conceptualized as Bladeguard veterans in the ship design, are quartered **here with the Marshal's Household**. They are **not** counted among the thirty general veteran chambers on the Brotherhood Deck.
+The **Marshal's chambers and study**, his **household guard station**, the **Castellan's proposed quarters**, and the **Grand Archives/Data Repository** occupy this side. The **six personal Templar Brethren bodyguards**, conceptualized as Bladeguard veterans in the ship design, are quartered **here with the Marshal's Household**. They are **not** counted among the thirty general veteran chambers on the Brotherhood Deck.
 
 The port-wing **Grand Archives / High Archives** are a real, **restricted data and records facility**: sensitive campaign intelligence, high-value data repositories and other documentation intended for **authorized senior Astartes and leadership eyes only**. This is **not** a physical relic store, and is distinct from the **High Relic Vault** at the rear of the Inner Sanctum and the publicly accessible reference material in the Great Brotherhood Hall. The final preferred title, security partitions and precise qualifications for archival access remain open. A **private, secured archive lift** connects to supporting records elsewhere on the ship, although its lower landing is not final.
 
@@ -77,7 +77,7 @@ At the far, most tightly controlled end of the Inner Sanctum stands the **High R
 
 ## A walk through the sacred level {#3129-a-walk-through-the-sacred-level}
 
-An Initiate rises from the Brotherhood Deck, crosses the grand threshold and enters the Reclusiam among his brothers. Looking left, he knows the Hall of Blades is where a worthy candidate might earn the right to stand among the Sword Brethren; to his right, the Hall of Vigil holds the memory of those who will never return. During a campaign council the Marshal passes **behind the pulpit through the paired doors** into the Strategium, where the hololith waits. Past its guarded arch lies the Inner Sanctum—the private home of the Marshal's household and the safe approach to the Crusade's greatest relics.
+An Initiate rises from the Brotherhood Deck, crosses the grand threshold and enters the Reclusiam among his brothers. Looking left, he knows the Hall of Blades is where a worthy candidate might earn the right to stand among the Templar Brethren; to his right, the Hall of Vigil holds the memory of those who will never return. During a campaign council the Marshal passes **behind the pulpit through the paired doors** into the Strategium, where the hololith waits. Past its guarded arch lies the Inner Sanctum—the private home of the Marshal's household and the safe approach to the Crusade's greatest relics.
 
 !!! warning "Continuity checks"
     The **Grand Strategium is behind the Reclusiam**, *before* the guarded Inner Sanctum. The **bridge is above/forward** and the **private Council Chamber is inside** the Inner Sanctum. The Hall of Blades, small squad sparring halls and two main arenas all serve **different** roles. Every capacity is an architectural target, not a founding troop count.

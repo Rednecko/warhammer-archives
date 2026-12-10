@@ -26,7 +26,7 @@ His pre-commission campaign around Hive Infernus on Armageddon demonstrates how 
 
 ## The brother before the title
 
-He is not a distant commander overseeing a thousand scattered Astartes. The early Sons of Sigismund are tightly concentrated and often commit to several small, related engagements in a limited theater. He repeatedly fights alongside the same core of Sword Brethren, Initiates and attached crusaders.
+He is not a distant commander overseeing a thousand scattered Astartes. The early Sons of Sigismund are tightly concentrated and often commit to several small, related engagements in a limited theater. He repeatedly fights alongside the same core of Templar Brethren, Initiates and attached crusaders.
 
 Oswin Hale and Roland Mercer remain with him in the initial assembled muster. Other surviving companions return to their former forces or remain on separate crusading duties; their shared service forms the core of the Crusade.
 

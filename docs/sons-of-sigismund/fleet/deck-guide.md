@@ -16,7 +16,7 @@ The Sanctum contains the **Grand Reclusiam**, the **port Hall of Blades**, the *
 
 ## II. Brotherhood Deck {#ii-brotherhood-deck}
 
-Four originally proposed accommodation complexes contain an entrance barracks, central shared floor, Neophyte bunk section, Initiate alcoves, equipment/hygiene passage, dedicated armory, sparring room and supervising Sword Brother chamber. Shared training galleries connect mirrored pairs. Two veteran wings and the single open Great Brotherhood Hall occupy the same broad residential level. Upper Thunderhawks, pod launch galleries, allied wings and Valkyrie-capable positions operate at this elevation.
+Four originally proposed accommodation complexes contain an entrance barracks, central shared floor, Neophyte bunk section, Initiate alcoves, equipment/hygiene passage, dedicated armory, sparring room and supervising Templar Brother chamber. Shared training galleries connect mirrored pairs. Two veteran wings and the single open Great Brotherhood Hall occupy the same broad residential level. Upper Thunderhawks, pod launch galleries, allied wings and Valkyrie-capable positions operate at this elevation.
 
 [Full Brotherhood Deck room walkthrough →](brotherhood.md)
 

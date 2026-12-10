@@ -68,7 +68,7 @@ The original ship archive does not define the rotation of watches, precise recre
 
 The source does establish *what a day can contain*: devotional assembly at the **Grand Reclusiam**, private reading or shared conversation in the **Great Brotherhood Hall**, physical training in **sparring halls or the two arenas**, personal maintenance at the **squad armories**, and specialist work in the archives, relic examination and shipboard services. These spaces provide the stage for a lived brotherhood, without requiring us to fabricate a rigid hour-by-hour itinerary.
 
-The Sword Brother supporting each future **Crusading Squad** is still a **member of the Marshal's Household**. His experience as a mentor or senior battlefield leader fits the training and social design of the deck, but actual roles and succession procedures remain open; the existing Black Templars rank structure is not being rewritten.
+The Templar Brother supporting each future **Crusading Squad** is still a **member of the Marshal's Household**. His experience as a mentor or senior battlefield leader fits the training and social design of the deck, but actual roles and succession procedures remain open; the existing Black Templars rank structure is not being rewritten.
 
 ## Access-control summary {#3179-access-control-summary}
 

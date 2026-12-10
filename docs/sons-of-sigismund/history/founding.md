@@ -60,7 +60,7 @@ Thorne bore the sword as a sacred burden. Its recovery had taught him that a rel
 
 By the time the Black Templars committed their forces to Armageddon, Thorne had become an accomplished swordsman, a capable strategist and a mentor to younger warriors.
 
-*Further reading: [Absolution](../relics/index.md#the-founding-sword) · [Sword Brethren — personal dossiers](../characters/index.md).*
+*Further reading: [Absolution](../relics/index.md#the-founding-sword) · [Templar Brethren — personal dossiers](../characters/index.md).*
 
 ## Chapter III — The Fires of Infernus {#the-defining-armageddon-campaign}
 
@@ -136,7 +136,7 @@ Three founding relics were formally Bound at the commission: [Absolution](../rel
 
 Oswin Hale and Roland Mercer remained beside Thorne at the founding. Other surviving companions returned to their former Black Templars formations or remained bound to separate crusading duties.
 
-The initial assembled force consisted of the Marshal, the two Sword Brethren, Garran Veyr, a Sword Brother renowned for his swordsmanship and appointed the first Blade-Elect, approximately ten Initiates and eight Neophytes. The Initiates and Neophytes were attached to the Crusade, not yet permanently sworn. The two Crusading Squads formed the initial fighting core.
+The initial assembled force consisted of the Marshal, the two Templar Brethren, Garran Veyr, a Templar Brother renowned for his swordsmanship and appointed the first Blade-Elect, approximately ten Initiates and eight Neophytes. The Initiates and Neophytes were attached to the Crusade, not yet permanently sworn. The two Crusading Squads formed the initial fighting core.
 
 Hale became Brother-Ancient.
 

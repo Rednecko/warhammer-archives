@@ -34,18 +34,18 @@ Each Brotherhood has **one practical sparring room**, sized in the original conc
 
 **Connections:** Armory ↔ sparring hall; dedicated squad training access leads downward toward the **two main combat arenas**. It is **not** the ceremonial Hall of Blades in the Sanctum.
 
-### Supervising Sword Brother's chamber
+### Supervising Templar Brother's chamber
 
-A **compact private chamber** adjoins the armory and sparring spaces for the veteran serving as mentor or guide. The working concept envisages **four** such chambers—one for each Brotherhood. The Sword Brother remains a **member of the Marshal's Household** even when he is the on-duty mentor here. As discussed in our organizational work, the exact command and mentorship arrangements can be refined without inventing a separate company staff.
+A **compact private chamber** adjoins the armory and sparring spaces for the veteran serving as mentor or guide. The working concept envisages **four** such chambers—one for each Brotherhood. The Templar Brother remains a **member of the Marshal's Household** even when he is the on-duty mentor here. As discussed in our organizational work, the exact command and mentorship arrangements can be refined without inventing a separate company staff.
 
-**Connection:** Immediate training/armory zone ↔ supervising Sword Brother's chamber; a controlled route to the **shared training Command and Control gallery** described below. Whether the same veteran also has a general veteran room remains **open**; we must not count him twice in the active roster.
+**Connection:** Immediate training/armory zone ↔ supervising Templar Brother's chamber; a controlled route to the **shared training Command and Control gallery** described below. Whether the same veteran also has a general veteran room remains **open**; we must not count him twice in the active roster.
 
 !!! info "Residential capacity versus the actual organization"
-    The **original architectural layout** gives each suite **20 Neophyte + 10 Initiate berths** (nominal room capacity: **30**); across four suites, **80 Neophyte + 40 Initiate berths**. **Retain all thirty sleeping berths in every suite by design.** They are extra room for recruitment and training surges, temporary reassignment, visiting or allied Astartes from other Chapters, suitable post-treatment recovery and in-processing/out-processing. Many beds may be unoccupied most of the time. The long-term **military strength remains four Crusading Squads of 20 total** (one Sword Brother plus 19 Initiates/Neophytes per squad), and the actual ratios among those 19 remain open. **Architectural spare capacity is not active troop strength.**
+    The **original architectural layout** gives each suite **20 Neophyte + 10 Initiate berths** (nominal room capacity: **30**); across four suites, **80 Neophyte + 40 Initiate berths**. **Retain all thirty sleeping berths in every suite by design.** They are extra room for recruitment and training surges, temporary reassignment, visiting or allied Astartes from other Chapters, suitable post-treatment recovery and in-processing/out-processing. Many beds may be unoccupied most of the time. The long-term **military strength remains four Crusading Squads of 20 total** (one Templar Brother plus 19 Initiates/Neophytes per squad), and the actual ratios among those 19 remain open. **Architectural spare capacity is not active troop strength.**
 
 ## Shared training control galleries {#3132-shared-training-control-galleries}
 
-Between each **mirrored pair of Brotherhoods** a smaller connecting passage serves a **training-only Command and Control (C&C) gallery**. The design has **three entrances**: one from the first supervising Sword Brother's chamber, one from the second, and one from the shared corridor.
+Between each **mirrored pair of Brotherhoods** a smaller connecting passage serves a **training-only Command and Control (C&C) gallery**. The design has **three entrances**: one from the first supervising Templar Brother's chamber, one from the second, and one from the shared corridor.
 
 These galleries **look down into the two enormous combat arenas on the lower Hangar and Logistics Deck**. They coordinate simulated exercises, terrain and observation—not voidship navigation or live military command. Their sightlines and exact equipment remain for future mapping.
 
@@ -53,7 +53,7 @@ These galleries **look down into the two enormous combat arenas on the lower Han
 
 ## Port and starboard veteran wings {#3133-port-and-starboard-veteran-wings}
 
-Farther along the main residential corridor are **two matching veteran wings**. Each is a narrow but usable corridor with **fifteen individual private chambers**, positioned on both sides of its passage, for **thirty rooms in all**. These may eventually accommodate Sword Brethren, other veterans, an Ancient or banner bearer, and authorized visiting/attached Astartes. **Keep all thirty rooms as surge and guest capacity**, even if many remain vacant. A veteran's present assignment does not generate an additional person or require every room to be occupied.
+Farther along the main residential corridor are **two matching veteran wings**. Each is a narrow but usable corridor with **fifteen individual private chambers**, positioned on both sides of its passage, for **thirty rooms in all**. These may eventually accommodate Templar Brethren, other veterans, an Ancient or banner bearer, and authorized visiting/attached Astartes. **Keep all thirty rooms as surge and guest capacity**, even if many remain vacant. A veteran's present assignment does not generate an additional person or require every room to be occupied.
 
 A typical veteran cell contains one sleeping berth, personal shrine, storage for armor and arms, campaign honors and texts. Each wing has **one quieter contemplation room** for a few veterans to meet or study in private.
 

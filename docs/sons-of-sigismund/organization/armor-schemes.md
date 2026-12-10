@@ -1,6 +1,6 @@
 # Painting Guide
 
-The collection uses grimdark black armor, neutral gray highlights, white pauldrons and controlled, heavy wear. Crimson cloth, parchment, bronze and iron provide individual details. Earned yellow is optional for Sword Brethren.
+The collection uses grimdark black armor, neutral gray highlights, white pauldrons and controlled, heavy wear. Crimson cloth, parchment, bronze and iron provide individual details. Earned yellow is optional for Templar Brethren.
 
 ## Painting method {#262-working-painting-method}
 
