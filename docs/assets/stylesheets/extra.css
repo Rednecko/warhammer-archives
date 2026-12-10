@@ -318,6 +318,6 @@ body[data-army="blood-angels"] { --army-link:#ff9999; --army-accent:#e75454; }
 }
 .army-article-layout .md-typeset .headerlink { display:none; }
 @media screen and (min-width:761px) {
-  body.army-article-layout .md-typeset .codex-infobox { float:left; margin:.25rem 1.45rem 1.35rem 0; }
+  body.army-article-layout .md-typeset .codex-infobox { float:right; margin:.25rem 0 1.35rem 1.45rem; }
 }
 .army-article-layout .md-typeset h2 { clear:both; }

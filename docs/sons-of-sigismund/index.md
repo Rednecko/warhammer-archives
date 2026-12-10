@@ -2,13 +2,17 @@
 
 <div class="army-article-marker" aria-hidden="true"></div>
 
-{{ infobox([['Warcry','“The Emperor wills it!”'],['Founding','Following the Armageddon campaign'],['Founding authority','High Marshal Helbrecht'],['Parent Chapter','Black Templars'],['Gene-line','Imperial Fists'],['Primarch','Rogal Dorn'],['Crusade Marshal','Aldric Thorne'],['Strength','Approximately 22 warriors'],['Homeworld','Fleet-based'],['Fortress-Monastery','Righteous Crusader · strike cruiser'],['Allegiance','Imperium of Man'],['Colours','Black, bone white and crimson']], photo=False, title='Sons of Sigismund', subtitle='Templar Reclamation') }}
+{{ infobox([['Warcry','“The Emperor wills it!”'],['Founding','Following the Armageddon campaign'],['Founding authority','High Marshal Helbrecht'],['Parent Chapter','Black Templars'],['Gene-line','Imperial Fists'],['Primarch','Rogal Dorn'],['Crusade Marshal','Aldric Thorne'],['Strength','Approximately 22 warriors'],['Homeworld','Fleet-based'],['Fortress-Monastery','Righteous Crusader · strike cruiser'],['Allegiance','Imperium of Man'],['Colours','Black, bone white and crimson']], photo=False, title='Sons of Sigismund', subtitle='Templar Reclamation', image='../assets/images/sigismund-pauldron.svg', image_alt='Heraldry placeholder: golden-yellow Space Marine pauldron with a white Templar cross') }}
 
 The Templar Reclamation is a Black Templars Crusade led by Marshal Aldric Thorne. Its warriors call themselves the Sons of Sigismund; resentful outsiders call them the Shrine-Takers.
 
 Their charge is to carry the Eternal Crusade wherever they deem the cause worthy, reclaiming the Imperium's holy relics from xenos, heretics and those unworthy to hold them. Sacred artifacts are entrusted to sworn bearers who carry them into battle. The Sons understand when and where to raise these symbols of faith, turning faltering resolve into renewed conviction and, at decisive moments, swaying the tide of battle.
 
 Between major campaigns they travel where Imperial resolve needs strengthening; sacred objects often return with them for safekeeping. Such practices have begun to draw quiet criticism from the Ecclesiarchy.
+
+The Crusade takes its name from Sigismund, the first High Marshal, whose devotion to the Emperor and mastery of the blade remain the standard against which its warriors measure themselves. The Sons place particular weight upon the oaths sworn between mentor and apprentice, seeing the education of a younger brother as a sacred duty. Their veterans seek distinction through deeds rather than titles, and the honors they earn are carried as reminders of the obligations that accompany them.
+
+From the halls of the *Righteous Crusader*, the Sons pursue a war without a fixed frontier. Each campaign presents another opportunity to reclaim what has been lost, restore faith where it has faltered and bring the Emperor's judgment to His enemies. To them, a relic's worth is realized not in the silence of a shrine, but in the hands of a warrior who is willing to carry it through the darkest hour of battle.
 
 > By oath we take it. By blade we keep it. By faith we raise it.
 
