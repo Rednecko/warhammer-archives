@@ -6,7 +6,7 @@
 
 <div class="army-intro-facts" markdown="1">
 
-{{ infobox([['Warcry','“The Emperor wills it!”'],['Founding','Following the Armageddon campaign'],['Founding authority','High Marshal Helbrecht'],['Parent Chapter','Black Templars'],['Gene-line','Imperial Fists'],['Primarch','Rogal Dorn'],['Crusade Marshal','Aldric Thorne'],['Strength','Approximately 22 warriors'],['Homeworld','Fleet-based'],['Fortress-Monastery','Righteous Crusader · strike cruiser'],['Allegiance','Imperium of Man'],['Colours','Black, bone white and crimson']], photo=False, title='Sons of Sigismund', subtitle='Templar Reclamation', image='../assets/images/sigismund-pauldron.svg', image_alt='Heraldry placeholder: golden-yellow Space Marine pauldron with a white Templar cross') }}
+{{ infobox([['Warcry','“The Emperor wills it!”'],['Founding','Following the Armageddon campaign'],['Successors of','Black Templars'],['Gene-line','Imperial Fists'],['Primarch','Rogal Dorn'],['Crusade Marshal','Aldric Thorne'],['Strength','Approximately 22 warriors'],['Homeworld','Fleet-based'],['Fortress-Monastery','Righteous Crusader · strike cruiser'],['Allegiance','Imperium of Man'],['Colours','Black, bone white, yellow, gold and red']], photo=False, title='Sons of Sigismund', subtitle='Templar Reclamation', image='../assets/images/sigismund-pauldron.webp', image_alt='Golden-yellow Space Marine pauldron with ornate gold trim and a white Templar cross') }}
 
 </div>
 

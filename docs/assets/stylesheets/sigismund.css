@@ -69,3 +69,7 @@ body[data-sigismund] .md-typeset .codex-infobox a {color:#e69a99;}
   .md-typeset .army-intro { grid-template-columns:minmax(0,1fr); grid-template-areas:"facts" "copy"; gap:.5rem; }
   .md-typeset .army-intro-facts { justify-self:end; width:min(100%,19rem); }
 }
+
+/* Larger heraldry artwork confined to the main army infobox. */
+.md-typeset .army-intro-facts .codex-infobox__emblem { padding:.35rem; }
+.md-typeset .army-intro-facts .codex-infobox__emblem img { width:100%; max-height:none; display:block; }
