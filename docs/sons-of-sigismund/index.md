@@ -14,6 +14,12 @@ The Crusade takes its name from Sigismund, the first High Marshal, whose devotio
 
 From the halls of the *Righteous Crusader*, the Sons pursue a war without a fixed frontier. Each campaign presents another opportunity to reclaim what has been lost, restore faith where it has faltered and bring the Emperor's judgment to His enemies. To them, a relic's worth is realized not in the silence of a shrine, but in the hands of a warrior who is willing to carry it through the darkest hour of battle.
 
+The origins of the Sons lie in the wars on Armageddon, where Thorne and his brothers fought in the shadow of Hive Infernus. It was there that the raising of a standard fashioned from the remains of a fallen Black Templar helped rally the Imperial defenders. In recognition of Thorne's service, High Marshal Helbrecht granted him a Marshal's commission and established the Templar Reclamation. The Crusade's founding relics — Absolution, the Last Testament and Covenant — remain tangible reminders of the road that brought its first brothers together.
+
+The Sons favor close-quarters warfare, concentrated assaults and commanders who share the dangers faced by their warriors. Their veteran cadre, known as the Templar Brethren, forms the heart of the Marshal's Household and provides experienced leadership to the Crusading Squads. Advancement is earned through the Trial of Swords, while the finest duelists may take up the mantle of Blade-Elect, a rotational honor that charges its bearer with confronting the champions of the enemy. Veterans also earn the right to wear yellow in remembrance of Sigismund and his Imperial Fists heritage.
+
+Life aboard the *Righteous Crusader* is shaped by worship, training and remembrance. Within its sanctuaries, recovered relics are examined and entrusted to worthy warriors through the rites of Communion and Binding. These bonds endure until true death, at which time the fallen are honored in the Hall of Vigil and their relics returned to the care of the Crusade. In this way, objects recovered from forgotten battlefields may serve successive generations of brothers, carrying the memory of those who bore them before.
+
 > By oath we take it. By blade we keep it. By faith we raise it.
 
 <a id="the-sons-of-sigismund"></a>
