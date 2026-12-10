@@ -1,6 +1,6 @@
 # Founding & Origins
 
-The Templar Reclamation is a Black Templars Crusade established by High Marshal Helbrecht following the deeds of [Aldric Thorne](../characters/founding-marshal.md) on Armageddon. Its warriors call themselves the Sons of Sigismund. Their charge is to carry the Eternal Crusade wherever Helbrecht sends them and reclaim holy relics to raise on the battlefield.
+The Templar Reclamation is a Black Templars Crusade established by High Marshal Helbrecht following the deeds of [Aldric Thorne](../characters/founding-marshal.md) on Armageddon. Its warriors call themselves the Sons of Sigismund. Their charge is to carry the Eternal Crusade wherever they deem the cause worthy and reclaim holy relics to raise on the battlefield.
 
 Their history begins long before Thorne received his commission as Marshal.
 
@@ -128,7 +128,7 @@ Reports of the campaign reached High Marshal Helbrecht. When called before him, 
 
 Recognizing the Sword Brother's qualities as a commander, mentor and warrior, Helbrecht offered him a Marshal's commission. Thorne had not sought it.
 
-At the subsequent ceremony, Helbrecht established the Templar Reclamation, charged with carrying the Eternal Crusade wherever he directed and reclaiming sacred relics from the enemies of the Emperor and those unworthy to hold them.
+At the subsequent ceremony, Helbrecht established the Templar Reclamation, charged with carrying the Eternal Crusade wherever the Crusade deemed its intervention worthy and reclaiming sacred relics from the enemies of the Emperor and those unworthy to hold them.
 
 Three founding relics were formally Bound at the commission: [Absolution](../relics/absolution.md) to Thorne, [the Last Testament](../relics/last-testament.md) to Brother-Ancient Oswin Hale, and [Covenant](../relics/covenant.md) to Roland Mercer. The Infernus relics had come straight from battle; the formal intake practice was established afterwards.
 

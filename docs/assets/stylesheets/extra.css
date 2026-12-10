@@ -313,9 +313,11 @@ body[data-army="blood-angels"] { --army-link:#ff9999; --army-accent:#e75454; }
   .army-article-layout .md-content { min-width:0; }
 }
 @media screen and (max-width:76.24em) {
-  .army-article-layout .md-sidebar--primary .army-contents { display:none; }
-  .army-contents-mobile { display:block; border:1px solid var(--md-default-fg-color--lightest); padding:.7rem; margin:0 0 1rem; }
+  .army-article-layout .md-sidebar--primary .army-contents { display:block; padding:.9rem .8rem; }
+  .army-article-layout .md-sidebar--secondary { display:none; }
 }
-.army-contents-mobile summary { cursor:pointer; font-weight:700; }
-.army-contents-mobile .army-contents-title { display:none; }
-.army-contents-mobile .army-contents { margin-top:.6rem; }
+.army-article-layout .md-typeset .headerlink { display:none; }
+@media screen and (min-width:761px) {
+  body.army-article-layout .md-typeset .codex-infobox { float:left; margin:.25rem 1.45rem 1.35rem 0; }
+}
+.army-article-layout .md-typeset h2 { clear:both; }

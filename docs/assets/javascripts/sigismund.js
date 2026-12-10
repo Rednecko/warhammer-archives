@@ -43,15 +43,13 @@
     sidebar.prepend(nav);
     document.body.classList.add('army-article-layout');
   }
-  const mobile = nav.cloneNode(true);
-  mobile.classList.add('army-contents-mobile');
-  const disclosure = document.createElement('details');
-  disclosure.className = 'army-contents-mobile';
-  const summary = document.createElement('summary');
-  summary.textContent = 'Contents';
-  disclosure.append(summary, mobile);
-  mobile.classList.remove('army-contents-mobile');
-  marker.after(disclosure);
+  // On narrow screens the same contents tree lives in Material's left drawer.
+  nav.addEventListener('click', event => {
+    if (event.target.closest('a')) {
+      const drawer = document.querySelector('#__drawer');
+      if (drawer && window.matchMedia('(max-width: 76.24em)').matches) drawer.checked = false;
+    }
+  });
   const links = Array.from(document.querySelectorAll('.army-contents a'));
   function update() {
     let current = headings[0];

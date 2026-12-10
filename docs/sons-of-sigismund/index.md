@@ -2,13 +2,13 @@
 
 <div class="army-article-marker" aria-hidden="true"></div>
 
-{{ infobox([['Formal name','Templar Reclamation'],['Common name','Sons of Sigismund'],['Allegiance','Black Templars'],['Lineage','Imperial Fists · Rogal Dorn'],['Marshal','Aldric Thorne'],['Flagship','Righteous Crusader'],['Colours','Black · bone white · crimson']], photo=False) }}
+{{ infobox([['Warcry','“The Emperor wills it!”'],['Founding','Following the Armageddon campaign'],['Founding authority','High Marshal Helbrecht'],['Parent Chapter','Black Templars'],['Gene-line','Imperial Fists'],['Primarch','Rogal Dorn'],['Crusade Marshal','Aldric Thorne'],['Strength','Approximately 22 warriors'],['Homeworld','Fleet-based'],['Fortress-Monastery','Righteous Crusader · strike cruiser'],['Allegiance','Imperium of Man'],['Colours','Black, bone white and crimson']], photo=False, title='Sons of Sigismund', subtitle='Templar Reclamation') }}
 
 The Templar Reclamation is a Black Templars Crusade led by Marshal Aldric Thorne. Its warriors call themselves the Sons of Sigismund; resentful outsiders call them the Shrine-Takers.
 
-Their charge is to carry the Eternal Crusade wherever High Marshal Helbrecht sends them and reclaim the Imperium's holy relics from xenos, heretics and those they deem unworthy. They bind sacred objects to sworn bearers who carry them into battle. The Sons do not regard mortal soldiers as their equals, but understand what the sight of a saint's relic can do for the faithful.
+Their charge is to carry the Eternal Crusade wherever they deem the cause worthy, reclaiming the Imperium's holy relics from xenos, heretics and those unworthy to hold them. Sacred artifacts are entrusted to sworn bearers who carry them into battle. The Sons understand when and where to raise these symbols of faith, turning faltering resolve into renewed conviction and, at decisive moments, swaying the tide of battle.
 
-Roughly sixty percent of their relics are claimed during active Crusade operations. Between major campaigns they travel where Imperial resolve needs strengthening; sacred objects often return with them for safekeeping. Such practices have begun to draw quiet criticism from the Ecclesiarchy.
+Between major campaigns they travel where Imperial resolve needs strengthening; sacred objects often return with them for safekeeping. Such practices have begun to draw quiet criticism from the Ecclesiarchy.
 
 > By oath we take it. By blade we keep it. By faith we raise it.
 

@@ -1,6 +1,6 @@
 # Combat Doctrine
 
-The Templar Reclamation fights at close quarters, with concentrated Crusading Squads led by veterans and a Marshal who stands alongside his warriors. The Crusade pursues Helbrecht's commands and seeks out enemy leaders, holy sites and relics held by unworthy hands.
+The Templar Reclamation fights at close quarters, with concentrated Crusading Squads led by veterans and a Marshal who stands alongside his warriors. The Crusade chooses its own campaigns in service of the Eternal Crusade, seeking out enemy leaders, holy sites and relics held by unworthy hands.
 
 ## Their battlefield character
 
@@ -10,7 +10,7 @@ The Sons favor decisive assaults, disciplined swordsmanship and mutual support. 
 
 ### I. Continue the Eternal Crusade
 
-Prosecute the wars of the Black Templars wherever High Marshal Helbrecht commands.
+Prosecute the wars of the Black Templars wherever the Marshal deems the cause worthy.
 
 ### II. Reclaim holy relics
 
@@ -18,7 +18,7 @@ Recover sacred objects from xenos and heretics and claim those held by the unwor
 
 ### III. Raise the relics before the faithful
 
-The Sons do not count mortals as their equals, but know how the sight of holy relics can rally Imperial troops. The standard at Infernus demonstrated their value in war.
+The Sons recognize the power of sacred relics to rally Imperial troops and restore resolve at decisive moments. The standard at Infernus demonstrated their value in war.
 
 ### IV. Honor the fallen
 

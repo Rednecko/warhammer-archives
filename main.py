@@ -1,10 +1,12 @@
 from html import escape
 def define_env(env):
     @env.macro
-    def infobox(rows, photo=True):
+    def infobox(rows, photo=True, title=None, subtitle=None):
         picture='<div class="codex-infobox__emblem model-photo">Model photograph</div>' if photo else ''
         facts=''.join(f'<div><dt>{escape(str(k))}</dt><dd>{escape(str(v))}</dd></div>' for k,v in rows)
-        return f'<aside class="codex-infobox" aria-label="Quick facts">{picture}<dl class="codex-infobox__facts">{facts}</dl></aside>'
+        heading = f'<div class="codex-infobox__heading">{escape(title)}</div>' if title else ''
+        subheading = f'<div class="codex-infobox__subheading">{escape(subtitle)}</div>' if subtitle else ''
+        return f'<aside class="codex-infobox" aria-label="Quick facts">{heading}{subheading}{picture}<dl class="codex-infobox__facts">{facts}</dl></aside>'
 
     @env.macro
     def article_section(source, level=2, title=None, summary=False):
