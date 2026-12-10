@@ -18,49 +18,17 @@ Roughly sixty percent of their relics are claimed during active Crusade operatio
 
 {{ article_section('history/founding.md', title='Crusade History') }}
 
-<a id="crusade-muster-and-command"></a>
-
-{{ article_section('organization/index.md') }}
-
-{{ article_section('organization/marshals-household.md', level=3) }}
-
-{{ article_section('organization/chain-of-command.md', level=3) }}
-
-{{ article_section('organization/crusading-squads/index.md', level=3) }}
-
-{{ article_section('organization/shared-support.md', level=3) }}
-
-{{ article_section('organization/membership.md', title='Recruitment & Advancement') }}
+{{ article_section('traditions/index.md') }}
 
 {{ article_section('doctrine/index.md') }}
 
-{{ article_section('traditions/index.md') }}
+{{ article_section('organization/membership.md', title='Recruitment & Advancement') }}
 
-## Notable Warriors
+## Appearance & Heraldry
 
-{{ article_section('characters/founding-marshal.md', level=3) }}
+{{ article_section('organization/heraldry.md', level=3) }}
 
-[Read the full biography](characters/founding-marshal.md).
-
-{{ article_section('characters/garran-veyr.md', level=3) }}
-
-{{ article_section('characters/oswin-hale.md', level=3) }}
-
-{{ article_section('characters/roland-mercer.md', level=3) }}
-
-{{ article_section('characters/arthur-voss.md', level=3) }}
-
-{{ article_section('characters/edmund-locke.md', level=3) }}
-
-<a id="sacred-relics-and-reliquary"></a>
-
-{{ article_section('relics/index.md', title='Sacred Relics') }}
-
-{{ article_section('relics/absolution.md', level=3) }}
-
-{{ article_section('relics/last-testament.md', level=3) }}
-
-{{ article_section('relics/covenant.md', level=3) }}
+{{ article_section('organization/armor-schemes.md', level=3) }}
 
 <a id="ship-and-shipboard-life"></a>
 
@@ -91,11 +59,19 @@ The *Righteous Crusader* is an inherited Black Templars strike cruiser, refitted
 
 {{ article_section('daily-life/operations.md', level=4) }}
 
-## Appearance & Heraldry
+<a id="sacred-relics-and-reliquary"></a>
 
-{{ article_section('organization/heraldry.md', level=3) }}
+{{ article_section('relics/index.md', title='Sacred Relics') }}
 
-{{ article_section('organization/armor-schemes.md', level=3) }}
+{{ article_section('relics/absolution.md', level=3) }}
+
+{{ article_section('relics/last-testament.md', level=3) }}
+
+{{ article_section('relics/covenant.md', level=3) }}
+
+<a id="crusade-muster-and-command"></a>
+
+{{ article_section('organization/index.md') }}
 
 <a id="crusade-chronicles"></a>
 

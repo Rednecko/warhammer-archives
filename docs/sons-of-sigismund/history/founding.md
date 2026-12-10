@@ -16,7 +16,7 @@ He survived and was accepted into the Chapter. The boy of Dunmere would never ag
 
 ### The apprentice
 
-As a Neophyte, Thorne was entrusted to the instruction of Brother Arthur Voss, an experienced Initiate whose manner was stern but patient. Voss taught him the arts of war, the observance of sacred rites and the responsibility of an elder warrior toward those placed beneath his care.
+As a Neophyte, Thorne was entrusted to the instruction of Brother [Arthur Voss](../characters/arthur-voss.md), an experienced Initiate whose manner was stern but patient. Voss taught him the arts of war, the observance of sacred rites and the responsibility of an elder warrior toward those placed beneath his care.
 
 To Voss, a swordsman's greatest enemy was often his own pride. A warrior who sought victory solely to prove his superiority had forgotten whom he served.
 
@@ -38,7 +38,7 @@ These qualities would mature across many years of crusading service.
 
 The years of Thorne's service brought him into the company of warriors whose temperaments differed considerably from his own.
 
-Among them was Oswin Hale, a patient and steadfast brother with a particular respect for the traditions of the Chapter. Roland Mercer possessed a more competitive spirit and proved a worthy opponent in the training cages. Edmund Locke was a dependable veteran whose judgment could be relied upon when battle plans began to unravel.
+Among them was Oswin Hale, a patient and steadfast brother with a particular respect for the traditions of the Chapter. Roland Mercer possessed a more competitive spirit and proved a worthy opponent in the training cages. [Edmund Locke](../characters/edmund-locke.md) was a dependable veteran whose judgment could be relied upon when battle plans began to unravel.
 
 Their brotherhood was forged across repeated campaigns, through disagreements, shared hardship and the quiet familiarity of warriors who had entrusted one another with their lives.
 
