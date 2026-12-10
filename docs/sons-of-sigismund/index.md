@@ -2,7 +2,15 @@
 
 <div class="army-article-marker" aria-hidden="true"></div>
 
+<div class="army-intro" markdown="1">
+
+<div class="army-intro-facts" markdown="1">
+
 {{ infobox([['Warcry','“The Emperor wills it!”'],['Founding','Following the Armageddon campaign'],['Founding authority','High Marshal Helbrecht'],['Parent Chapter','Black Templars'],['Gene-line','Imperial Fists'],['Primarch','Rogal Dorn'],['Crusade Marshal','Aldric Thorne'],['Strength','Approximately 22 warriors'],['Homeworld','Fleet-based'],['Fortress-Monastery','Righteous Crusader · strike cruiser'],['Allegiance','Imperium of Man'],['Colours','Black, bone white and crimson']], photo=False, title='Sons of Sigismund', subtitle='Templar Reclamation', image='../assets/images/sigismund-pauldron.svg', image_alt='Heraldry placeholder: golden-yellow Space Marine pauldron with a white Templar cross') }}
+
+</div>
+
+<div class="army-intro-copy" markdown="1">
 
 The Templar Reclamation is a Black Templars Crusade led by Marshal Aldric Thorne. Its warriors call themselves the Sons of Sigismund; resentful outsiders call them the Shrine-Takers.
 
@@ -21,6 +29,10 @@ The Sons favor close-quarters warfare, concentrated assaults and commanders who 
 Life aboard the *Righteous Crusader* is shaped by worship, training and remembrance. Within its sanctuaries, recovered relics are examined and entrusted to worthy warriors through the rites of Communion and Binding. These bonds endure until true death, at which time the fallen are honored in the Hall of Vigil and their relics returned to the care of the Crusade. In this way, objects recovered from forgotten battlefields may serve successive generations of brothers, carrying the memory of those who bore them before.
 
 > By oath we take it. By blade we keep it. By faith we raise it.
+
+</div>
+
+</div>
 
 <a id="the-sons-of-sigismund"></a>
 <a id="explore-the-archive"></a>

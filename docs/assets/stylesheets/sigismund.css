@@ -54,3 +54,18 @@ body[data-sigismund] .sigismund-sidebar-toc { display:none; }
 body[data-sigismund] { --md-typeset-a-color:#e69a99; --md-accent-fg-color:#db7379; }
 body[data-sigismund] .md-typeset h3 {color:#e5dacc;}
 body[data-sigismund] .md-typeset .codex-infobox a {color:#e69a99;}
+
+/* Explicit article columns: text on the left, facts on the right. */
+.md-typeset .army-intro {
+  display:grid; grid-template-columns:minmax(0,1fr) minmax(12rem,32%);
+  grid-template-areas:"copy facts"; gap:1.45rem; align-items:start;
+}
+.md-typeset .army-intro-copy { grid-area:copy; min-width:0; }
+.md-typeset .army-intro-facts { grid-area:facts; min-width:0; }
+.md-typeset .army-intro-facts > .codex-infobox {
+  float:none !important; width:100% !important; margin:.25rem 0 1.35rem !important;
+}
+@media (max-width:760px) {
+  .md-typeset .army-intro { grid-template-columns:minmax(0,1fr); grid-template-areas:"facts" "copy"; gap:.5rem; }
+  .md-typeset .army-intro-facts { justify-self:end; width:min(100%,19rem); }
+}
